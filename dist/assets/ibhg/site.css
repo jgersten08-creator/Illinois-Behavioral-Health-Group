@@ -1530,3 +1530,43 @@ main .plans:has(.logos[hidden]){padding-top:1.2rem}
  .testing-choice{margin-bottom:1.3rem}
  .questions .prose>h2{margin-top:2.2rem}
 }
+
+/* Center interior page titles; home page section headings stay flush left. */
+main:not(:has(>.intro)) h1{text-align:center;margin-inline:auto}
+main#content>.titlebar:not(.topic-head)>.wrap{display:block;text-align:center}
+main#content>.titlebar:not(.topic-head) :is(h1,p){margin-inline:auto}
+main#content>.titlebar .insurance-search{width:min(100%,620px);margin:1.6rem auto 0;text-align:left}
+
+/* Equal side columns keep the title centered between its icon and action. */
+main#content>.titlebar.topic-head>.wrap{
+ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr) minmax(0,1fr);
+ align-items:center;gap:clamp(1rem,1.65vw,1.8rem)
+}
+main#content>.topic-head>.wrap>.ink{grid-column:1;grid-row:1;justify-self:start}
+main#content>.topic-head .topic-label{display:block;grid-column:2;grid-row:1;width:100%;min-width:0;text-align:center}
+main#content>.topic-head .jump{justify-content:center}
+main#content>.topic-head :is(.service-book,.topic-picker){grid-column:3;grid-row:1;margin:0;max-width:100%;justify-self:end}
+main#content>.topic-head .topic-picker select{max-width:100%}
+
+main>.full-locator>.locator-head{grid-column:1/-1;text-align:center}
+@media(min-width:851px){
+ main>.full-locator>.regional-map{grid-column:2;grid-row:2}
+ main>.full-locator>.office-list{grid-column:1;grid-row:2}
+}
+
+main:has(>.intro)>.intro h1,
+main:has(>.intro)>.belief h2,
+main:has(>.intro)>.voices h2,
+main:has(>.intro)>.insure h2,
+main:has(>.intro)>.locator h2{text-align:left}
+main:has(>.intro)>.voices>.wrap{max-width:1240px}
+
+@media(max-width:850px){
+ main#content>.titlebar.topic-head>.wrap{grid-template-columns:minmax(0,1fr);gap:.85rem}
+ main#content>.topic-head>.wrap>.ink{grid-column:1;grid-row:1;justify-self:center}
+ main#content>.topic-head .topic-label{grid-column:1;grid-row:2}
+ main#content>.topic-head :is(.service-book,.topic-picker){grid-column:1;grid-row:3;justify-self:center}
+ main#content>.topic-head .topic-picker{width:min(100%,360px)}
+ main#content>.topic-head .jump{margin-top:.75rem}
+ main:has(>.intro)>.voices>.wrap{max-width:650px}
+}
