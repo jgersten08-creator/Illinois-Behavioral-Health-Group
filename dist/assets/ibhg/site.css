@@ -189,7 +189,7 @@ h2+p{margin-top:1rem}
 .request-support a:hover{text-decoration:underline}
 /* Clinician profiles */
 .people section+section{margin-top:4.5rem;border-top:1px solid var(--stroke);padding-top:3.5rem}
-.people h2{font-size:clamp(2rem,2.58vw,2.75rem);margin-bottom:2.1rem}
+.people h2,.people .group-heading{font-size:clamp(2rem,2.58vw,2.75rem);line-height:1.16;margin-bottom:2.1rem}
 .roster{gap:3.1rem 2.4%;margin-top:0}
 .person-card{display:flex;align-items:flex-start;flex-direction:column;text-decoration:none}
 .person-card img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 20%;border-radius:var(--radius);background:#eee;transition:box-shadow .18s}
@@ -432,7 +432,10 @@ footer a:hover{color:var(--sea);text-decoration:underline}
  .person-card,.split,.offices article,.qa{break-inside:avoid}
 }
 /* Center clinician groups and featured practice leadership. */
-.clinician-directory>section>h2{text-align:center}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);clip-path:inset(50%);white-space:nowrap;border:0}
+.titlebar.clinician-links{padding-block:1.5rem}
+.clinician-links .jump{justify-content:center;margin-top:0}
+.clinician-directory>section>h2,.people .group-heading{text-align:center}
 .clinician-directory .person-card{align-items:center;text-align:center}
 .clinical-officer{display:flex;flex-direction:column;align-items:center;text-align:center}
 .clinical-officer>a{display:block;width:min(100%,338px)}
