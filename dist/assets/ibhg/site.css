@@ -432,8 +432,9 @@ footer a:hover{color:var(--sea);text-decoration:underline}
  .person-card,.split,.offices article,.qa{break-inside:avoid}
 }
 /* Center clinician groups and featured practice leadership. */
-.titlebar.team-title{padding-block:1.5rem}
+.titlebar.team-title{padding-block:1rem}
 .team-title h1{max-width:none;text-align:center}
+.people.clinician-directory{padding-top:1rem}
 .clinician-directory>section>h2,.people .group-heading{text-align:center}
 .clinician-directory .person-card{align-items:center;text-align:center}
 .clinical-officer{display:flex;flex-direction:column;align-items:center;text-align:center}
