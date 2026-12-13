@@ -1537,17 +1537,18 @@ main#content>.titlebar:not(.topic-head)>.wrap{display:block;text-align:center}
 main#content>.titlebar:not(.topic-head) :is(h1,p){margin-inline:auto}
 main#content>.titlebar .insurance-search{width:min(100%,620px);margin:1.6rem auto 0;text-align:left}
 
-/* Equal side columns keep the title centered between its icon and action. */
-main#content>.titlebar.topic-head>.wrap{
- display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr) minmax(0,1fr);
- align-items:center;gap:clamp(1rem,1.65vw,1.8rem)
+/* Page titles lead, with related links and actions grouped underneath. */
+main#content>.titlebar.topic-head>.wrap{display:block}
+main#content>.topic-head .topic-label{display:block;width:100%;min-width:0;text-align:center}
+main#content>.topic-head .topic-options{
+ display:flex;align-items:center;justify-content:center;flex-wrap:wrap;
+ gap:.75rem 1.65rem;margin-top:var(--page-support-gap);
 }
-main#content>.topic-head>.wrap>.ink{grid-column:1;grid-row:1;justify-self:start}
-main#content>.topic-head .topic-label{display:block;grid-column:2;grid-row:1;width:100%;min-width:0;text-align:center}
-main#content>.topic-head .jump{justify-content:center}
-main#content>.topic-head :is(.service-book,.topic-picker){grid-column:3;grid-row:1;margin:0;max-width:100%;justify-self:end}
+main#content>.topic-head .topic-options .jump{justify-content:center;align-items:center;margin:0}
+main#content>.topic-head .topic-options .jump a{display:inline-flex;align-items:center;min-height:40px}
+main#content>.topic-head .topic-options .all-services{display:inline-flex;margin:0;padding:0}
+main#content>.topic-head :is(.service-book,.topic-picker){margin:0;max-width:100%}
 main#content>.topic-head .topic-picker select{max-width:100%}
-main#content>.topic-head>.wrap>.all-services{grid-column:3;grid-row:1;justify-self:end}
 
 main>.full-locator>.locator-head{grid-column:1/-1;text-align:left}
 @media(min-width:851px){
@@ -1563,12 +1564,62 @@ main:has(>.intro)>.locator h2{text-align:left}
 main:has(>.intro)>.voices>.wrap{max-width:1240px}
 
 @media(max-width:850px){
- main#content>.titlebar.topic-head>.wrap{grid-template-columns:minmax(0,1fr);gap:.85rem}
- main#content>.topic-head>.wrap>.ink{grid-column:1;grid-row:1;justify-self:center}
- main#content>.topic-head .topic-label{grid-column:1;grid-row:2}
- main#content>.topic-head :is(.service-book,.topic-picker){grid-column:1;grid-row:3;justify-self:center}
  main#content>.topic-head .topic-picker{width:min(100%,360px)}
- main#content>.topic-head>.wrap>.all-services{grid-column:1;grid-row:3;justify-self:center;margin:0;padding-inline:0}
- main#content>.topic-head .jump{margin-top:.75rem}
  main:has(>.intro)>.voices>.wrap{max-width:650px}
+}
+
+/* Consistent breathing room and balanced icons beside page titles. */
+main#content{
+ --page-title-padding:clamp(2rem,3.5vw,3.25rem);
+ --page-content-gap:clamp(1rem,2vw,1.75rem);
+ --page-support-gap:1rem;
+}
+main#content>.titlebar{padding-block:var(--page-title-padding)}
+main#content>.titlebar>.wrap>p,
+main#content>.titlebar .topic-label>p,
+main#content>.titlebar .jump{margin-top:var(--page-support-gap)}
+main#content>.titlebar>.wrap>.kicker{justify-content:center;margin-bottom:var(--page-support-gap)}
+main#content>.titlebar .insurance-search{margin-top:1.25rem}
+main#content>.titlebar+:is(.contact-body,.questions,.plans),
+main#content>.titlebar+.wrap:not(:has([data-scene])){padding-top:var(--page-content-gap)}
+main#content>.titlebar .title-heading{
+ --title-icon-size:3.25rem;
+ display:grid;grid-template-columns:var(--title-icon-size) minmax(0,1fr) var(--title-icon-size);
+ align-items:center;column-gap:.85rem;width:fit-content;max-width:100%;margin-inline:auto;
+}
+main#content>.titlebar .title-heading>.title-icon{
+ grid-column:1;grid-row:1;width:var(--title-icon-size);height:var(--title-icon-size);margin:0;
+}
+main#content>.titlebar .title-icon svg{width:86%;height:86%;stroke-width:2.4}
+main#content>.titlebar .title-icon svg[viewBox="0 0 24 24"]{stroke-width:.85}
+main#content>.titlebar .title-heading>h1{
+ grid-column:2;grid-row:1;min-width:0;margin:0;text-align:center;
+}
+@media(max-width:735px){
+ main#content>.titlebar .title-heading{--title-icon-size:2.25rem;column-gap:.55rem}
+}
+
+/* Keep the Conditions treated portrait fully visible at every screen size. */
+main#content .questions aside.conditions-photo img{
+ display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:center;
+ mask-image:none;-webkit-mask-image:none;
+}
+
+/* One responsive scale for page titles and content section headings. */
+main#content{
+ --page-heading-size:clamp(2rem,calc(1.65rem + 1.75vw),3rem);
+ --section-heading-size:clamp(1.625rem,calc(1.3rem + 1.2vw),2.125rem);
+ --compact-heading-size:clamp(1.25rem,calc(1.1rem + .6vw),1.5rem);
+}
+main#content h1{
+ font-family:var(--display);font-size:var(--page-heading-size);font-weight:700;
+ line-height:1.15;letter-spacing:-.03em;hyphens:none;overflow-wrap:anywhere;text-wrap:balance;
+}
+main#content h2{
+ font-family:var(--display);font-size:var(--section-heading-size);font-weight:700;
+ line-height:1.2;letter-spacing:-.025em;
+}
+main#content :is(.care-link,.questions aside,.schedule,.therapy-towns) h2,
+main#content h2:is(.post-title,.resource-topic){
+ font-size:var(--compact-heading-size);line-height:1.25;
 }
