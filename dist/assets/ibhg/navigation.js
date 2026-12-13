@@ -180,7 +180,7 @@
       q.startsWith('trinity') ? 'For Trinity Health, call ' : 'No match in this list. Call ';
     if (q && !summary.length) {
       const tel=document.createElement('a');
-      tel.href='tel:8473299210';
+      tel.href='tel:+18473299210';
       tel.textContent='(847) 329-9210';
       status.append(tel,' to check your plan.');
     }
@@ -222,4 +222,77 @@
   };
   compact.addEventListener('change',refresh);
   refresh();
+})();
+
+// Preserve native calling and provide a useful fallback on desktop computers.
+(() => {
+  const desktop = matchMedia('(any-hover: hover) and (any-pointer: fine)');
+  const phone = 'tel:+18473299210';
+  const number = '(847) 329-9210';
+  const help = 'If your calling app does not open, dial this number on your phone or copy it to your calling app.';
+  let notice, message, copy, opener;
+  function dismiss() {
+    if (!notice || notice.hidden) return;
+    const restoreFocus = notice.contains(document.activeElement);
+    notice.hidden = true;
+    if (restoreFocus && opener?.isConnected) opener.focus({preventScroll:true});
+  }
+  function show(link) {
+    if (!notice) {
+      notice = document.createElement('aside');
+      notice.className = 'call-help';
+      notice.setAttribute('aria-labelledby','call-help-title');
+      const title = document.createElement('h2');
+      title.id = 'call-help-title';
+      title.textContent = 'Call our office';
+      const numberLink = document.createElement('a');
+      numberLink.className = 'call-help-number';
+      numberLink.href = phone;
+      numberLink.textContent = number;
+      message = document.createElement('p');
+      message.setAttribute('role','status');
+      message.setAttribute('aria-live','polite');
+      copy = document.createElement('button');
+      copy.type = 'button';
+      copy.className = 'call-help-copy';
+      copy.textContent = 'Copy number';
+      copy.addEventListener('click',async () => {
+        copy.disabled = true;
+        try {
+          await navigator.clipboard.writeText(number);
+          message.textContent = 'Phone number copied. You can paste it into your calling app.';
+          copy.textContent = 'Copied';
+        } catch {
+          message.textContent = 'Select the number above to copy it, or dial it on your phone.';
+        } finally {
+          copy.disabled = false;
+        }
+      });
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.className = 'call-help-close';
+      close.setAttribute('aria-label','Close call help');
+      close.textContent = '\u00d7';
+      close.addEventListener('click',dismiss);
+      notice.append(title,numberLink,message,copy,close);
+      document.body.append(notice);
+    }
+    if (!notice.contains(link)) opener = link;
+    message.textContent = help;
+    copy.textContent = 'Copy number';
+    notice.hidden = false;
+  }
+  document.addEventListener('click',event => {
+    if (!desktop.matches || event.defaultPrevented || event.button !== 0 ||
+        event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    const link = event.target.closest?.('a[href="tel:+18473299210"]');
+    if (link) {
+      show(link); // Do not cancel or replace the native tel: navigation.
+      if (event.detail === 0) copy.focus({preventScroll:true});
+    }
+  });
+  document.addEventListener('keydown',event => {
+    if (event.key === 'Escape') dismiss();
+  });
+  desktop.addEventListener('change',() => { if (!desktop.matches) dismiss(); });
 })();
