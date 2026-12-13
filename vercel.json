@@ -23,6 +23,5 @@
         }
       ]
     }
-  ],
-  "ignoreCommand": "test -f .github/website-import/manifest.json"
+  ]
 }
