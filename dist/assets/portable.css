@@ -1,0 +1,16 @@
+/* Small migration-only additions; the original site's styling is preserved. */
+.portable-form-notice {
+  padding: 18px 22px;
+  margin: 0 0 24px;
+  border: 1px solid #a8bcc0;
+  border-left: 4px solid #607e9d;
+  background: #f5f8fa;
+  color: #293a45;
+  font: 16px/1.6 Arial, sans-serif;
+}
+.portable-form-notice p { margin: 0; }
+.portable-form-notice a { color: #385f7e; text-decoration: underline; }
+[data-portable-form] button:disabled { cursor: not-allowed; opacity: .65; }
+[data-portable-form] input:disabled,
+[data-portable-form] textarea:disabled { cursor: not-allowed; }
+@media print { .portable-form-notice { background: white; color: black; } }

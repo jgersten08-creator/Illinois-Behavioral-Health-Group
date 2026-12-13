@@ -1,0 +1,48 @@
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: italic;
+  font-weight: 300;
+  src: url(/assets/fonts/4iCp6KVjbNBYlgoKejZftVyPN4Q-baba97a526.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: italic;
+  font-weight: 400;
+  src: url(/assets/fonts/4iCu6KVjbNBYlgoKej70l0w-f0a9f64d2c.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: italic;
+  font-weight: 500;
+  src: url(/assets/fonts/4iCp6KVjbNBYlgoKejYHtFyPN4Q-e753121a7d.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: italic;
+  font-weight: 700;
+  src: url(/assets/fonts/4iCp6KVjbNBYlgoKejZPslyPN4Q-7fe448ffe4.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 300;
+  src: url(/assets/fonts/4iCv6KVjbNBYlgoC1CzjsGyI-5b0dcfebd4.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 400;
+  src: url(/assets/fonts/4iCs6KVjbNBYlgoKfw7z-352e461517.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 500;
+  src: url(/assets/fonts/4iCv6KVjbNBYlgoCjC3jsGyI-08aa12dc91.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 700;
+  src: url(/assets/fonts/4iCv6KVjbNBYlgoCxCvjsGyI-787883e739.ttf) format('truetype');
+}

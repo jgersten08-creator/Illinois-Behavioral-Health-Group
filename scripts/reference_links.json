@@ -1,0 +1,614 @@
+{
+  "http://www.aacap.org/": [
+    "https://www.aacap.org/",
+    ""
+  ],
+  "http://www.aamft.org/": [
+    "https://www.aamft.org/",
+    ""
+  ],
+  "http://www.counseling.org/": [
+    "https://www.counseling.org/",
+    ""
+  ],
+  "http://www.psych.org/": [
+    "https://www.psychiatry.org/",
+    ""
+  ],
+  "http://www.apa.org/": [
+    "https://www.apa.org/",
+    ""
+  ],
+  "http://www.psychologicalscience.org/": [
+    "https://www.psychologicalscience.org/",
+    "Association for Psychological Science"
+  ],
+  "http://www.samhsa.gov/": [
+    "https://www.samhsa.gov/about/offices-centers/cmhs",
+    ""
+  ],
+  "http://www.mentalhealthamerica.net/": [
+    "https://mhanational.org/",
+    ""
+  ],
+  "http://www.mentalhealth.gov/": [
+    "https://www.samhsa.gov/mental-health",
+    "Mental health information from SAMHSA"
+  ],
+  "http://www.nimh.nih.gov/": [
+    "https://www.nimh.nih.gov/",
+    ""
+  ],
+  "http://www.nmha.org/": [
+    "https://mhanational.org/getting-mental-health-help/",
+    "Finding help through Mental Health America"
+  ],
+  "http://www.nationaleatingdisorders.org/": [
+    "https://www.nationaleatingdisorders.org/",
+    ""
+  ],
+  "http://www.sleepfoundation.org/": [
+    "https://www.thensf.org/",
+    ""
+  ],
+  "http://www.healthywomen.org/": [
+    "https://www.healthywomen.org/",
+    "HealthyWomen"
+  ],
+  "http://www.nctsn.org/trauma-types/terrorism": [
+    "https://www.nctsn.org/what-is-child-trauma/trauma-types/terrorism-and-violence",
+    "National Child Traumatic Stress Network"
+  ],
+  "http://www.nami.org/": [
+    "https://www.nami.org/",
+    "National Alliance on Mental Illness (NAMI)"
+  ],
+  "http://www.cdc.gov/": [
+    "https://www.cdc.gov/index.html",
+    ""
+  ],
+  "http://www.afsp.org/": [
+    "https://afsp.org/",
+    ""
+  ],
+  "http://www.save.org/": [
+    "https://www.save.org/",
+    ""
+  ],
+  "http://www.metanoia.org/suicide/": [
+    "https://www.metanoia.org/suicide/",
+    ""
+  ],
+  "http://www.pendulum.org/": [
+    "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+    "Bipolar disorder information from NIMH"
+  ],
+  "http://www.apa.org/topics/depress/recover.aspx": [
+    "https://www.apa.org/topics/depression/recover",
+    "Depression and how therapy can help"
+  ],
+  "http://www.depressionscreen.org/": [
+    "https://screening.mhanational.org/screening-tools/depression/",
+    "Depression screening"
+  ],
+  "http://www.dbsalliance.org/": [
+    "https://www.dbsalliance.org/",
+    ""
+  ],
+  "http://www.apa.org/pubinfo/panic.html": [
+    "https://www.apa.org/topics/anxiety/panic-disorder",
+    "Questions about panic disorder"
+  ],
+  "http://www.beyondocd.org/": [
+    "https://beyondocd.org/",
+    ""
+  ],
+  "http://www.ocfoundation.org/": [
+    "https://iocdf.org/",
+    ""
+  ],
+  "http://www.bfrb.org/": [
+    "https://www.bfrb.org/",
+    "TLC Foundation for Body-Focused Repetitive Behaviors"
+  ],
+  "http://www.ptsd.va.gov/": [
+    "https://www.ptsd.va.gov/",
+    ""
+  ],
+  "http://www.giveanhour.org/": [
+    "https://giveanhour.org/",
+    "Give an Hour for veterans and their families"
+  ],
+  "http://www.realwarriors.net/": [
+    "https://dha.mil/RealWarriors",
+    "Real Warriors Campaign for veterans and their families"
+  ],
+  "http://www.giftfromwithin.org/": [
+    "https://www.giftfromwithin.org/",
+    ""
+  ],
+  "http://www.sidran.org/": [
+    "https://www.traumaticstressinstitute.org/sidran-redirect/",
+    "Sidran Institute resources"
+  ],
+  "http://www.aa.org/": [
+    "https://www.aa.org/",
+    ""
+  ],
+  "http://netaddiction.com/": [
+    "https://netaddiction.com/",
+    "Center for Internet Addiction"
+  ],
+  "http://www.well.com/user/woa/": [
+    "https://people.well.com/user/woa/",
+    ""
+  ],
+  "http://www.eatright.org/": [
+    "https://www.eatright.org/",
+    "Academy of Nutrition and Dietetics"
+  ],
+  "http://www.mentalhelp.net/poc/center_index.php?id=8": [
+    "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders",
+    "Personality disorders from the American Psychiatric Association"
+  ],
+  "http://www.healthofchildren.com/P/Personality-Disorders.html": [
+    "https://medlineplus.gov/personalitydisorders.html",
+    "Personality disorders from MedlinePlus"
+  ],
+  "http://www.add.org/": [
+    "https://add.org/",
+    "Attention Deficit Disorder Association (ADDA)"
+  ],
+  "http://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd/index.shtml": [
+    "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd",
+    "ADHD information from NIMH"
+  ],
+  "http://www.childhelp.org/": [
+    "https://childhelp.org/",
+    "Childhelp"
+  ],
+  "http://www.apa.org/topics/trauma/memories.aspx": [
+    "https://www.apa.org/topics/trauma/memories",
+    "Questions about memories of childhood abuse"
+  ],
+  "http://www.ndvh.org/": [
+    "https://www.thehotline.org/",
+    "National Domestic Violence Hotline"
+  ],
+  "http://spinwarp.ucsd.edu/NeuroWeb/": [
+    "https://medlineplus.gov/developmentaldisabilities.html",
+    "Developmental disabilities from MedlinePlus"
+  ],
+  "http://dsm.psychiatryonline.org/doi/book/10.1176/appi.books.9780890425596": [
+    "https://www.psychiatry.org/psychiatrists/practice/dsm",
+    "Diagnostic and Statistical Manual of Mental Disorders (DSM)"
+  ],
+  "http://www.drugwatch.com/": [
+    "https://www.drugwatch.com/",
+    "Drugwatch information on medications and side effects"
+  ],
+  "https://medlineplus.gov/encyclopedia.html": [
+    "https://medlineplus.gov/encyclopedia.html",
+    "MedlinePlus Medical Encyclopedia"
+  ],
+  "http://mentalhealth.com/p30.html": [
+    "https://www.mentalhealth.com/library/medications",
+    "MentalHealth.com medication guide"
+  ],
+  "http://www.pdrhealth.com/home/home.aspx": [
+    "https://www.pdr.net/",
+    "Prescribers’ Digital Reference (PDR)"
+  ],
+  "http://www.nlm.nih.gov/medlineplus/druginformation.html": [
+    "https://medlineplus.gov/druginformation.html",
+    "MedlinePlus drug information"
+  ],
+  "http://ods.od.nih.gov/Health_information/Vitamin_and_Mineral_Supplement_Fact_Sheets.aspx": [
+    "https://ods.od.nih.gov/factsheets/list-VitaminsMinerals/",
+    "Vitamin and mineral fact sheets"
+  ],
+  "http://peoplespharmacy.com/": [
+    "https://www.peoplespharmacy.com/",
+    "The People’s Pharmacy"
+  ],
+  "http://healthywomen.org/": [
+    "https://www.healthywomen.org/",
+    "HealthyWomen"
+  ],
+  "http://womenheart.org/": [
+    "https://www.womenheart.org/",
+    "WomenHeart"
+  ],
+  "http://womenshealth.gov/": [
+    "https://womenshealth.gov/",
+    "Office on Women’s Health"
+  ],
+  "https://power-surge.co/": [
+    "https://power-surge.co/",
+    "Power Surge"
+  ],
+  "http://acefitness.org/": [
+    "https://www.acefitness.org/",
+    "American Council on Exercise"
+  ],
+  "http://webmd.com/": [
+    "https://www.webmd.com/",
+    ""
+  ],
+  "http://ncbi.nlm.nih.gov/": [
+    "https://ncbi.nlm.nih.gov/",
+    ""
+  ],
+  "http://yourdiseaserisk.com/": [
+    "https://siteman.wustl.edu/prevention/ydr/",
+    "Your Disease Risk from Siteman Cancer Center"
+  ],
+  "http://mayoclinic.com/": [
+    "https://www.mayoclinic.org/",
+    ""
+  ],
+  "http://dukeintegrativemedicine.org/": [
+    "https://www.dukehealth.org/locations/duke-integrative-medicine-center",
+    "Duke Integrative Medicine Center"
+  ],
+  "http://cancer.org/": [
+    "https://www.cancer.org/",
+    ""
+  ],
+  "http://cancer.gov/": [
+    "https://www.cancer.gov/",
+    ""
+  ],
+  "http://www.cdc.gov/cfs/": [
+    "https://www.cdc.gov/me-cfs/about/index.html",
+    "Chronic fatigue syndrome (ME/CFS)"
+  ],
+  "https://www.ncbi.nlm.nih.gov/pubmed/11697022": [
+    "https://pubmed.ncbi.nlm.nih.gov/11697022/",
+    ""
+  ],
+  "https://www.ncbi.nlm.nih.gov/pubmed/20594781": [
+    "https://pubmed.ncbi.nlm.nih.gov/20594781/",
+    ""
+  ],
+  "https://www.ncbi.nlm.nih.gov/pubmed/24035939": [
+    "https://pubmed.ncbi.nlm.nih.gov/24035939/",
+    ""
+  ],
+  "https://www.ncbi.nlm.nih.gov/pubmed/10975959": [
+    "https://pubmed.ncbi.nlm.nih.gov/10975959/",
+    ""
+  ],
+  "https://www.psychiatry.org/patients-families/what-is-telepsychiatry": [
+    "https://www.psychiatry.org/patients-families/telepsychiatry",
+    "Telepsychiatry · American Psychiatric Association"
+  ],
+  "https://health.usnews.com/wellness/food/articles/best-immunity-boosters": [
+    null,
+    "Immunity and nutrition · U.S. News & World Report"
+  ],
+  "https://heavy.com/health/immunity-boosters/": [
+    "https://heavy.com/health/immunity-boosters/",
+    "Immune health · Heavy"
+  ],
+  "https://www.health.harvard.edu/staying-healthy/how-to-boost-your-immune-system/": [
+    "https://www.health.harvard.edu/staying-healthy/how-to-boost-your-immune-system/",
+    "How the immune system works · Harvard Health"
+  ],
+  "https://www.healthline.com/nutrition/11-proven-health-benefits-of-garlic": [
+    "https://www.healthline.com/nutrition/11-proven-health-benefits-of-garlic",
+    "Garlic and health · Healthline"
+  ],
+  "https://www.medicalnewstoday.com/articles/265853": [
+    "https://www.medicalnewstoday.com/articles/265853",
+    "Uses and effects of garlic · Medical News Today"
+  ],
+  "https://www.healthgrades.com/right-care/food-nutrition-and-diet/8-surprising-health-benefits-of-garlic": [
+    "https://www.healthgrades.com/right-care/food-nutrition-and-diet/8-surprising-health-benefits-of-garlic",
+    "Garlic and nutrition · Healthgrades"
+  ],
+  "https://www.performancehealth.com/articles/20-family-fitness-ideas-beyond-the-gym": [
+    "https://www.performancehealth.com/articles/20-family-fitness-ideas-beyond-the-gym",
+    "Activities for family fitness · Performance Health"
+  ],
+  "https://wellnessmama.com/12284/family-exercise/": [
+    "https://wellnessmama.com/12284/family-exercise/",
+    "Exercising together · Wellness Mama"
+  ],
+  "https://www.acefitness.org/education-and-resources/lifestyle/blog/7538/family-fitness-during-covid-19/": [
+    "https://www.acefitness.org/education-and-resources/lifestyle/blog/7538/family-fitness-during-covid-19/",
+    "Family fitness · American Council on Exercise"
+  ],
+  "https://www.psychologytoday.com/us/blog/biofeedback-and-mindfulness-in-everyday-life/202003/77-strategies-working-home-during-covid-19": [
+    "https://www.psychologytoday.com/us/blog/biofeedback-and-mindfulness-in-everyday-life/202003/77-strategies-working-home-during-covid-19",
+    "Working from home · Psychology Today"
+  ],
+  "https://www.cnbc.com/2020/03/17/working-at-home-with-kids-during-covid-19-crisis-with-kids-underfoot.html": [
+    null,
+    "Working from home with children · CNBC"
+  ],
+  "https://www.goodtherapy.org/blog/how-does-online-couples-therapy-work": [
+    "https://www.goodtherapy.org/blog/how-does-online-couples-therapy-work",
+    "How online couples therapy works · GoodTherapy"
+  ],
+  "https://tacomachristiancounseling.com/articles/does-online-couples-therapy-work": [
+    "https://tacomachristiancounseling.com/articles/does-online-couples-therapy-work",
+    "Online couples therapy · Tacoma Christian Counseling"
+  ],
+  "https://www.psychologytoday.com/us/blog/fulfillment-any-age/201203/5-principles-effective-couples-therapy": [
+    "https://www.psychologytoday.com/us/blog/fulfillment-any-age/201203/5-principles-effective-couples-therapy",
+    "Principles of couples therapy · Psychology Today"
+  ],
+  "https://www.webmd.com/connect-to-care/addiction-treatment-recovery/successful-treatments-for-addiction": [
+    null,
+    "Treatment for addiction · WebMD"
+  ],
+  "https://americanaddictioncenters.org/therapy-treatment": [
+    "https://americanaddictioncenters.org/therapy-treatment",
+    "Therapy for substance use · American Addiction Centers"
+  ],
+  "https://www.medicalnewstoday.com/articles/323468": [
+    "https://www.medicalnewstoday.com/articles/323468",
+    "Treatment and recovery · Medical News Today"
+  ],
+  "https://www.turramurraphysiotherapy.com.au/watch-your-gardening-form-this-spring-with-a-healthy-back/": [
+    null,
+    "Back care while gardening · Turramurra Physiotherapy"
+  ],
+  "https://www.prevention.com/life/a20479080/pain-relief-tips-for-pain-free-gardening/": [
+    "https://www.prevention.com/life/a20479080/pain-relief-tips-for-pain-free-gardening/",
+    "Gardening and pain prevention · Prevention"
+  ],
+  "https://www.psychologytoday.com/us/blog/once-upon-child/201605/helping-children-cope-divorce": [
+    "https://www.psychologytoday.com/us/blog/once-upon-child/201605/helping-children-cope-divorce",
+    "Helping children through divorce · Psychology Today"
+  ],
+  "https://blogs.psychcentral.com/divorce/2020/06/divorce-making-children-our-focus/": [
+    null,
+    "Focusing on children during divorce · Psych Central"
+  ],
+  "https://www.psychologytoday.com/us/blog/how-raise-happy-cooperative-child/201302/8-strategies-helping-kids-adjust-divorce": [
+    "https://www.psychologytoday.com/us/blog/how-raise-happy-cooperative-child/201302/8-strategies-helping-kids-adjust-divorce",
+    "Adjusting to divorce · Psychology Today"
+  ],
+  "https://www.psychologytoday.com/intl/blog/the-path-passionate-happiness/202106/how-reduce-your-pre-holiday-stress": [
+    "https://www.psychologytoday.com/intl/blog/the-path-passionate-happiness/202106/how-reduce-your-pre-holiday-stress",
+    "Preparing for holiday stress · Psychology Today"
+  ],
+  "https://www.mayoclinic.org/healthy-lifestyle/stress-management/in-depth/stress/art-20047544": [
+    null,
+    "Managing stress around the holidays · Mayo Clinic"
+  ],
+  "https://www.hopkinsmedicine.org/health/wellness-and-prevention/4-mindful-tips-to-destress-this-holiday-season": [
+    "https://www.hopkinsmedicine.org/health/wellness-and-prevention/4-mindful-tips-to-destress-this-holiday-season",
+    "Mindfulness during the holidays · Johns Hopkins Medicine"
+  ],
+  "https://positivepsychology.com/goal-setting-counseling-therapy/": [
+    "https://positivepsychology.com/goal-setting-counseling-therapy/",
+    "Setting goals in therapy · PositivePsychology.com"
+  ],
+  "https://www.psychologytoday.com/us/blog/notes-self/201308/how-set-goals": [
+    "https://www.psychologytoday.com/us/blog/notes-self/201308/how-set-goals",
+    "How to set goals · Psychology Today"
+  ],
+  "https://www.psychologytoday.com/us/blog/functioning-flourishing/201706/are-you-setting-the-right-goals": [
+    "https://www.psychologytoday.com/us/blog/functioning-flourishing/201706/are-you-setting-the-right-goals",
+    "Choosing personal goals · Psychology Today"
+  ],
+  "https://www.marriage.com/advice/physical-intimacy/how-sex-therapy-can-help-build-more-intimacy/": [
+    "https://www.marriage.com/advice/physical-intimacy/how-sex-therapy-can-help-build-more-intimacy/",
+    "Sex therapy and intimacy · Marriage.com"
+  ],
+  "https://blogs.psychcentral.com/relationships/2015/01/sexual-reintegration-therapy-healing-solutions-for-sex-and-porn-addiction/": [
+    null,
+    "Therapy and intimacy · Psych Central"
+  ],
+  "https://www.healthline.com/health/sex-therapy": [
+    "https://www.healthline.com/health/sex-therapy",
+    "Sex therapy techniques · Healthline"
+  ],
+  "https://pro.psychcentral.com/therapy-in-the-time-of-covid-19/": [
+    null,
+    "Therapy during COVID-19 · Psych Central"
+  ],
+  "https://health.usnews.com/wellness/for-parents/articles/protect-your-familys-mental-health-during-the-covid-19-pandemic": [
+    null,
+    "Family mental health during COVID-19 · U.S. News & World Report"
+  ],
+  "https://psychcentral.com/lib/about-family-therapy/": [
+    "https://psychcentral.com/lib/about-family-therapy/",
+    "Family therapy · Psych Central"
+  ],
+  "https://www.ucihealth.org/news/2020/03/covid-19-anxiety": [
+    "https://www.ucihealth.org/news/2020/03/covid-19-anxiety",
+    "Managing pandemic stress · UCI Health"
+  ],
+  "https://www.health.state.mn.us/communities/ep/behavioral/stress_covid19.pdf": [
+    null,
+    "Coping with stress · Minnesota Department of Health"
+  ],
+  "https://www.health.harvard.edu/blog/eating-during-covid-19-improve-your-mood-and-lower-stress-2020040719409": [
+    "https://www.health.harvard.edu/blog/eating-during-covid-19-improve-your-mood-and-lower-stress-2020040719409",
+    "Nutrition and mood · Harvard Health"
+  ],
+  "https://nutrition.org/how-to-stay-fit-and-healthy-during-coronavirus-covid-19-pandemic/": [
+    "https://nutrition.org/how-to-stay-fit-and-healthy-during-coronavirus-covid-19-pandemic/",
+    "Staying active at home · American Society for Nutrition"
+  ],
+  "https://theconversation.com/how-to-stay-fit-and-active-at-home-during-the-coronavirus-self-isolation-134044": [
+    null,
+    "Physical activity during isolation · The Conversation"
+  ],
+  "https://www.intuitiveeating.org/what-is-intuitive-eating-tribole/": [
+    "https://www.intuitiveeating.org/what-is-intuitive-eating-tribole/",
+    "An introduction to intuitive eating · Intuitive Eating"
+  ],
+  "https://www.houseofwellness.com.au/health/dieting/intuitive-eating-and-weight-loss": [
+    null,
+    "Intuitive eating and weight · The House of Wellness"
+  ],
+  "https://gastricbypassgal.com/does-intuitive-eating-work/": [
+    null,
+    "Intuitive eating · Gastric Bypass Gal"
+  ],
+  "https://www.apa.org/topics/manage-stress-social-support": [
+    "https://www.apa.org/topics/manage-stress-social-support",
+    "Building social support · American Psychological Association"
+  ],
+  "https://psychcentral.com/lib/social-support-is-critical-for-depression-recovery/": [
+    "https://psychcentral.com/lib/social-support-is-critical-for-depression-recovery/",
+    "Social support and depression · Psych Central"
+  ],
+  "https://www.mhanational.org/stay-connected": [
+    "https://www.mhanational.org/stay-connected",
+    "Staying connected · Mental Health America"
+  ],
+  "https://www.verywellmind.com/social-support-for-psychological-health-4119970": [
+    "https://www.verywellmind.com/social-support-for-psychological-health-4119970",
+    "Social support and well-being · Verywell Mind"
+  ],
+  "https://www.psychologytoday.com/us/blog/the-angry-therapist/201701/why-i-think-all-men-need-therapy": [
+    "https://www.psychologytoday.com/us/blog/the-angry-therapist/201701/why-i-think-all-men-need-therapy",
+    "Men and therapy · Psychology Today"
+  ],
+  "https://www.goodtherapy.org/learn-about-therapy/issues/men-issues/men-therapy": [
+    "https://www.goodtherapy.org/learn-about-therapy/issues/men-issues/men-therapy",
+    "Therapy for men · GoodTherapy"
+  ],
+  "https://www.psychologytoday.com/us/blog/fear-intimacy/201909/men-and-psychotherapy": [
+    "https://www.psychologytoday.com/us/blog/fear-intimacy/201909/men-and-psychotherapy",
+    "Men and psychotherapy · Psychology Today"
+  ],
+  "https://www.anthem.com/blog/living-healthy/benefits-of-working-with-a-registered-dietitian-nutritionist/": [
+    null,
+    "Working with a registered dietitian · Anthem"
+  ],
+  "http://www.grossmanwellness.com/the-benefits-of-working-with-a-nutritionist/": [
+    "https://www.grossmanwellness.com/the-benefits-of-working-with-a-nutritionist/",
+    "Working with a nutritionist · Grossman Wellness Center"
+  ],
+  "https://www.shape.com/healthy-eating/diet-tips/benefits-seeing-nutritionist-registered-dietitian": [
+    "https://www.shape.com/healthy-eating/diet-tips/benefits-seeing-nutritionist-registered-dietitian",
+    "Choosing a dietitian · Shape"
+  ],
+  "https://www.psychologytoday.com/us/blog/millennial-media/201901/14-benefits-teletherapy-clients": [
+    "https://www.psychologytoday.com/us/blog/millennial-media/201901/14-benefits-teletherapy-clients",
+    "Teletherapy for clients · Psychology Today"
+  ],
+  "https://psychcentral.com/blog/is-now-a-good-time-to-try-telehealth-or-online-therapy/": [
+    null,
+    "Considering telehealth · Psych Central"
+  ],
+  "https://www.psychologytoday.com/us/blog/hope-resilience/202005/covid-19-mental-health-effects-children-and-adolescents": [
+    "https://www.psychologytoday.com/us/blog/hope-resilience/202005/covid-19-mental-health-effects-children-and-adolescents",
+    "Children and the pandemic · Psychology Today"
+  ],
+  "https://www.psychologytoday.com/us/blog/the-intelligent-divorce/202004/how-covid-19-affects-marriage-and-how-adapt": [
+    "https://www.psychologytoday.com/us/blog/the-intelligent-divorce/202004/how-covid-19-affects-marriage-and-how-adapt",
+    "Marriage during COVID-19 · Psychology Today"
+  ],
+  "https://www.psychologytoday.com/us/blog/facing-trauma-together/202008/why-parents-need-time-play-during-covid-19": [
+    "https://www.psychologytoday.com/us/blog/facing-trauma-together/202008/why-parents-need-time-play-during-covid-19",
+    "Play and parenting · Psychology Today"
+  ],
+  "https://psychcentral.com/lib/an-overview-of-sex-therapy#1": [
+    "https://psychcentral.com/reviews/online-sex-therapy",
+    "Online sex therapy · Psych Central"
+  ],
+  "https://www.psychologytoday.com/us/blog/stress-and-sex/202012/proven-path-solving-many-80-percent-sexual-problems": [
+    "https://www.psychologytoday.com/us/blog/stress-and-sex/202012/proven-path-solving-many-80-percent-sexual-problems",
+    "Sexual health and relationships · Psychology Today"
+  ],
+  "https://www.goodtherapy.org/learn-about-therapy/modes/sex-therapy": [
+    "https://www.goodtherapy.org/learn-about-therapy/modes/sex-therapy",
+    "Understanding sex therapy · GoodTherapy"
+  ],
+  "https://www.gottman.com/about/the-gottman-method/": [
+    "https://www.gottman.com/about/the-gottman-method/",
+    "The Gottman Method · The Gottman Institute"
+  ],
+  "https://www.psychologytoday.com/us/therapy-types/the-gottman-method": [
+    "https://www.psychologytoday.com/us/therapy-types/the-gottman-method",
+    "Gottman therapy · Psychology Today"
+  ],
+  "https://www.goodtherapy.org/learn-about-therapy/types/gottman-method": [
+    "https://www.goodtherapy.org/learn-about-therapy/types/gottman-method",
+    "The Gottman approach · GoodTherapy"
+  ],
+  "https://www.betterhelp.com/advice/trauma/what-is-trauma-therapy-and-how-does-it-work/": [
+    "https://www.betterhelp.com/advice/trauma/what-is-trauma-therapy-and-how-does-it-work/",
+    "Types of trauma therapy · BetterHelp"
+  ],
+  "https://pro.psychcentral.com/trauma-therapy-101-the-basics/": [
+    null,
+    "How trauma therapy works · Psych Central"
+  ],
+  "https://blogs.psychcentral.com/caregivers/2019/08/7-signs-trauma-has-you-stuck/": [
+    null,
+    "Understanding the effects of trauma · Psych Central"
+  ],
+  "https://www.hackensackmeridianhealth.org/HealthU/2020/03/23/8-healthy-habits-for-working-from-home/": [
+    null,
+    "Healthy work habits at home · Hackensack Meridian Health"
+  ],
+  "https://www.everydayhealth.com/healthy-living/your-work-from-home-survival-guide-for-self-care/": [
+    null,
+    "Self-care while working from home · Everyday Health"
+  ],
+  "https://www.forbes.com/sites/briannawiest/2020/05/11/how-to-maintain-your-mental-health-while-working-from-home/?sh=6fbc8f0e4de2": [
+    null,
+    "Mental health when working from home · Forbes"
+  ],
+  "https://blog.taylorstudymethod.com/mindfulness-and-emotional-regulation/": [
+    "https://blog.taylorstudymethod.com/mindfulness-and-emotional-regulation/",
+    "Mindfulness and emotions · Taylor Study Method"
+  ],
+  "https://hbr.org/2017/12/how-to-control-your-emotions-during-a-difficult-conversation": [
+    "https://hbr.org/2017/12/how-to-control-your-emotions-during-a-difficult-conversation",
+    "Emotions during difficult conversations · Harvard Business Review"
+  ],
+  "https://mentalhealthmatch.com/articles/skills/what-is-mindfulness-and-how-to-use-it-to-regulate-emotions": [
+    "https://mentalhealthmatch.com/articles/skills/what-is-mindfulness-and-how-to-use-it-to-regulate-emotions",
+    "A mindful walk · Mental Health Match"
+  ],
+  "https://myottawatherapist.com/2021/03/04/how-to-self-regulate-during-a-difficult-conversation/": [
+    null,
+    "Self-regulation during difficult conversations · My Ottawa Therapist"
+  ],
+  "https://www.goodtherapy.org/blog/how-therapy-dogs-can-improve-well-being-0527137": [
+    "https://www.goodtherapy.org/blog/how-therapy-dogs-can-improve-well-being-0527137",
+    "How therapy dogs support well-being · GoodTherapy"
+  ],
+  "https://www.health.harvard.edu/mind-and-mood/the-power-of-forgiveness": [
+    "https://www.health.harvard.edu/mind-and-mood/the-power-of-forgiveness",
+    "Forgiveness · Harvard Health"
+  ],
+  "https://www.hope-wellness.com/blog/hard-relationship-conversations": [
+    "https://www.hope-wellness.com/blog/hard-relationship-conversations",
+    "Having difficult conversations · Hope+Wellness"
+  ],
+  "https://www.nicabm.com/how-mindfulness-works-to-regulate-emotion-in-your-brain/": [
+    "https://www.nicabm.com/how-mindfulness-works-to-regulate-emotion-in-your-brain/",
+    "Mindfulness and the brain · NICABM"
+  ],
+  "https://www.psychologytoday.com/us/blog/complicated-love/202006/the-healing-power-forgiveness": [
+    "https://www.psychologytoday.com/us/blog/complicated-love/202006/the-healing-power-forgiveness",
+    "Forgiveness and healing · Psychology Today"
+  ],
+  "https://www.therapydogs.com/the-surprising-benefits-of-therapy-dogs-this-2022/": [
+    "https://www.therapydogs.com/the-surprising-benefits-of-therapy-dogs-this-2022/",
+    "The benefits of therapy dogs · Alliance of Therapy Dogs"
+  ],
+  "https://www.verywellmind.com/the-benefits-of-forgiveness-3144954": [
+    "https://www.verywellmind.com/the-benefits-of-forgiveness-3144954",
+    "Benefits of forgiveness · Verywell Mind"
+  ],
+  "https://www.verywellmind.com/therapy-dogs-benefits-2615438": [
+    "https://www.verywellmind.com/therapy-dogs-benefits-2615438",
+    "Therapy dogs and health · Verywell Mind"
+  ],
+  "https://accreditation.apa.org": [
+    "https://accreditation.apa.org",
+    "APA Commission on Accreditation"
+  ]
+}

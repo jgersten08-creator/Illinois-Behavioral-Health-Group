@@ -1,0 +1,37 @@
+// Verify the old route map without starting a server or contacting any site.
+import {readFileSync,existsSync} from 'node:fs';
+import {strict as assert} from 'node:assert';
+import {createRouteMap,resolveTarget} from './serve.mjs';
+import {runInNewContext} from 'node:vm';
+const root=new URL('../',import.meta.url);
+const read=p=>readFileSync(new URL(p,root),'utf8');
+const records=JSON.parse(read('provenance/pages.json'));
+const routes=createRouteMap(records);
+const fallback=read('dist/assets/portable.js');
+let archives=0;
+assert.equal(routes.size,records.length);
+for(const entry of records){
+  const u=new URL(entry.source_url);
+  assert.equal(u.origin,'https://illinoisbhg.com');
+  assert(existsSync(new URL('dist/'+entry.output,root)));
+  for(const suffix of ['',(u.search?'&':'?')+'utm_source=link-test']){
+    const hit=resolveTarget(u.pathname+u.search+suffix,routes);
+    assert.equal(hit.status,200);
+    assert.equal(hit.relativePath,entry.output);
+  }
+  if(u.search){
+    ++archives;
+    const expected='/'+entry.output.replace(/index\.html$/,'');
+    assert.equal(resolveTarget(expected,routes).status,200);
+    for(const search of [u.search,'?utm_source=check&'+u.search.slice(1).split('&').reverse().join('&')]){
+      let replaced;
+      runInNewContext(fallback,{URLSearchParams,document:{addEventListener(){}},location:{pathname:u.pathname,search,hash:'#article',replace(path){replaced=path}}});
+      assert.equal(replaced,expected+'#article');
+    }
+  }
+}
+assert.equal(archives,51);
+for(const unknown of ['/blog?categories=not-a-category','/blog?page=987654','/blog?page=2&page=3']){
+  assert.equal(resolveTarget(unknown,routes).status,404);
+}
+console.log('Original URL map passed for',records.length,'addresses, including',archives,'archive views. Browser fallback also passed for these archives.');

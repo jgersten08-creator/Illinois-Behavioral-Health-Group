@@ -1,0 +1,42 @@
+{
+  "corrected_links": [
+    {
+      "page": "assessments/index.html",
+      "original": "https://brightervisionthemeassetsprod.com/add-adhd-counseling",
+      "replacement": "/add-adhd-counseling",
+      "reason": "Source page link incorrectly used the theme CDN instead of the existing content URL."
+    },
+    {
+      "page": "assessments/index.html",
+      "original": "https://brightervisionthemeassetsprod.com/autism",
+      "replacement": "/autism",
+      "reason": "Source page link incorrectly used the theme CDN instead of the existing content URL."
+    },
+    {
+      "page": "assessments/index.html",
+      "original": "https://brightervisionthemeassetsprod.com/counseling-for-anxiety",
+      "replacement": "/counseling-for-anxiety",
+      "reason": "Source page link incorrectly used the theme CDN instead of the existing content URL."
+    },
+    {
+      "page": "assessments/index.html",
+      "original": "https://brightervisionthemeassetsprod.com/ptsd",
+      "replacement": "/ptsd",
+      "reason": "Source page link incorrectly used the theme CDN instead of the existing content URL."
+    },
+    {
+      "page": "faqs/index.html",
+      "original": "https://brightervisionthemeassetsprod.com/conditions-treated",
+      "replacement": "/conditions-treated",
+      "reason": "Source page link incorrectly used the theme CDN instead of the existing content URL."
+    }
+  ],
+  "unused_missing_theme_images": "Two unused slider image references use a transparent local fallback; unused error-close icon uses a local SVG.",
+  "known_source_broken_links": [
+    {
+      "page": "/autism",
+      "target": "/austim-testing-northfield-il",
+      "status": "404 on the original site; preserved as an unresolved original content issue."
+    }
+  ]
+}

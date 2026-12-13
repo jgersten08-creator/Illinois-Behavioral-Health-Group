@@ -1,0 +1,176 @@
+"""Check the published patient routes and navigation without making any network requests."""
+from lxml import html
+from pathlib import Path
+from urllib.parse import urlsplit
+from collections import Counter
+root = Path('dist')
+docs = {}
+for path in root.rglob('*.html'):
+    key = '/'+str(path.relative_to(root)).replace('index.html','').rstrip('/')
+    docs[key] = html.parse(str(path),parser=html.HTMLParser(encoding='utf-8'))
+counter=Counter()
+for path,doc in docs.items():
+    assert len(doc.xpath('//main//h1'))==1, path
+    assert doc.xpath('//meta[@name="robots" and contains(@content,"noindex")]'), path
+    assert not doc.xpath('//form|//a[contains(@href,"brightervision")]'),path
+    assert len(doc.xpath('//header//a[@class="brand"]/img'))==1, path
+    assert not doc.xpath('//footer//a[@class="brand"]|//footer//div[@class="foot-head"]'),path
+    for action in doc.xpath('//footer//a[normalize-space(.)="Request an Appointment"]'):
+        assert action.getparent().get('class')=='foot-contact' and action.getprevious() is None,path
+        assert action.getnext().get('href')=='tel:8473299210',path
+    assert not doc.xpath('//nav[@id="nav"]//details//a[@href="/insurances-accepted" or @href="/#approach"]'),path
+    for link in doc.xpath('//a'):
+        raw=link.get('href','')
+        url=urlsplit(raw)
+        if url.netloc or url.scheme:continue
+        dest = (url.path.rstrip('/') or '/') if url.path else path
+        if url.fragment:
+            assert dest in docs and docs[dest].xpath('//*[@id=$id]',id=url.fragment), (path,raw)
+            counter['local anchors']+=1
+    for link in doc.xpath('//a[normalize-space(.)="Request an Appointment"]'):
+        assert link.get('href') in ('/appointment-request/','#intake-options'),path
+        counter['appointment links']+=1
+    for link in doc.xpath('//a[contains(@href,"/myio/")]'):
+        assert 'portal' in link.text_content().lower(), path
+        counter['client portal links']+=1
+    counter['pages including 404']+=1
+assert len(docs['/appointment-request'].xpath('//main//a[contains(@href,"/prospectivepatient/")]'))==1
+for path in ('/couples-counseling','/family-therapy'):
+    topic=docs[path].xpath('//main//div[contains(@class,"topic-head")]')[0]
+    assert topic.xpath('.//a/@href')==['/services','/appointment-request/'],path
+    assert docs['/'].xpath('//nav[@id="nav"]//a[@href=$path]',path=path),path
+    assert docs['/services'].xpath('//main//a[@href=$path]',path=path),path
+for heading in ('Our vision','Our approach'):
+    assert not docs['/about'].xpath('//main//h2[normalize-space(.)=$label]',label=heading)
+    assert len(docs['/'].xpath('//section[@id="approach"]//h2[normalize-space(.)=$label]',label=heading))==1
+assert not docs['/about'].xpath('//section[@class="practice-detail"]')
+assert len(docs['/about'].xpath('//section[@class="clinical-officer" and @aria-label="Chief Clinical Officer"]'))==1
+hmo=docs['/insurances-accepted'].xpath('//section[@id="hmo"]')[0]
+assert len(hmo.xpath('.//li'))==20
+prime=hmo.xpath('.//details[summary="Prime Healthcare HMO CIN"]//li')
+assert len(prime)==1 and 'Site #492' in prime[0].text_content()
+assert not prime[0].xpath('.//strong|.//b')
+assert len(docs['/insurances-accepted'].xpath('//section[@id="networks"]//li[normalize-space(.)="Prime Healthcare"]'))==1
+ascension=hmo.xpath('.//details[summary="Ascension BCBS HMO"]//li')
+assert [' '.join(row.text_content().split()) for row in ascension]==[
+    'Ascension CIN Sites 197 and 494',
+    'UChicago Medicine Physician Partners Sites 213 and 507',
+]
+assert len(docs['/'].xpath('//main//a[normalize-space(.)="Request an Appointment"]'))==1
+assert len(docs['/'].xpath('//footer//a[normalize-space(.)="Request an Appointment"]'))==1
+assert len(docs['/administrators'].xpath('//section[@id="administrators"]//a[@class="person-card"]'))==6
+assert docs['/appointment-request'].xpath('//div[@class="intake-line"]/a[@href="tel:8473299210"]/following-sibling::a[1][@href="mailto:support@illinoisbhg.com"]')
+assert len(docs['/online-therapy'].xpath('//section[@class="split"][1]//p')[0].text_content().split())<=25
+for directory in ('/mental-health-links','/physical-health-links'):
+    assert not docs[directory].xpath('//div[@class="default-page-content"]//p')
+    assert docs[directory].xpath('//h2[@class="resource-topic"]/following-sibling::ul/li/a')
+for path,doc in docs.items():
+    assert not doc.xpath('//div[@class="article-banner"]'),path
+    assert not doc.xpath('//h2[text()="Ready to get started?"]'),path
+    assert len(doc.xpath('//footer//nav[@class="outreach"]/a'))==4,path
+    assert not doc.xpath('//details[@class="extras" and not(normalize-space(div))]'),path
+    if doc.xpath('//div[contains(@class,"service-detail")]'):
+        counter['service and location pages']+=1
+        assert doc.xpath('//div[contains(@class,"topic-head")]//span[contains(@class,"ink")]/svg'),path
+        for section in doc.xpath('//section[@class="split"]'):
+            assert len(section.xpath('./img'))==1 and len(section.xpath('.//h2'))==1,path
+            counter['photo and text pairs']+=1
+assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
+assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
+for path, doc in docs.items():
+    assert len(doc.xpath('//header//a[@href="/job-positions/" and contains(.,"Careers")]'))==1, path
+    assert len(doc.xpath('//header//a[@href="/contact" and normalize-space(.)="Contact Us"]'))==2, path
+    assert not doc.xpath('//iframe[contains(@src,"maps")]'),path
+for path in ('/','/locations'):
+    doc=docs[path]
+    offices=doc.xpath('//details[@class="office"]')
+    assert len(offices)==4
+    assert len(doc.xpath('//a[starts-with(@class,"map-marker ")]'))==4
+    for office in offices:
+        name=office.xpath('./summary/span/text()')[-1]
+        key=office.get('id')
+        assert doc.xpath('//a[@aria-controls=$key and @href=$href]',key=key,href='#'+key)
+        if path=='/':assert doc.xpath('//nav[@class="cities"]/a[@href=$href]',href='#'+key)
+        dest=office.xpath('.//a[@class="office-route"]/@href')[0]
+        assert dest.startswith('https://www.google.com/maps/dir/?api=1&destination=') and name.replace(' ','+') in dest
+        counter['office routes']+=1
+careers=docs['/job-positions']
+assert careers.xpath('//main//details[@class="role"]/@id')==['testing-positions','therapist-positions']
+assert careers.xpath('//main//nav[@class="career-nav"]/a/@href')==['#openings','#apply','#training','#education']
+assert careers.xpath('//main//section[@id="apply"]//a/@href')==['mailto:slipson@illinoisbhg.com','/']
+assert careers.xpath('//main//section[@id="education"]//a/@href')==['mailto:ksorensen@illinoisbhg.com']
+assert careers.xpath('//main//section[@id="training"]//a/@href')==[
+    '/doctoral-internship-in-clinical-psychology','/internship-admissions-support-and-initial-placement-data',
+    '/postdoctoral-training','/postdoctoral-admissions-support-and-initial-placement-data',
+]
+assert docs['/insurances-accepted'].xpath('//label[@for="insurance-query" and normalize-space(.)="Find your plan or HMO site"]')
+for path in ('/','/about','/administrators','/contact','/appointment-request','/insurances-accepted'):
+    assert not docs[path].xpath('//main//*[@data-scene]'),path
+for path,doc in docs.items():
+    for panel in doc.xpath('//main//*[@data-scene]'):
+        src=panel.xpath('.//img/@src')[0]
+        assert panel.get('style')=='--landscape:url('+src+')',path
+        assert doc.xpath('//link[starts-with(@href,"/assets/ibhg/landscape.css")]'),path
+        counter['blended photos']+=1
+testing=docs['/psychological-testing-therapy-chicago-il']
+assert testing.xpath('//section[@data-scene="139"]//h2[normalize-space(.)="The evaluation process"]')
+for path in ('/', '/locations'):
+    assert len(docs[path].xpath('//div[@class="regional-map"]/img[not(@loading="lazy")]'))==1
+print('Verified', dict(counter))
+
+# The map is for directions. City-specific therapy content is available from Therapy.
+for key in ('/','/locations'):
+    assert not docs[key].xpath('//a[normalize-space(.)="Office details"]')
+    for office in docs[key].xpath('//details[@class="office"]'):
+        assert len(office.xpath('.//a[starts-with(@href,"https://")]'))==1
+        assert office.xpath('.//a[@class="office-route" and starts-with(@aria-label,"Directions to our ")]')
+assert len(docs['/therapy'].xpath('//nav[@class="therapy-towns"]//a'))==4
+assert 'Skokie and Oak Brook' in docs['/psychological-testing-therapy-in-skokie-il'].xpath('string(//h1)')
+from zipfile import ZipFile
+import re
+from collections import defaultdict
+destinations=defaultdict(set)
+external=set()
+files=set()
+for key,doc in docs.items():
+    assert not doc.xpath('//a[not(@href) or @href="" or @href="#" or starts-with(@href,"http:")]'),key
+    ids=doc.xpath('//@id')
+    assert len(ids)==len(set(ids)),key
+    photos=doc.xpath('//div[contains(@class,"archive")]//article/@data-scene')
+    assert len(photos)==len(set(photos)),key
+    for label in doc.xpath('//main//a[@class="person-card"]'):
+        page=label.get('href').rstrip('/')
+        person=label.xpath('string(./h3)').split(',')[0].strip().lower()
+        assert person in docs[page].xpath('string(//h1)').lower(),page
+    for item in doc.xpath('//a/@href'):
+        url=urlsplit(item)
+        if url.scheme=='tel':
+            assert re.fullmatch(r'\+?[\d() -]+',url.path),item
+        elif url.scheme=='mailto':
+            assert re.fullmatch(r'[^@ ]+@[^@ ]+\.[a-z]+',url.path),item
+        elif url.scheme:
+            assert url.scheme=='https' and url.netloc,item
+            external.add(item)
+        elif url.path.startswith('/assets/'):
+            files.add(root/url.path.lstrip('/'))
+        else:
+            dest=(url.path.rstrip('/') or '/') if url.path else key
+            assert dest in docs,(key,item)
+            destinations[key].add(dest)
+for file in files:
+    if file.suffix=='.pdf':
+        contents=file.read_bytes()
+        assert contents.startswith(b'%PDF-') and b'%%EOF' in contents[-2000:],file
+    if file.suffix=='.xlsx':
+        with ZipFile(file) as book:
+            assert 'xl/workbook.xml' in book.namelist() and book.testzip() is None
+seen=set()
+queue=['/']
+while queue:
+    current=queue.pop()
+    if current in seen:continue
+    seen.add(current)
+    queue.extend(destinations[current]-seen)
+# Preserve unpublished directory entries and confirmation pages at their original addresses.
+assert set(docs)-seen <= {'/404.html','/thank-you','/staff/shimon-gendelman-lcpc'},set(docs)-seen
+print('Checked',len(seen),'linked pages,',len(files),'downloads,',len(external),'distinct HTTPS destinations')

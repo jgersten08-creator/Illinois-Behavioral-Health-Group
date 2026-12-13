@@ -1,0 +1,23 @@
+{
+  "pages_compared": 254,
+  "fields_compared": [
+    "title",
+    "description",
+    "canonical",
+    "h1"
+  ],
+  "differences": [],
+  "intentional_changes": [
+    "Private preview adds noindex, nofollow and blocks crawlers. Remove before public launch.",
+    "Invalid placeholder ProfessionalService structured-data block removed.",
+    "Photos/fonts/styles/scripts/documents localized; original image URLs change.",
+    "Production analytics/chat/form submission disabled in preview."
+  ],
+  "not_available_from_public_capture": [
+    "Google Search Console performance and indexing history",
+    "Analytics account access and historical reports",
+    "Original server redirect rules and unlisted landing pages",
+    "Search Console HTML verification files not linked in public HTML",
+    "Vendor contract and licensed asset transfer rights"
+  ]
+}

@@ -1,0 +1,71 @@
+# IBHG search and referral readiness
+
+This is a review build. Keep the published review at its current address with indexing disabled. Do not point the practice domain at the review files. The separate sitemap is a draft for the original URL routing mode and has not been submitted.
+
+## What changed
+
+- Each of the 254 captured pages has a distinct title and description. Pages identify the practice, locations, services, articles and staff separately. Article dates come from the published text. Only a named byline receives a personal author credit.
+- All 66 service and local pages offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
+- The original 254 addresses, including 51 filtered or paginated blog addresses, have been tested against the local route map. The static review uses JavaScript for query-based archives. This does not prove production HTTP routing. Preserve and test these URLs on the intended host with JavaScript disabled before cutover.
+- The proposed sitemap contains 201 primary URLs and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page and an unlisted profile. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
+
+### Local services and patient questions
+
+The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 181 structured breadcrumb trails. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and four insurance questions are readable without JavaScript.
+
+The [NPI Registry](https://npiregistry.cms.hhs.gov/provider-view/1881392678) identifies Illinois Behavioral Health Group, P.C. as the organization associated with 1881392678. The insurance page identifies this as a group number. The individual clinician and office entries do not use it as a personal identifier. [Healthgrades](https://www.healthgrades.com/group-directory/il-illinois/skokie/illinois-behavioral-health-group-u3jwmq8) lists matching street addresses and suites for all four offices. Confirm the correct Skokie fax and whether separate fax lines serve different purposes. The website gives (847) 972-6215 and the registry lists (773) 347-2656. Confirm participation in Blue High Performance and the start date for Prime Healthcare HMO site 492 before launch.
+
+Sample questions for a consistent review after launch follow. Record the date, answer, source URL cited and any errors. Compare like questions across time. Keep this separate from inquiries and booked appointments.
+
+| Patient question | Intended page | What to check |
+| --- | --- | --- |
+| Where can I schedule ADHD testing near Chicago? | /assessments#adhd-testing | Both Skokie and Oak Brook, with no promise of current openings |
+| What should I bring to an autism evaluation in Skokie? | /autism-evaluation-skokie | Earlier reports and specific questions |
+| Does IBHG list my HMO site number? | /insurances-accepted | Distinguish plan listings from individual benefits |
+| How can I book my first session? | /faqs and /appointment-request/ | Intake phone and new patient option, separate from the portal |
+| Where can I find therapy near Ravenswood? | /therapy-chicago-il | Warner Avenue office and map |
+| Where can I ask about anxiety therapy near Northfield? | /therapy-for-anxiety-northfield-il | Local therapy and intake |
+| ¿Cómo puedo pedir una cita en español? | /informacion-en-espanol | Spanish-language intake instructions |
+
+Check the final domain's access for Googlebot and OAI-SearchBot, including any host-level restrictions, once a launch is authorized. The proposed launch lets search crawlers access public content. The review domain remains excluded. See [Google's AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide), [breadcrumb guidance](https://developers.google.com/search/docs/appearance/structured-data/breadcrumb) and [OpenAI's crawler guide](https://developers.openai.com/api/docs/bots/).
+
+## Decisions for the practice
+
+- Verify the credential in Janine Cednick's profile. The heading and the biography currently describe different stages of training. Her new search title omits the degree while this is open.
+- Confirm whether Shimon Gendelman's unlisted profile should be public at launch. The proposed launch keeps it out of search. Confirm testing availability by location, particularly for existing Chicago and Northfield pages.
+- Confirm use rights for retained articles, photos, and downloads. Obtain any old redirects and a full DNS record export from the active provider. Preserve all Microsoft 365 records. Confirm which services will end on cancellation.
+- Keep the existing secure Valant destination for intake. Have staff verify receipt using authorized test data. The old vendor form, ads, chat and analytics scripts are inactive. Review data handling before enabling any measurement.
+
+## Measuring more than rankings
+
+Use the same practice accounts to export the prior 90 days and prior year where available. Compare equivalent periods before and after release. In Search Console separate practice-name searches from service and city searches. Review individual pages for the four offices, testing, insurance and appointment requests. Compare each office's Google Business Profile phone calls, directions and website visits separately. Use aggregate intake counts for the outcomes that matter to IBHG.
+
+| Measure | Use |
+| --- | --- |
+| Web inquiries and first appointments booked | Ask intake to count web or Google referrals by week, without patient details. |
+| Bookings from web inquiries divided by web inquiries | Find where interested visitors stop before scheduling. Leave the rate blank when there are no inquiries. |
+| Google clicks and impressions by page and query | Identify which local searches are driving interest and where search descriptions need revision. |
+| Phone and Valant link clicks, only if approved | Treat these as expressions of interest. Verify bookings separately with intake. |
+
+Keep patient identity, search entries on the insurance page, form data, appointment details and portal activity out of marketing analytics. No periodic collection or reporting has been turned on.
+
+## Recheck locally
+
+Run from the project root with Python 3 and lxml installed. Choose new output paths each time. The two launch candidates are for local checks only.
+
+```sh
+python3 scripts/check_refresh.py
+python3 scripts/validate_site.py
+node scripts/check_migration.mjs
+python3 scripts/prepare_launch.py --domain https://illinoisbhg.com --forms valant --routing preserve --output ../ibhg-preserve
+python3 scripts/prepare_launch.py --domain https://illinoisbhg.com --forms valant --routing static --output ../ibhg-static
+python3 scripts/check_search.py --preserve ../ibhg-preserve --static ../ibhg-static
+```
+
+Never run the historical capture or redesign scripts to rebuild the current review. The public files are maintained in dist. For new pages update the page manifest, route and sitemap checks. Confirm metadata and all clinical claims with the practice.
+
+## Release review
+
+Require practice approval before connecting a domain, publishing an indexable build, changing DNS, enabling tracking or contacting a vendor. Test HTTPS and the www host, the preview exclusion, live crawl access, redirects and real error responses. Confirm every old URL and any additional Search Console URLs on the selected host. Keep a tested rollback path with the previous DNS values and old host. After an approved release check indexing, sitemap fetches, booking paths and errors daily for a week, then weekly through the first month.
+
+Reference material from Google Search Central covers [titles](https://developers.google.com/search/docs/appearance/title-link), [snippets](https://developers.google.com/search/docs/appearance/snippet), [pagination](https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading), [sitemaps](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap) and [hosting changes](https://developers.google.com/search/docs/crawling-indexing/site-move-no-url-changes).

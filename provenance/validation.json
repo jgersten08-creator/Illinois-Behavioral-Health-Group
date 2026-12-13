@@ -1,0 +1,11 @@
+{
+  "html_pages": 255,
+  "expected_pages": 254,
+  "coverage_missing": [],
+  "local_references_checked": 16492,
+  "missing_local_references": [],
+  "known_original_broken_links": [],
+  "remaining_remote_asset_references": [],
+  "forms": 0,
+  "bytes": 100070152
+}
