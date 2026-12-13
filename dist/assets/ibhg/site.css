@@ -1531,8 +1531,8 @@ main .plans:has(.logos[hidden]){padding-top:1.2rem}
  .questions .prose>h2{margin-top:2.2rem}
 }
 
-/* Center interior page titles; home page section headings stay flush left. */
-main:not(:has(>.intro)) h1{text-align:center;margin-inline:auto}
+/* Center interior page titles; home and locations headings stay flush left. */
+main:not(:has(>.intro,>.full-locator)) h1{text-align:center;margin-inline:auto}
 main#content>.titlebar:not(.topic-head)>.wrap{display:block;text-align:center}
 main#content>.titlebar:not(.topic-head) :is(h1,p){margin-inline:auto}
 main#content>.titlebar .insurance-search{width:min(100%,620px);margin:1.6rem auto 0;text-align:left}
@@ -1549,7 +1549,7 @@ main#content>.topic-head :is(.service-book,.topic-picker){grid-column:3;grid-row
 main#content>.topic-head .topic-picker select{max-width:100%}
 main#content>.topic-head>.wrap>.all-services{grid-column:3;grid-row:1;justify-self:end}
 
-main>.full-locator>.locator-head{grid-column:1/-1;text-align:center}
+main>.full-locator>.locator-head{grid-column:1/-1;text-align:left}
 @media(min-width:851px){
  main>.full-locator>.regional-map{grid-column:2;grid-row:2}
  main>.full-locator>.office-list{grid-column:1;grid-row:2}
