@@ -191,11 +191,11 @@ h2+p{margin-top:1rem}
 .people section+section{margin-top:4.5rem;border-top:1px solid var(--stroke);padding-top:3.5rem}
 .people h2,.people .group-heading{font-size:clamp(2rem,2.58vw,2.75rem);line-height:1.16;margin-bottom:2.1rem}
 .roster{gap:3.1rem 2.4%;margin-top:0}
-.person-card{display:flex;align-items:flex-start;flex-direction:column;text-decoration:none}
+.person-card{display:flex;align-items:flex-start;flex-direction:column;text-decoration:none;container-type:inline-size;min-width:0}
 .person-card img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 20%;border-radius:var(--radius);background:#eee;transition:box-shadow .18s}
 .person-card:hover img{box-shadow:0 8px 25px #18344a26}
 .person-card:hover h3{color:var(--sea)}
-.person-card h3{margin:1.2rem 0 .45rem;font-size:clamp(1.29rem,1.55vw,1.65rem)}
+.person-card h3{margin:1.2rem 0 .45rem;font-size:min(clamp(1.29rem,1.55vw,1.65rem),7.5cqi);white-space:nowrap}
 .person-card p{color:var(--text);font-size:1rem;line-height:1.45}
 .person-card .more{padding-top:.72rem;margin-top:auto}
 .bio{background:linear-gradient(180deg,var(--pale),white 70%)}
@@ -387,7 +387,7 @@ footer a:hover{color:var(--sea);text-decoration:underline}
  .bio-inner img{max-width:225px}
  .people section+section{margin-top:2.7rem;padding-top:2.7rem}
  .roster{gap:2rem 5%}
- .person-card h3{font-size:1.23rem;margin-top:.85rem}
+ .person-card h3{font-size:min(1.23rem,7.5cqi);margin-top:.85rem}
  .person-card .more{font-size:.95rem}
  .contact-body aside{padding:1.65rem}
  .fine{flex-direction:column;align-items:start;gap:.5rem}
@@ -415,7 +415,7 @@ footer a:hover{color:var(--sea);text-decoration:underline}
  .care-link h2{font-size:1.13rem}
  .hero-buttons .button{padding-inline:.74rem}
  .care-link{padding-inline:.58rem}
- .person-card h3{font-size:1.16rem;overflow-wrap:anywhere}
+ .person-card h3{font-size:min(1.16rem,7.5cqi);overflow-wrap:normal}
 }
 @media(max-width:379px){
  .intro .hero-buttons .button{width:87%}
@@ -437,7 +437,7 @@ footer a:hover{color:var(--sea);text-decoration:underline}
 .clinical-officer{display:flex;flex-direction:column;align-items:center;text-align:center}
 .clinical-officer>a{display:block;width:min(100%,338px)}
 .clinical-officer img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 20%;border-radius:var(--radius)}
-.clinical-officer h3{font-size:clamp(1.29rem,1.55vw,1.65rem);margin:1.2rem 0 .45rem}
+.clinical-officer h3{font-size:clamp(1.29rem,1.55vw,1.65rem);margin:1.2rem 0 .45rem;white-space:nowrap}
 .clinical-officer p{font-size:1.13rem;max-width:630px;margin:0 auto 1.35rem}
 .clinical-officer+section .roster{display:flex;flex-wrap:wrap;justify-content:center;max-width:1100px;column-gap:4%;margin-inline:auto}
 .clinical-officer+section .person-card{flex:0 1 calc((100% - 8%)/3);min-width:0}
@@ -499,6 +499,10 @@ footer a:hover{color:var(--sea);text-decoration:underline}
  .clinical-officer h3{font-size:1.23rem;margin-top:.85rem}
  .clinical-officer p{font-size:1.045rem}
  .clinical-officer+section .person-card{flex-basis:100%;max-width:320px}
+}
+@media(max-width:560px){
+ .clinician-directory .roster{grid-template-columns:minmax(0,1fr);justify-items:center}
+ .clinician-directory .person-card{width:100%;max-width:320px}
 }
 @media(max-width:560px){
  .logos{row-gap:.45rem}
@@ -1363,9 +1367,12 @@ main:has(>.intro)+.site-end .foot-columns{padding-top:clamp(1.15rem,1.65vw,1.65r
 }
 
 /* On the home page the last office link and booking button share one gap. */
-main:has(>.intro)>.locator{padding-bottom:0}
-main:has(>.intro)+.site-end .foot-columns{padding-top:.98rem}
+main:has(>.intro)>.locator{padding-bottom:.75rem}
+main:has(>.intro)+.site-end .foot-columns{padding-top:1.75rem}
 main:has(>.intro)+.site-end .foot-contact{padding-top:0}
+main:has(>.intro)+.site-end .foot-items a+a{margin-top:.95rem}
+main:has(>.intro)+.site-end .outreach{padding-block:1.75rem}
+main:has(>.intro)+.site-end .legal{padding-top:1.75rem}
 main:has(>.intro)+.site-end .foot-contact .button{
  min-height:66px;font-size:clamp(1.125rem,1.48vw,1.25rem);padding-inline:clamp(.86rem,1.8vw,1.9rem);
  background:#38577b;box-shadow:0 3px 8px #243d561a;
