@@ -1547,6 +1547,7 @@ main#content>.topic-head .topic-label{display:block;grid-column:2;grid-row:1;wid
 main#content>.topic-head .jump{justify-content:center}
 main#content>.topic-head :is(.service-book,.topic-picker){grid-column:3;grid-row:1;margin:0;max-width:100%;justify-self:end}
 main#content>.topic-head .topic-picker select{max-width:100%}
+main#content>.topic-head>.wrap>.all-services{grid-column:3;grid-row:1;justify-self:end}
 
 main>.full-locator>.locator-head{grid-column:1/-1;text-align:center}
 @media(min-width:851px){
@@ -1567,6 +1568,7 @@ main:has(>.intro)>.voices>.wrap{max-width:1240px}
  main#content>.topic-head .topic-label{grid-column:1;grid-row:2}
  main#content>.topic-head :is(.service-book,.topic-picker){grid-column:1;grid-row:3;justify-self:center}
  main#content>.topic-head .topic-picker{width:min(100%,360px)}
+ main#content>.topic-head>.wrap>.all-services{grid-column:1;grid-row:3;justify-self:center;margin:0;padding-inline:0}
  main#content>.topic-head .jump{margin-top:.75rem}
  main:has(>.intro)>.voices>.wrap{max-width:650px}
 }
