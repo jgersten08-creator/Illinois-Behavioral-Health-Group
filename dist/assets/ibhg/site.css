@@ -1673,6 +1673,7 @@ main#content a[href="tel:8473299210"],
 .site-end .foot-contact a[href="tel:8473299210"]{
  font-size:clamp(1.2rem,calc(1.075rem + .22vw),1.35rem);font-weight:700;white-space:nowrap;
 }
+main#content .plans .qa a[href="tel:8473299210"]{white-space:normal}
 .mast .utility a[href="tel:8473299210"]{font-size:clamp(1.0625rem,calc(.95rem + .25vw),1.125rem);font-weight:700}
 main#content a.button[href^="/appointment-request"],
 main#content a.button[href*="/prospectivepatient/"],
