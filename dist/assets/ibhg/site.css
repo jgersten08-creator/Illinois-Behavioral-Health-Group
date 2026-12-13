@@ -31,6 +31,14 @@ img{display:block;max-width:100%;height:auto}
 .i-down{transition:transform .2s;width:1em;height:1em}
 details[open]>summary .i-down{transform:rotate(180deg)}
 .wrap{width:var(--width);margin-inline:auto}
+/* Match each page title to the content gutter used by that layout. */
+main>.titlebar:has(+.contact-body)>.wrap{max-width:1100px}
+main>.titlebar:has(+.plans)>.wrap{max-width:1240px}
+main>.titlebar:has(+.archive)>.wrap{max-width:1160px}
+.questions.wrap{max-width:1240px}
+main>.titlebar:has(+.content-body:is(.notice-of-privacy-practices,.internship-admissions-support-and-initial-placement-data,.postdoctoral-admissions-support-and-initial-placement-data,.thank-you))>.wrap{max-width:800px}
+main>.titlebar:has(+.content-body:is(.mental-health-links,.physical-health-links))>.wrap{max-width:1060px}
+main>.titlebar:has(+.content-body:is(.doctoral-internship-in-clinical-psychology,.postdoctoral-training,.client-forms,.informacion-en-espanol))>.wrap{max-width:1240px}
 .skip{position:fixed;left:1rem;top:-200px;padding:.7rem 1.4rem;background:white;z-index:600}
 .skip:focus{top:8px}
 .button,.content-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:.78rem 1.6rem;border:1.5px solid transparent;border-radius:80px;text-align:center;font:700 1rem/1.26 var(--body);letter-spacing:-.012em;text-decoration:none}
@@ -712,11 +720,11 @@ h2{font-size:var(--section-size)}
 .responses strong{display:block;font-size:clamp(3.3rem,5.3vw,4.9rem);font-weight:bold;letter-spacing:-.05em;line-height:1}
 .responses strong span{color:#f3cc9e;font-size:.68em;margin-left:.07em;letter-spacing:-.04em}
 .responses p{font-size:1.165rem;line-height:1.42;margin-top:.85rem;color:#f2f6fa;max-width:320px;text-wrap:balance}
-.insure.wrap{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1.35fr);gap:7%;align-items:center;max-width:1200px;padding-block:clamp(4rem,6vw,6rem);border-bottom:1px solid var(--stroke);text-align:left}
+.insure.wrap{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1.35fr);gap:7%;align-items:center;max-width:1240px;padding-block:clamp(4rem,6vw,6rem);border-bottom:1px solid var(--stroke);text-align:left}
 .coverage-intro .ink{width:68px;height:59px;margin-bottom:.8rem}
 .coverage-intro .ink svg{width:50px;height:50px}
 .coverage-intro p{font-size:1.195rem;margin:.85rem 0 1.45rem}
-.insure .logos{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 6%;margin:0}
+.insure .logos{width:100%;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem 6%;margin:0 auto}
 .partner-list{margin-bottom:2rem}
 .partner-list summary{display:flex;gap:.5em;align-items:center;font-weight:700;color:var(--sea)}
 .partner-list .logos{margin-top:1.6rem}
@@ -861,9 +869,9 @@ main:has(>.locator){overflow-x:clip}
  .regional-map img{--map-edges:linear-gradient(90deg,transparent,#0006 6%,#000 16%,#000 93%,transparent),linear-gradient(transparent,#0008 10%,#000 22%,#000 74%,#000a 87%,transparent)}
  .locator::before{background:linear-gradient(#fff,#f4f2eb 31%,#f7f6f2 56%,#eff5fa)}
  .office-list{grid-row:3;margin-top:1.6rem}
- .insure.wrap{grid-template-columns:1fr;gap:2rem;text-align:center}
+ .insure.wrap{max-width:650px;grid-template-columns:1fr;gap:2rem;text-align:left}
  .insure .logos{max-width:570px;gap:1.15rem 5%}
- .coverage-intro .ink{margin-inline:auto}
+ .coverage-intro .ink{margin-inline:0}
  .invitation p{font-size:1.15rem}
  .request-support>div{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:2rem}
 }
