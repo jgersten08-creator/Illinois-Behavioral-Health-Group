@@ -1760,13 +1760,13 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .call-help :is(a,button):focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:535px){.call-help{right:1rem;bottom:1rem}}
 
-/* Keep testing and assessment clipboards directly beside the first word of their title. */
-main#content>.titlebar .title-heading:has(.title-first-word){display:block}
-main#content>.titlebar .title-heading .title-first-word{
- display:inline-flex;align-items:baseline;gap:.28em;white-space:nowrap;
+/* Left-aligned title text with its icon hanging beside the first line. */
+main#content>.titlebar .title-heading.title-heading--hanging{
+ display:grid;grid-template-columns:var(--title-icon-size) minmax(0,1fr);align-items:start;
 }
-main#content>.titlebar .title-heading .title-first-word>.title-icon{
- align-self:center;flex:none;width:var(--title-icon-size);height:var(--title-icon-size);margin:0;
+main#content>.titlebar .title-heading.title-heading--hanging>h1{text-align:left}
+main#content>.titlebar .title-heading.title-heading--hanging>.title-icon{
+ align-self:start;margin-block-start:max(0px,calc((var(--page-heading-size)*1.15 - var(--title-icon-size))/2));
 }
 
 /* One proportional line weight for decorative icons, with distinct symbols by topic. */
