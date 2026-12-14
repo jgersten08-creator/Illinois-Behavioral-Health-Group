@@ -1518,9 +1518,6 @@ main .plans:has(.logos[hidden]){padding-top:1.2rem}
 .testing-paths p{font-size:1.085rem;margin:.4rem 0 .45rem}
 .testing-paths a{display:flex;align-items:center;width:fit-content;min-height:44px;font-weight:700;line-height:1.36;text-underline-offset:.24em;gap:.55rem}
 .testing-paths a:after{content:"";border-top:2px solid;border-right:2px solid;width:.44rem;height:.44rem;transform:rotate(45deg);flex:none}
-.testing-paths .testing-offices{margin-top:.75rem;line-height:1.7}
-.testing-paths .testing-offices a{display:inline;min-height:0}
-.testing-paths .testing-offices a:after{content:none}
 .testing-paths div:target h3:before{background:var(--deep)}
 .benefits-guide{margin-top:clamp(2rem,4.65vw,4.2rem)}
 .benefits-guide h2{margin-bottom:.9rem}

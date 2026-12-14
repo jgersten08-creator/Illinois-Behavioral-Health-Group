@@ -91,25 +91,17 @@ def check(folder,mode):
         for dest in ('/assessments#adhd-testing','/assessments#autism-testing','/counseling-for-anxiety','/therapy-for-depression'):
             assert doc.xpath('//header//a[@href=$url]',url=dest), (rel,dest)
         if rel=='assessments/index.html':
-            testing_groups={
-                'adhd-testing':('ADHD testing',('/adhd-testing-skokie-il','/adhd-testing-oak-brook-il')),
-                'autism-testing':('Autism testing',('/autism-testing-skokie-il','/austism-testin-oak-brook-il')),
-            }
-            for kind,(label,routes) in testing_groups.items():
+            testing_groups={'adhd-testing':'ADHD testing','autism-testing':'Autism testing'}
+            for kind,label in testing_groups.items():
                 targets=doc.xpath('//main//*[@id=$target]',target=kind)
                 assert len(targets)==1,(rel,kind)
                 target=targets[0]
                 headings=target.xpath('./h3')
                 assert len(headings)==1 and ' '.join(headings[0].text_content().split())==label+' in Skokie and Oak Brook',(rel,kind)
-                offices=target.xpath(f'./p[{has_class("testing-offices")}]')
-                assert len(offices)==1,(rel,kind)
-                description=offices[0].getprevious()
+                description=headings[0].getnext()
                 assert description is not None and description.tag=='p' and description.text_content().strip(),(rel,kind)
-                assert headings[0].getnext()==description,(rel,kind)
-                links=target.xpath('.//a')
-                assert offices[0].xpath('./*')==links,(rel,kind)
-                assert [(' '.join(link.text_content().split()),link.get('href')) for link in links]==list(zip(('Skokie','Oak Brook'),routes)),(rel,kind)
-                assert ' '.join(offices[0].text_content().split())=='Available at our Skokie and Oak Brook offices.',(rel,kind)
+                assert not target.xpath(f'./p[{has_class("testing-offices")}]'),(rel,kind)
+
         if doc.xpath('//article[@class="reading"]') and 'ADHD' in doc.xpath('string(//main//h1)').upper():
             assert doc.xpath('//main//a[@href="/assessments#adhd-testing"]'),rel
             stats['ADHD article links']+=1
