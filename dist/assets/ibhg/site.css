@@ -1868,35 +1868,3 @@ main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-r
  color:#fff;
  border-color:var(--blue);
 }
-
-/* Independent Google Reviews link widget, no DearDoc dependency. */
-.ibhg-google-reviews{position:fixed;left:18px;bottom:18px;z-index:95;font-family:var(--body,Arial,sans-serif)}
-.ibhg-review-toggle{display:flex;align-items:center;gap:.65rem;min-height:50px;border:1px solid #cbd8e3;border-radius:14px;background:#fff;color:#3e5e82;padding:.7rem 1rem;font-size:1rem;font-weight:700;box-shadow:0 5px 20px #273d572a}
-.ibhg-review-toggle:hover{border-color:#496c95}
-.ibhg-review-toggle .ibhg-star{color:#b68960;font-size:1.25rem}
-.ibhg-review-popover{position:absolute;bottom:calc(100% + 12px);left:0;width:min(340px,calc(100vw - 36px));padding:1.4rem;background:#fff;border:1px solid #cbd8e3;border-radius:16px;box-shadow:0 10px 30px #273d5738;color:#46515d}
-.ibhg-review-popover[hidden]{display:none}
-.ibhg-review-popover h2{margin:0 1.8rem .6rem 0;font-size:1.3rem;color:#3e5e82}
-.ibhg-review-popover p{margin:0 0 1rem;font-size:.98rem;line-height:1.55}
-.ibhg-review-popover a{display:inline-flex;align-items:center;min-height:44px;border-radius:25px;background:#496c95;color:white;padding:.65rem 1.05rem;text-decoration:none;font-weight:700}
-.ibhg-review-popover a:hover{background:#3e5e82;color:white}
-.ibhg-review-close{position:absolute;top:.4rem;right:.5rem;width:42px;height:42px;color:#3e5e82;font-size:1.4rem;border:0;background:none}
-@media(max-width:735px){.ibhg-google-reviews{left:12px;bottom:12px}.ibhg-review-toggle{font-size:.9rem;min-height:45px;padding:.55rem .75rem}}
-@media print{.ibhg-google-reviews{display:none!important}}
-
-/* Rotating Google review excerpt card — Skokie listing. */
-.ibhg-google-reviews{width:min(315px,calc(100vw - 36px));color:#46515d}
-.ibhg-review-card{background:#fff;border:1px solid #cbd8e3;border-radius:15px;box-shadow:0 7px 24px #273d5730;padding:1rem 1.1rem .8rem}
-.ibhg-review-heading{display:flex;align-items:center;gap:.52rem;color:#3e5e82;font-size:1rem;margin-bottom:.5rem}
-.ibhg-review-g{display:grid;place-items:center;background:#f1f5f9;color:#4285f4;border-radius:50%;width:27px;height:27px;font-size:1.17rem;font-weight:700;flex:none}
-.ibhg-review-quote{margin:0;min-height:4.3em;font-size:1rem;line-height:1.45;font-weight:600;color:#3e5e82}
-.ibhg-review-author{margin:.45rem 0 .65rem!important;font-size:.8rem;color:#5d6876;line-height:1.35}
-.ibhg-review-footer{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #e1e7ed;padding-top:.45rem}
-.ibhg-review-count{font-size:.8rem;color:#667482}
-.ibhg-review-details{border:0;background:none;color:#496c95;font-size:.88rem;font-weight:700;text-decoration:underline;padding:.32rem .14rem;cursor:pointer}
-.ibhg-review-details:hover{color:#3e5e82}
-.ibhg-review-offices{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin:.75rem 0}
-.ibhg-review-offices a{display:flex;align-items:center;justify-content:center;text-align:center;background:#edf2f7;border-radius:7px;color:#3e5e82;min-height:40px;padding:.38rem;font-size:.88rem;font-weight:700;text-decoration:none}
-.ibhg-review-offices a:hover{background:#dce7f1;color:#243e58}
-.ibhg-review-source{display:inline-block!important;background:transparent!important;color:#496c95!important;min-height:0!important;padding:.15rem!important;border-radius:0!important;font-size:.83rem!important;text-decoration:underline!important}
-@media(max-width:735px){.ibhg-google-reviews{width:min(280px,calc(100vw - 24px))}.ibhg-review-card{padding:.75rem .9rem}.ibhg-review-quote{font-size:.9rem;min-height:4.3em}}
