@@ -792,10 +792,10 @@ main:has(>.locator){overflow-x:clip}
 .office-list{align-self:start;grid-column:1}
 .office{border-top:1px solid var(--stroke)}
 .office:last-of-type{border-bottom:1px solid var(--stroke)}
-.office summary{display:flex;align-items:center;gap:1rem;padding:.62rem 0;min-height:73px;color:var(--blue);font-weight:700;font-size:clamp(1.4rem,1.87vw,1.65rem);letter-spacing:-.018em}
-.office summary:hover,.office[open] summary{color:var(--deep)}
-.office .ink{flex:none;width:56px;height:48px;margin:0}
-.office .ink svg{width:42px;height:42px}
+.office summary,.remote a.telehealth-location{display:flex;align-items:center;gap:1rem;padding:.62rem 0;min-height:73px;color:var(--blue);font-weight:700;font-size:clamp(1.4rem,1.87vw,1.65rem);letter-spacing:-.018em}
+.office summary:hover,.office[open] summary,.remote a.telehealth-location:hover{color:var(--deep)}
+.office .ink,.telehealth-location .ink{flex:none;width:56px;height:48px;margin:0}
+.office .ink svg,.telehealth-location .ink svg{width:42px;height:42px}
 .office .i-down{width:20px;height:20px;margin-left:auto;color:var(--sea)}
 .address-block{margin:0 0 1.3rem calc(56px + 1rem);font-size:1.125rem;line-height:1.5}
 .address-block strong{display:block;color:var(--blue)}
@@ -805,6 +805,9 @@ main:has(>.locator){overflow-x:clip}
 .directions a,.remote a{display:inline-flex;align-items:center;gap:.36rem;font-weight:bold;font-size:1.1rem;min-height:32px}
 .remote{margin-top:1.22rem}
 .remote .ui{width:1.35em;height:1.35em}
+.remote:has(>.telehealth-location){margin:0}
+.remote a.telehealth-location{width:100%;text-decoration:none}
+.remote a.telehealth-location:hover>span:last-child{text-decoration:underline;text-underline-offset:.2em}
 .full-locator .locator-head{margin-bottom:1.75rem}
 .full-locator .regional-map{align-self:center}
 .foot-grid{grid-template-columns:1.25fr 1fr 1fr 1fr;gap:4%}
@@ -819,7 +822,7 @@ main:has(>.locator){overflow-x:clip}
 @media(min-width:851px) and (max-width:1150px){
  .locator{gap:0 4%;grid-template-columns:minmax(0,.96fr) minmax(0,1.19fr)}
  .address-block{margin-left:0}
- .office summary{min-height:65px}
+ .office summary,.remote a.telehealth-location{min-height:65px}
  .regional-map{max-width:none}
  .insure.wrap{gap:5%}
 }
@@ -944,9 +947,9 @@ main:has(>.locator){overflow-x:clip}
  .map-marker svg{width:26px;height:32px}
  .point-chicago{transform:translate(-17px,-65%)}
  .office-list{margin-top:1.2rem}
- .office summary{font-size:1.38rem;min-height:65px;padding:.44rem 0}
- .office .ink{width:50px;height:45px}
- .office .ink svg{width:38px;height:38px}
+ .office summary,.remote a.telehealth-location{font-size:1.38rem;min-height:65px;padding:.44rem 0}
+ .office .ink,.telehealth-location .ink{width:50px;height:45px}
+ .office .ink svg,.telehealth-location .ink svg{width:38px;height:38px}
  .address-block{margin-left:0}
  .cities{font-size:1.02rem}
  .cities a+a:before{margin-inline:.41rem}
@@ -1695,6 +1698,9 @@ main#content>.intro .hero-buttons>a.button[href="/about"],
 }
 main#content+.site-end .foot-contact a.button[href^="/appointment-request"]{
  font-size:clamp(1.2rem,calc(1.1rem + .3vw),1.35rem);line-height:1.3;min-height:66px;padding-block:1rem;
+}
+main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-request"]{
+ font-size:clamp(1.1rem,calc(1rem + .22vw),1.2rem);min-height:58px;padding:.78rem 1.15rem;gap:.5rem;width:fit-content;
 }
 main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .intake-line{flex-wrap:wrap;row-gap:.4rem}
