@@ -1116,9 +1116,9 @@ main .post-thumbnail{border-radius:0}
 .outreach .ui{width:34px;height:34px;border-radius:9px;padding:6px;color:white;background:var(--sea);stroke-width:1.9}
 .outreach .i-facebook,.outreach .i-linkedin{fill:white;stroke-width:.85}
 .outreach .i-facebook{background:var(--blue)}
-.outreach .i-linkedin{background:var(--blue)}
+.outreach .i-linkedin{background:#617b68}
 .outreach .i-book{background:#826446}
-.outreach .i-pin{background:var(--blue)}
+.outreach .i-pin{background:#9b604e}
 .outreach a:hover{text-underline-offset:4px}
 .legal{padding-top:1.5rem;display:flex;justify-content:space-between;align-items:center;gap:.7rem;font-size:1rem}
 .legal a{text-decoration:underline}
@@ -1759,3 +1759,16 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .call-help .call-help-close:hover{background:var(--water)}
 .call-help :is(a,button):focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:535px){.call-help{right:1rem;bottom:1rem}}
+
+/* Keep the assessment clipboard directly beside the first word of its title. */
+main#content>.titlebar .title-heading.assessments-title{display:block}
+main#content>.titlebar .assessments-title .title-first-word{
+ display:inline-flex;align-items:baseline;gap:.28em;white-space:nowrap;
+}
+main#content>.titlebar .assessments-title .title-first-word>.title-icon{
+ align-self:center;flex:none;width:var(--title-icon-size);height:var(--title-icon-size);margin:0;
+}
+
+/* One proportional line weight for decorative icons, with distinct symbols by topic. */
+main#content .ink svg{stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+main#content .ink svg[viewBox="0 0 24 24"]{stroke-width:.85}
