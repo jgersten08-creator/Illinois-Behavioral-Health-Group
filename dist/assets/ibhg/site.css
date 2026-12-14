@@ -102,7 +102,7 @@ h2+p{margin-top:1rem}
 .intro h1 span{color:var(--blue)}
 .intro-text>p{margin:1.5rem 0 1.9rem;font-size:clamp(1.12rem,1.4vw,1.36rem);line-height:1.52;max-width:min(41vw,33.5rem);color:var(--text);letter-spacing:-.01em;text-wrap:pretty}
 .hero-buttons{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-.care{display:grid;grid-template-columns:repeat(4,1fr);padding:clamp(2.3rem,3vw,3.3rem) 0 clamp(2rem,3vw,3.3rem);width:min(92%,1400px)}
+.care{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:clamp(2.3rem,3vw,3.3rem) 0 clamp(2rem,3vw,3.3rem);width:min(92%,1400px)}
 .care-link{display:flex;flex-direction:column;align-items:center;position:relative;text-decoration:none;text-align:center;color:var(--text);padding-inline:1.3rem}
 .ink{position:relative;width:92px;height:76px;display:grid;place-items:center;margin-bottom:.95rem;color:var(--blue);isolation:isolate}
 .ink:before{content:'';position:absolute;z-index:-1;width:93%;height:89%;background:var(--water);border-radius:62% 38% 51% 49%/61% 43% 57% 39%;transform:rotate(-14deg);transition:transform .3s}
@@ -834,7 +834,7 @@ main:has(>.locator){overflow-x:clip}
  .intro .hero-buttons .button{font-size:1.0625rem}
  .cities{font-size:1.12rem}
  .cities a+a:before{margin-inline:.6rem}
- .care{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;width:96%}
+ .care{grid-template-columns:repeat(5,minmax(0,1fr));gap:0;width:96%}
  .care-link h2{font-size:1.23rem}
  .responses>div{padding-inline:5%}
  .responses p{font-size:1.125rem}
@@ -902,6 +902,7 @@ main:has(>.locator){overflow-x:clip}
  .cities{justify-content:center;margin-top:.68rem;font-size:1.05rem}
  .cities a+a:before{margin-inline:.54rem}
  .care{grid-template-columns:repeat(2,1fr);row-gap:2rem;width:94%}
+ .care-link:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:50%}
  .care-link h2{font-size:1.18rem;max-width:235px}
  .care-link .ink{width:78px;height:65px}
  .belief-copy p{font-size:1.135rem;margin-top:.63rem}
