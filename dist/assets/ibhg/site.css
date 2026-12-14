@@ -1828,3 +1828,32 @@ main#content #administrators .person-name+p{margin-top:0}
 
 /* Frame the FAQ conversation around the people rather than the empty wall. */
 main#content .questions aside[data-scene="125"] img{object-position:50% 50%}
+
+
+/* Pale Denim preview: restrained utility and appointment actions, 2026-12-13. */
+:root{--pale-denim:#a3b8cc;--pale-denim-ink:#243e58}
+/* Keep the site's warm cream header and its existing dark-blue headings untouched. */
+.mast .utility{background:var(--pale-denim);color:var(--pale-denim-ink)}
+.mast .utility a{color:var(--pale-denim-ink)}
+.mast .utility .ui{color:var(--pale-denim-ink)}
+.mast .utility a+a{border-left-color:#243e5845}
+.mast .utility a:focus-visible{outline-color:var(--pale-denim-ink)}
+/* Pale Denim behind navigation Contact Us and the request-appointment actions. */
+.mast .nav-contact,
+main#content a.button[href^="/appointment-request"],
+#nav .mobile-links a.button[href^="/appointment-request"],
+main#content+.site-end .foot-contact a.button[href^="/appointment-request"],
+main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-request"]{
+ background:var(--pale-denim);
+ color:var(--pale-denim-ink);
+ border-color:#829cb5;
+}
+.mast .nav-contact:hover,
+main#content a.button[href^="/appointment-request"]:hover,
+#nav .mobile-links a.button[href^="/appointment-request"]:hover,
+main#content+.site-end .foot-contact a.button[href^="/appointment-request"]:hover,
+main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-request"]:hover{
+ background:var(--deep);
+ color:#fff;
+ border-color:var(--deep);
+}
