@@ -8,9 +8,8 @@
     z-index: 20;
     left: max(16px, env(safe-area-inset-left));
     bottom: max(16px, env(safe-area-inset-bottom));
-    width: min(236px, calc(100vw - 32px));
+    width: min(220px, calc(100vw - 28px));
     border: 1px solid #d7e0e8;
-    border-top: 3px solid #496c95;
     border-radius: 12px;
     background: #fff;
     box-shadow: 0 6px 24px rgb(24 45 68 / 18%);
@@ -41,11 +40,32 @@
     border-radius: 6px;
 }
 .home-reviews > summary svg { flex: none; }
+.home-reviews[open] > summary {
+    position: absolute;
+    z-index: 1;
+    right: 3px;
+    bottom: 4px;
+    justify-content: center;
+    width: 28px;
+    min-height: 28px;
+    padding: 0;
+    border: 1px solid #d7e0e8;
+    border-radius: 50%;
+    background: #fff;
+}
+.home-reviews[open] > summary .reviews-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
 .home-reviews[open] > summary svg { transform: rotate(180deg); }
 .home-reviews-feed {
     max-height: 65dvh;
     overflow: auto;
-    padding: 0 9px 5px;
+    padding: 3px 7px 0;
 }
 @media (max-width: 540px) {
     .home-reviews {
@@ -104,9 +124,9 @@
     <nav class="outreach" aria-label="Social media and directories"><a href="https://m.facebook.com/IllinoisBHG/" rel="noopener noreferrer"><svg class="ui i-facebook" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 22V13h3l.5-3.5H14V7q0-2 2-2h2V2h-3q-5 0-5 5v2.5H7V13h3v9"/></svg>Facebook</a><a href="https://www.linkedin.com/company/illinoisbhg/" rel="noopener noreferrer"><svg class="ui i-linkedin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h3v12H3ZM4.5 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM10 9h3v2c2-4 8-3 8 2v8h-3v-7q0-2.5-2.5-2.5T13 14v7h-3Z"/></svg>LinkedIn</a><a href="https://www.psychologytoday.com/us/therapists/stacey-lipson-oak-brook-il/1170349" rel="noopener noreferrer"><svg class="ui i-book" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2ZM12 6v15"/></svg>Psychology Today</a><a href="https://goo.gl/maps/ekqeW8ouHMfM2j9g6" rel="noopener noreferrer"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Google Maps</a></nav>
     <div class="legal"><span>© Illinois Behavioral Health Group</span><a href="/notice-of-privacy-practices">Privacy Policy</a></div>
     </div></footer>
-<details class="home-reviews">
+<details class="home-reviews" open>
     <summary>
-        Google reviews
+        <span class="reviews-label">Google reviews</span>
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
     </summary>
     <div class="home-reviews-feed elfsight-app-893db78e-1c34-4cba-a46d-4a697a1730b5"></div>
@@ -115,7 +135,7 @@
     {
         const reviews = document.querySelector('.home-reviews');
 
-        reviews.addEventListener('toggle', function loadReviews() {
+        function loadReviews() {
             if (!reviews.open) return;
 
             const platform = document.createElement('script');
@@ -123,7 +143,17 @@
             platform.async = true;
             document.head.append(platform);
             reviews.removeEventListener('toggle', loadReviews);
-        });
+        }
+
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            reviews.open = false;
+        }
+
+        if (reviews.open) {
+            loadReviews();
+        } else {
+            reviews.addEventListener('toggle', loadReviews);
+        }
     }
 </script>
 </body></html>
