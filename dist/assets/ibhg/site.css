@@ -1868,3 +1868,18 @@ main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-r
  color:#fff;
  border-color:var(--blue);
 }
+
+/* Independent Google Reviews link widget, no DearDoc dependency. */
+.ibhg-google-reviews{position:fixed;left:18px;bottom:18px;z-index:95;font-family:var(--body,Arial,sans-serif)}
+.ibhg-review-toggle{display:flex;align-items:center;gap:.65rem;min-height:50px;border:1px solid #cbd8e3;border-radius:14px;background:#fff;color:#3e5e82;padding:.7rem 1rem;font-size:1rem;font-weight:700;box-shadow:0 5px 20px #273d572a}
+.ibhg-review-toggle:hover{border-color:#496c95}
+.ibhg-review-toggle .ibhg-star{color:#b68960;font-size:1.25rem}
+.ibhg-review-popover{position:absolute;bottom:calc(100% + 12px);left:0;width:min(340px,calc(100vw - 36px));padding:1.4rem;background:#fff;border:1px solid #cbd8e3;border-radius:16px;box-shadow:0 10px 30px #273d5738;color:#46515d}
+.ibhg-review-popover[hidden]{display:none}
+.ibhg-review-popover h2{margin:0 1.8rem .6rem 0;font-size:1.3rem;color:#3e5e82}
+.ibhg-review-popover p{margin:0 0 1rem;font-size:.98rem;line-height:1.55}
+.ibhg-review-popover a{display:inline-flex;align-items:center;min-height:44px;border-radius:25px;background:#496c95;color:white;padding:.65rem 1.05rem;text-decoration:none;font-weight:700}
+.ibhg-review-popover a:hover{background:#3e5e82;color:white}
+.ibhg-review-close{position:absolute;top:.4rem;right:.5rem;width:42px;height:42px;color:#3e5e82;font-size:1.4rem;border:0;background:none}
+@media(max-width:735px){.ibhg-google-reviews{left:12px;bottom:12px}.ibhg-review-toggle{font-size:.9rem;min-height:45px;padding:.55rem .75rem}}
+@media print{.ibhg-google-reviews{display:none!important}}
