@@ -1880,4 +1880,19 @@ main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-r
 }
 .testing-paths .testing-location a::after { content: none; }
 .contact-choices .referral-link { margin: 1rem 0 0; }
+main#content .referral-content .contact-choices h2 { font-size: clamp(1.2rem, 2.25vw, 2rem); }
+.referral-content .contact-choices section { min-width: 0; }
+.referral-content .contact-choices .button {
+    max-width: 100%;
+    padding-inline: clamp(.8rem, 2vw, 1.6rem);
+}
 .referral-content .request-support > p { max-width: 75ch; }
+.referral-content .request-support > div {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 1rem 2rem;
+}
+.referral-content .request-support a {
+    display: inline-block;
+    text-align: left;
+}

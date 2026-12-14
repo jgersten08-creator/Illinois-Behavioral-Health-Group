@@ -104,7 +104,7 @@
   const narrow = matchMedia('(max-width: 480px)');
   const referrals = document.createElement('a');
   referrals.href = '/refer-a-patient';
-  referrals.textContent = 'Referrals';
+  referrals.innerHTML = '<svg class="ui i-patient" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0M4.5 21v-1.8a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5V21Z"/></svg>Referrals';
 
   function positionLink() {
     if (narrow.matches && mobileLinks) mobileLinks.insertBefore(referrals, mobileLinks.querySelector('.call'));
