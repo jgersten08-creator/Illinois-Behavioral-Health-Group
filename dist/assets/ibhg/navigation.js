@@ -95,6 +95,26 @@
   addEventListener('hashchange', showTarget);
   showTarget();
 })();
+// Keep provider referrals beside Careers, with space for the existing links on narrow screens.
+(() => {
+  const careers = document.querySelector('.utility .jobs');
+  if (!careers) return;
+
+  const mobileLinks = document.querySelector('#nav .mobile-links');
+  const narrow = matchMedia('(max-width: 480px)');
+  const referrals = document.createElement('a');
+  referrals.href = '/refer-a-patient';
+  referrals.textContent = 'Referrals';
+
+  function positionLink() {
+    if (narrow.matches && mobileLinks) mobileLinks.insertBefore(referrals, mobileLinks.querySelector('.call'));
+    else careers.before(referrals);
+  }
+
+  narrow.addEventListener('change', positionLink);
+  positionLink();
+})();
+
 (() => {
   const here = location.pathname.replace(/\/$/,'');
   document.querySelectorAll('.mast a').forEach(a => {
