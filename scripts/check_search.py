@@ -16,6 +16,8 @@ def one(doc,query):
     vals=doc.xpath(query)
     assert len(vals)==1 and vals[0].strip(),(doc.docinfo.URL,query)
     return vals[0].strip()
+def has_class(name):
+    return f'contains(concat(" ",normalize-space(@class)," ")," {name} ")'
 def check(folder,mode):
     seen_titles=set();seen_desc=set();wanted=set();stats=Counter()
     preview=mode=='review'
@@ -89,26 +91,62 @@ def check(folder,mode):
         for dest in ('/assessments#adhd-testing','/assessments#autism-testing','/counseling-for-anxiety','/therapy-for-depression'):
             assert doc.xpath('//header//a[@href=$url]',url=dest), (rel,dest)
         if rel=='assessments/index.html':
-            for kind in ('adhd-testing','autism-testing'):
-                assert doc.xpath('//main//a[@href=$target]',target='#'+kind)
-                links=doc.xpath('//main//*[@id=$target]//a/@href',target=kind)
-                assert len(links)==2 and sum('skokie' in x for x in links)==1 and sum('oak-brook' in x for x in links)==1
+            testing_groups={
+                'adhd-testing':('ADHD testing',('/adhd-testing-skokie-il','/adhd-testing-oak-brook-il')),
+                'autism-testing':('Autism testing',('/autism-testing-skokie-il','/austism-testin-oak-brook-il')),
+            }
+            for kind,(label,routes) in testing_groups.items():
+                targets=doc.xpath('//main//*[@id=$target]',target=kind)
+                assert len(targets)==1,(rel,kind)
+                target=targets[0]
+                headings=target.xpath('./h3')
+                assert len(headings)==1 and ' '.join(headings[0].text_content().split())==label+' in Skokie and Oak Brook',(rel,kind)
+                offices=target.xpath(f'./p[{has_class("testing-offices")}]')
+                assert len(offices)==1,(rel,kind)
+                description=offices[0].getprevious()
+                assert description is not None and description.tag=='p' and description.text_content().strip(),(rel,kind)
+                assert headings[0].getnext()==description,(rel,kind)
+                links=target.xpath('.//a')
+                assert offices[0].xpath('./*')==links,(rel,kind)
+                assert [(' '.join(link.text_content().split()),link.get('href')) for link in links]==list(zip(('Skokie','Oak Brook'),routes)),(rel,kind)
+                assert ' '.join(offices[0].text_content().split())=='Available at our Skokie and Oak Brook offices.',(rel,kind)
         if doc.xpath('//article[@class="reading"]') and 'ADHD' in doc.xpath('string(//main//h1)').upper():
             assert doc.xpath('//main//a[@href="/assessments#adhd-testing"]'),rel
             stats['ADHD article links']+=1
         if rel=='faqs/index.html':
             assert len(doc.xpath('//main//details[@id]'))==24
             assert doc.xpath('//main//details[@id="testing-locations"]//a[@href="tel:+18473299210"]')
-        if doc.xpath('//div[contains(@class,"service-detail")]'):
-            assert len(doc.xpath('//main//a[@href="/appointment-request/"]'))==1,rel
-            stats['service pages with intake']+=1
+        is_service=bool(doc.xpath(f'//main//*[{has_class("service-detail")}]'))
+        if is_service or rel=='conditions-treated/index.html':
+            topics=doc.xpath(f'//main/*[{has_class("topic-head")}]')
+            assert len(topics)==1,rel
+            topic=topics[0]
+            options=topic.xpath(f'.//*[{has_class("topic-options")}]')
+            if rel=='services/index.html':
+                assert ' '.join(topic.xpath('string(.//h1)').split())=='Our services',rel
+                assert not options and not topic.xpath('.//a|.//nav|.//button|.//select'),rel
+            else:
+                assert len(options)==1 and options[0].tag=='nav',rel
+                links=topic.xpath('.//a')
+                assert len(links)==1 and options[0].xpath('./*')==links,rel
+                assert links[0].get('href')=='/services' and ' '.join(links[0].text_content().split())=='All services',rel
+                assert not topic.xpath('.//button|.//select'),rel
+                stats['service navigation links']+=1
+            footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
+            assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',rel
+            stats['service headers']+=1
+            if is_service:stats['service pages with footer intake']+=1
+            if rel=='online-therapy/index.html':
+                body_booking=doc.xpath('//main//a[@href="/appointment-request/"]')
+                assert len(body_booking)==1 and ' '.join(body_booking[0].text_content().split())=='Request a telehealth visit',rel
         blocked=bool(doc.xpath('//meta[@name="robots" and contains(@content,"noindex")]'))
         assert blocked==(preview or rel in holds),rel
         if not blocked and not rel.startswith(skip_sitemap):wanted.add(canonical)
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
     assert stats['breadcrumb trails']==181 and stats['ADHD article links']==10
-    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with intake']==66
+    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==66
+    assert stats['service headers']==67 and stats['service navigation links']==66
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
     assert ('Disallow: /' in (folder/'robots.txt').read_text())==preview
     assert ('noindex' in (folder/'_headers').read_text())==preview

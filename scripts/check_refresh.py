@@ -3,6 +3,8 @@ from lxml import html
 from pathlib import Path
 from urllib.parse import urlsplit
 from collections import Counter
+def has_class(name):
+    return f'contains(concat(" ",normalize-space(@class)," ")," {name} ")'
 root = Path('dist')
 docs = {}
 for path in root.rglob('*.html'):
@@ -17,7 +19,7 @@ for path,doc in docs.items():
     assert not doc.xpath('//footer//a[@class="brand"]|//footer//div[@class="foot-head"]'),path
     for action in doc.xpath('//footer//a[normalize-space(.)="Request an Appointment"]'):
         assert action.getparent().get('class')=='foot-contact' and action.getprevious() is None,path
-        assert action.getnext().get('href')=='tel:8473299210',path
+        assert action.getnext().get('href')=='tel:+18473299210',path
     assert not doc.xpath('//nav[@id="nav"]//details//a[@href="/insurances-accepted" or @href="/#approach"]'),path
     for link in doc.xpath('//a'):
         raw=link.get('href','')
@@ -36,8 +38,8 @@ for path,doc in docs.items():
     counter['pages including 404']+=1
 assert len(docs['/appointment-request'].xpath('//main//a[contains(@href,"/prospectivepatient/")]'))==1
 for path in ('/couples-counseling','/family-therapy'):
-    topic=docs[path].xpath('//main//div[contains(@class,"topic-head")]')[0]
-    assert topic.xpath('.//a/@href')==['/services','/appointment-request/'],path
+    topic=docs[path].xpath(f'//main/*[{has_class("topic-head")}]')[0]
+    assert topic.xpath('.//a/@href')==['/services'],path
     assert docs['/'].xpath('//nav[@id="nav"]//a[@href=$path]',path=path),path
     assert docs['/services'].xpath('//main//a[@href=$path]',path=path),path
 for heading in ('Our vision','Our approach'):
@@ -59,8 +61,10 @@ assert [' '.join(row.text_content().split()) for row in ascension]==[
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Request an Appointment"]'))==1
 assert len(docs['/'].xpath('//footer//a[normalize-space(.)="Request an Appointment"]'))==1
 assert len(docs['/administrators'].xpath('//section[@id="administrators"]//a[@class="person-card"]'))==6
-assert docs['/appointment-request'].xpath('//div[@class="intake-line"]/a[@href="tel:8473299210"]/following-sibling::a[1][@href="mailto:support@illinoisbhg.com"]')
+assert docs['/appointment-request'].xpath('//div[@class="intake-line"]/a[@href="tel:+18473299210"]/following-sibling::a[1][@href="mailto:support@illinoisbhg.com"]')
 assert len(docs['/online-therapy'].xpath('//section[@class="split"][1]//p')[0].text_content().split())<=25
+telehealth_booking=docs['/online-therapy'].xpath('//main//a[@href="/appointment-request/"]')
+assert len(telehealth_booking)==1 and ' '.join(telehealth_booking[0].text_content().split())=='Request a telehealth visit'
 for directory in ('/mental-health-links','/physical-health-links'):
     assert not docs[directory].xpath('//div[@class="default-page-content"]//p')
     assert docs[directory].xpath('//h2[@class="resource-topic"]/following-sibling::ul/li/a')
@@ -69,12 +73,33 @@ for path,doc in docs.items():
     assert not doc.xpath('//h2[text()="Ready to get started?"]'),path
     assert len(doc.xpath('//footer//nav[@class="outreach"]/a'))==4,path
     assert not doc.xpath('//details[@class="extras" and not(normalize-space(div))]'),path
-    if doc.xpath('//div[contains(@class,"service-detail")]'):
+    is_service=bool(doc.xpath(f'//main//*[{has_class("service-detail")}]'))
+    if is_service:
         counter['service and location pages']+=1
-        assert doc.xpath('//div[contains(@class,"topic-head")]//span[contains(@class,"ink")]/svg'),path
+        assert doc.xpath(f'//main/*[{has_class("topic-head")}]//span[{has_class("ink")}]/svg'),path
         for section in doc.xpath('//section[@class="split"]'):
             assert len(section.xpath('./img'))==1 and len(section.xpath('.//h2'))==1,path
             counter['photo and text pairs']+=1
+    if is_service or path=='/conditions-treated':
+        topics=doc.xpath(f'//main/*[{has_class("topic-head")}]')
+        assert len(topics)==1,path
+        topic=topics[0]
+        options=topic.xpath(f'.//*[{has_class("topic-options")}]')
+        if path=='/services':
+            assert ' '.join(topic.xpath('string(.//h1)').split())=='Our services',path
+            assert not options and not topic.xpath('.//a|.//nav|.//button|.//select'),path
+        else:
+            assert len(options)==1 and options[0].tag=='nav',path
+            links=topic.xpath('.//a')
+            assert len(links)==1 and options[0].xpath('./*')==links,path
+            assert links[0].get('href')=='/services' and ' '.join(links[0].text_content().split())=='All services',path
+            assert not topic.xpath('.//button|.//select'),path
+            counter['service navigation links']+=1
+        footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
+        assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
+        counter['service headers']+=1
+assert counter['service and location pages']==66
+assert counter['service headers']==67 and counter['service navigation links']==66
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
