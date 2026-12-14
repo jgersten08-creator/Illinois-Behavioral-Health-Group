@@ -1780,10 +1780,10 @@ main#content .prose,
 main#content .content-body .split[data-scene]>.prose,
 main#content .career-body,
 main#content .career-body .job-text,
-main#content .post-info>p{
+main#content .post-info>div:not(.post-info__meta){
  font-size:var(--reading-size);line-height:var(--reading-leading);
 }
-main#content .reading>.prose{max-width:72ch}
+main#content .reading>.prose{max-width:min(68ch,780px)}
 main#content .archive h2.post-title{
  font-size:clamp(1.5rem,calc(1.2rem + .8vw),1.875rem);line-height:1.22;
  text-wrap:pretty;letter-spacing:-.025em;
@@ -1800,6 +1800,7 @@ main#content #administrators .person-name{
  font-size:1.5rem;line-height:1.25;letter-spacing:-.025em;
  margin:.7rem 0 .22rem;white-space:nowrap;
 }
+main#content #administrators .person-name+p{margin-top:0}
 @media(max-width:700px){
  main#content .clinical-officer .person-name{font-size:1.23rem;margin-top:.85rem}
 }
@@ -1824,3 +1825,6 @@ main#content #administrators .person-name{
 .person-card:is(:hover,:focus-visible) .more{color:var(--deep)}
 #nav .flyout a:focus-visible{outline-offset:1px;background:var(--pale)}
 .utility a:focus-visible{outline-color:#fff;outline-offset:4px}
+
+/* Frame the FAQ conversation around the people rather than the empty wall. */
+main#content .questions aside[data-scene="125"] img{object-position:50% 50%}
