@@ -309,3 +309,51 @@
   });
   desktop.addEventListener('change',() => { if (!desktop.matches) dismiss(); });
 })();
+
+/* IBHG independent Google Reviews panel (no DearDoc). */
+(() => {
+  const googleMapsUrl = 'https://goo.gl/maps/ekqeW8ouHMfM2j9g6';
+  function setup() {
+    if (document.querySelector('.ibhg-google-reviews')) return;
+    const root = document.createElement('aside');
+    root.className = 'ibhg-google-reviews';
+    root.setAttribute('aria-label', 'Google Reviews');
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'ibhg-review-toggle';
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.innerHTML = '<span class="ibhg-star" aria-hidden="true">★</span><span>Google Reviews</span>';
+    const panel = document.createElement('div');
+    panel.className = 'ibhg-review-popover';
+    panel.id = 'ibhg-review-popover';
+    panel.hidden = true;
+    toggle.setAttribute('aria-controls', panel.id);
+    const heading = document.createElement('h2');
+    heading.textContent = 'Google Reviews';
+    const copy = document.createElement('p');
+    copy.textContent = 'Read public reviews of Illinois Behavioral Health Group on Google.';
+    const link = document.createElement('a');
+    link.href = googleMapsUrl;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'Read reviews on Google';
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'ibhg-review-close';
+    close.setAttribute('aria-label', 'Close reviews panel');
+    close.textContent = '×';
+    const dismiss = () => { panel.hidden = true; toggle.setAttribute('aria-expanded', 'false'); };
+    toggle.addEventListener('click', () => {
+      panel.hidden = !panel.hidden;
+      toggle.setAttribute('aria-expanded', String(!panel.hidden));
+    });
+    close.addEventListener('click', () => { dismiss(); toggle.focus(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) dismiss(); });
+    document.addEventListener('click', (e) => { if (!root.contains(e.target) && !panel.hidden) dismiss(); });
+    panel.append(heading, copy, link, close);
+    root.append(toggle, panel);
+    document.body.appendChild(root);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once:true});
+  else setup();
+})();
