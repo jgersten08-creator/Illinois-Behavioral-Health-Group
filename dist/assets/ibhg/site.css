@@ -3,11 +3,11 @@
 @font-face{font-family:DM;src:url(DMSans_400Regular_Italic.ttf) format("truetype");font-style:italic;font-display:swap}
 @font-face{font-family:DM;src:url(DMSans_700Bold_Italic.ttf) format("truetype");font-weight:700;font-style:italic;font-display:swap}
 :root{
- /* One mineral-blue palette; logo artwork keeps its original brand colors. */
- --blue:#2b7189;--deep:#275f75;
+ /* One denim-blue palette, harmonized with the original logo lettering. */
+ --blue:#496c95;--deep:#3e5e82;
  --brand:var(--blue);--sea:var(--blue);--ocean:var(--deep);--mist:#a3bcc2;
- --water:#e8f1f2;--pale:#f3f7f6;--stroke:#d2e1e2;
- --text:#3e4e50;--muted:#58686c;--control-border:#78959e;--white:#fff;
+ --water:#e8eef5;--pale:#edf2f7;--stroke:#cfdbe7;
+ --text:#46515d;--muted:#5d6876;--control-border:#7b8fa8;--white:#fff;
  --display:DM,Arial,sans-serif;--body:DM,Arial,sans-serif;--width:min(88%,1320px);--pad:clamp(3.6rem,5.25vw,5.4rem);--radius:18px
 }
 *{box-sizing:border-box}
@@ -47,7 +47,7 @@ main>.titlebar:has(+.content-body:is(.doctoral-internship-in-clinical-psychology
 .skip:focus{top:8px}
 .button,.content-btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:54px;padding:.78rem 1.6rem;border:1.5px solid transparent;border-radius:80px;text-align:center;font:700 1rem/1.26 var(--body);letter-spacing:-.012em;text-decoration:none}
 .main-btn{background:var(--sea);color:white}
-.main-btn:hover{background:var(--ocean);box-shadow:0 5px 12px #3e4e501c;color:white}
+.main-btn:hover{background:var(--ocean);box-shadow:0 5px 12px #46515d1c;color:white}
 .outline,.content-btn{border-color:var(--blue);color:var(--blue);background:transparent}
 .outline:hover,.content-btn:hover{background:var(--blue);color:white}
 .button .ui{width:1.25rem;height:1.25rem}
@@ -77,7 +77,7 @@ h2+p{margin-top:1rem}
 #nav summary:hover,#nav>a:not(.button):hover,#nav details[open] summary{color:var(--deep)}
 #nav .i-down{stroke-width:2.1}
 .navgroup{position:relative}
-.flyout{position:absolute;z-index:2;top:calc(100% + .35rem);left:-1.75rem;border:1px solid #dbe6e9;border-radius:16px;background:white;padding:1.1rem 1.7rem;box-shadow:0 16px 48px #3e4e5021;min-width:245px;max-height:calc(100dvh - 135px);overflow:auto}
+.flyout{position:absolute;z-index:2;top:calc(100% + .35rem);left:-1.75rem;border:1px solid #dbe6e9;border-radius:16px;background:white;padding:1.1rem 1.7rem;box-shadow:0 16px 48px #46515d21;min-width:245px;max-height:calc(100dvh - 135px);overflow:auto}
 .right .flyout{left:auto;right:-1.4rem}
 .flyout a{display:block;color:var(--blue);padding:.45rem 0;line-height:1.35;font-size:.98rem}
 .flyout a:hover{color:var(--deep);text-decoration:underline!important}
@@ -205,7 +205,7 @@ h2+p{margin-top:1rem}
 .roster{gap:3.1rem 2.4%;margin-top:0}
 .person-card{display:flex;align-items:flex-start;flex-direction:column;text-decoration:none;container-type:inline-size;min-width:0}
 .person-card img{width:100%;aspect-ratio:1/1.02;object-fit:cover;object-position:50% 20%;border-radius:var(--radius);background:#eee;transition:box-shadow .18s}
-.person-card:hover img{box-shadow:0 8px 25px #3e4e5026}
+.person-card:hover img{box-shadow:0 8px 25px #46515d26}
 .person-card:hover h3{color:var(--deep)}
 .person-card h3{margin:1.2rem 0 .45rem;font-size:min(clamp(1.29rem,1.55vw,1.65rem),7.5cqi);white-space:nowrap}
 .person-card p{color:var(--text);font-size:1rem;line-height:1.45}
@@ -309,7 +309,7 @@ footer a:hover{color:var(--deep);text-decoration:underline}
  #nav-toggle{display:inline-grid;place-items:center;color:var(--blue);width:46px;height:46px;padding:4px;margin-right:-8px}
  #nav-toggle svg{width:30px;height:30px}
  #nav-toggle[aria-expanded=false] .i-close,#nav-toggle[aria-expanded=true] .i-menu,#nav{display:none}
- .menu-on #nav{display:flex;position:absolute;inset:100% 0 auto;background:white;align-items:stretch;justify-content:start;flex-direction:column;max-height:calc(100dvh - 128px);gap:0;padding:0 4.5% 2.3rem;overflow:auto;box-shadow:0 14px 25px #3e4e5020;font-size:1.1rem}
+ .menu-on #nav{display:flex;position:absolute;inset:100% 0 auto;background:white;align-items:stretch;justify-content:start;flex-direction:column;max-height:calc(100dvh - 128px);gap:0;padding:0 4.5% 2.3rem;overflow:auto;box-shadow:0 14px 25px #46515d20;font-size:1.1rem}
  .menu-on{overflow:hidden}
  .navgroup,#nav>a:not(.button){border-top:1px solid var(--stroke)}
  #nav summary{justify-content:space-between}
@@ -524,7 +524,7 @@ footer a:hover{color:var(--deep);text-decoration:underline}
 /* Shared navigation, profiles and patient information */
 html{scroll-padding-top:1.3rem}
 @media(min-width:1151px){
- .mast{position:sticky;top:-40px;box-shadow:0 1px 0 #3e4e500c}
+ .mast{position:sticky;top:-40px;box-shadow:0 1px 0 #46515d0c}
  html{scroll-padding-top:132px}
  .flyout{max-height:calc(100dvh - 160px)}
 }
@@ -779,8 +779,8 @@ main:has(>.locator){overflow-x:clip}
  mask-image:var(--map-edges);mask-composite:intersect;
 }
 .map-marker{position:absolute;display:flex;gap:.4rem;align-items:center;color:var(--sea);padding:4px;transform:translate(-22px,-83%);text-decoration:none;white-space:nowrap}
-.map-marker svg{order:-1;filter:drop-shadow(0 3px 3px #3e4e5050);flex-shrink:0;transition:transform .2s}
-.map-marker .map-name{display:block;line-height:1.2;font-weight:700;font-size:1.05rem;background:white;color:var(--blue);padding:.4em .63em;border-radius:7px;box-shadow:0 2px 9px #3e4e5024}
+.map-marker svg{order:-1;filter:drop-shadow(0 3px 3px #46515d50);flex-shrink:0;transition:transform .2s}
+.map-marker .map-name{display:block;line-height:1.2;font-weight:700;font-size:1.05rem;background:white;color:var(--blue);padding:.4em .63em;border-radius:7px;box-shadow:0 2px 9px #46515d24}
 .map-marker:hover .map-name,.map-marker[aria-expanded=true] .map-name{background:var(--blue);color:white}
 .map-marker[aria-expanded=true],.map-marker:hover{color:var(--deep)}
 .map-marker:hover svg{transform:translateY(-3px)}
@@ -1345,7 +1345,7 @@ main:has(>.intro) > :is(.care,.voices,.insure)::before,
 main:has(>.intro) > :is(.care,.insure)::after{
  content:"";position:absolute;pointer-events:none;left:50%;transform:translateX(-50%);
  width:min(84vw,1150px);height:1px;z-index:1;
- background:linear-gradient(90deg,transparent,rgba(43,113,137,.19) 17%,rgba(43,113,137,.23) 50%,rgba(43,113,137,.19) 83%,transparent);
+ background:linear-gradient(90deg,transparent,rgba(73,108,149,.19) 17%,rgba(73,108,149,.23) 50%,rgba(73,108,149,.19) 83%,transparent);
 }
 main > .intro+.care::before{top:7px;opacity:.62}
 main > .intro+.care::after{bottom:0;opacity:.82}
@@ -1387,7 +1387,7 @@ main:has(>.intro)+.site-end .outreach{padding-block:1.75rem}
 main:has(>.intro)+.site-end .legal{padding-top:1.75rem}
 main:has(>.intro)+.site-end .foot-contact .button{
  min-height:66px;font-size:clamp(1.125rem,1.48vw,1.25rem);padding-inline:clamp(.86rem,1.8vw,1.9rem);
- background:var(--blue);box-shadow:0 3px 8px #3e4e501a;
+ background:var(--blue);box-shadow:0 3px 8px #46515d1a;
 }
 main:has(>.intro)+.site-end .foot-contact .button:hover{background:var(--deep)}
 @media(min-width:1091px) and (max-width:1260px){
@@ -1666,7 +1666,7 @@ main#content>.plans>.logos{position:relative;border:0;padding-block:1.5rem;margi
 main#content>.plans>.logos::before,
 main#content>.plans>.logos::after{
  content:"";position:absolute;left:0;right:0;height:1px;pointer-events:none;
- background:linear-gradient(90deg,transparent,rgba(43,113,137,.19) 17%,rgba(43,113,137,.23) 50%,rgba(43,113,137,.19) 83%,transparent);
+ background:linear-gradient(90deg,transparent,rgba(73,108,149,.19) 17%,rgba(73,108,149,.23) 50%,rgba(73,108,149,.19) 83%,transparent);
 }
 main#content>.plans>.logos::before{top:0}
 main#content>.plans>.logos::after{bottom:0}
@@ -1692,8 +1692,8 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .intake-line{flex-wrap:wrap;row-gap:.4rem}
 
 /* A modest navigation increase, with a stronger Contact Us action. */
-.mast .nav-contact{background:var(--blue);box-shadow:0 3px 9px #3e4e5020}
-.mast .nav-contact:hover{background:var(--deep);box-shadow:0 4px 12px #3e4e5030}
+.mast .nav-contact{background:var(--blue);box-shadow:0 3px 9px #46515d20}
+.mast .nav-contact:hover{background:var(--deep);box-shadow:0 4px 12px #46515d30}
 @media(min-width:1151px){
  #nav{font-size:1.2rem;gap:clamp(1rem,1.8vw,2rem)}
  .mast .nav-contact{font-size:1.25rem;min-height:60px;min-width:166px;padding-inline:1.6rem}
@@ -1730,7 +1730,7 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
  position:fixed;right:1.5rem;bottom:1.5rem;z-index:1000;
  width:min(380px,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;
  padding:1.5rem;border:1px solid var(--stroke);border-radius:16px;
- background:#fff;color:var(--text);box-shadow:0 12px 44px #3e4e5029;text-align:left;
+ background:#fff;color:var(--text);box-shadow:0 12px 44px #46515d29;text-align:left;
 }
 .call-help[hidden]{display:none}
 .call-help h2{margin:0 2rem .55rem 0;font-family:var(--display);font-size:1.125rem;font-weight:700;line-height:1.3}
