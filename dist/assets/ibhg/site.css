@@ -1857,3 +1857,14 @@ main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-r
  color:#fff;
  border-color:var(--deep);
 }
+
+/* Restore original dark-blue CTA buttons with readable white labels. */
+.mast .nav-contact,
+main#content a.button[href^="/appointment-request"],
+#nav .mobile-links a.button[href^="/appointment-request"],
+main#content+.site-end .foot-contact a.button[href^="/appointment-request"],
+main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-request"]{
+ background:var(--blue);
+ color:#fff;
+ border-color:var(--blue);
+}
