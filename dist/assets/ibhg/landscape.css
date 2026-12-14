@@ -86,7 +86,7 @@ main .content-body:has([data-scene])>.jump{margin:0 auto 1.5rem}
 main .service-detail .split .prose a:not(.content-btn,.button){color:var(--blue)}
 main [data-scene] :is(.content-btn,.button.outline):not(:hover){background:#ffffff80}
 main .post-wrap [data-scene] .post-info .content-btn:not(:hover){background:none;color:var(--blue)}
-main [data-scene] :is(p,li){color:#2e465e}
+main [data-scene] :is(p,li){color:var(--text)}
 main .service-detail .care-notice{background:transparent;border:0;padding:.3rem 0 1rem}
 main .questions{padding-top:1.7rem}
 main .questions aside[data-scene]{isolation:isolate;overflow:visible;padding:0 5% 2.8rem 7%;background:none}
@@ -187,7 +187,7 @@ main .careers-lead .story-intro[data-scene] h1{line-height:1.11;text-wrap:balanc
 .career-nav{display:grid;grid-template-columns:max-content max-content;gap:.5rem 1.8rem;margin-top:1.75rem}
 .career-nav a,.toggle-role{display:inline-flex;gap:.56rem;align-items:center;font-weight:700;line-height:1.4;color:var(--sea);text-decoration:none;font-size:1.085rem}
 .career-nav a{min-height:2.75rem}
-.career-nav a:hover,.role summary:hover .show,.role summary:hover .hide,.track a:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.career-nav a:hover,.role summary:hover .show,.role summary:hover .hide,.track a:hover{color:var(--deep);text-decoration:underline;text-underline-offset:4px}
 .career-nav svg{width:21px;height:21px}
 .career-body{padding-block:clamp(1.7rem,2.7vw,2.6rem) var(--pad);font-size:1.14rem;line-height:1.58}
 .career-body :is(p,li){text-wrap:pretty}

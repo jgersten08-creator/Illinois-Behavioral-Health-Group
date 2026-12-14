@@ -98,7 +98,7 @@ def check(folder,mode):
             stats['ADHD article links']+=1
         if rel=='faqs/index.html':
             assert len(doc.xpath('//main//details[@id]'))==24
-            assert doc.xpath('//main//details[@id="testing-locations"]//a[@href="tel:8473299210"]')
+            assert doc.xpath('//main//details[@id="testing-locations"]//a[@href="tel:+18473299210"]')
         if doc.xpath('//div[contains(@class,"service-detail")]'):
             assert len(doc.xpath('//main//a[@href="/appointment-request/"]'))==1,rel
             stats['service pages with intake']+=1
