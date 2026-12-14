@@ -1760,12 +1760,12 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .call-help :is(a,button):focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:535px){.call-help{right:1rem;bottom:1rem}}
 
-/* Keep the assessment clipboard directly beside the first word of its title. */
-main#content>.titlebar .title-heading.assessments-title{display:block}
-main#content>.titlebar .assessments-title .title-first-word{
+/* Keep testing and assessment clipboards directly beside the first word of their title. */
+main#content>.titlebar .title-heading:has(.title-first-word){display:block}
+main#content>.titlebar .title-heading .title-first-word{
  display:inline-flex;align-items:baseline;gap:.28em;white-space:nowrap;
 }
-main#content>.titlebar .assessments-title .title-first-word>.title-icon{
+main#content>.titlebar .title-heading .title-first-word>.title-icon{
  align-self:center;flex:none;width:var(--title-icon-size);height:var(--title-icon-size);margin:0;
 }
 
