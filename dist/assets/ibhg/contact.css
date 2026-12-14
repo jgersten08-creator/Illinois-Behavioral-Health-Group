@@ -1,0 +1,146 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: clamp(1.75rem, 5vw, 4.25rem);
+  align-items: start;
+}
+
+.contact-grid h2 {
+  font-size: clamp(1.65rem, 2.5vw, 2.35rem);
+  text-align: left;
+  margin: 0 0 .85rem;
+}
+
+.contact-message > p:first-of-type a {
+  font-weight: 700;
+}
+
+.contact-preview {
+  padding: .8rem 1rem;
+  background: var(--pale);
+  border-left: 3px solid var(--blue);
+}
+
+.contact-preview a,
+.contact-sidebar a {
+  overflow-wrap: anywhere;
+}
+
+.contact-form {
+  margin-top: 1.5rem;
+}
+
+.contact-form fieldset {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+  border: 0;
+}
+
+.contact-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.contact-field-wide {
+  grid-column: 1 / -1;
+}
+
+.contact-fields label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: .3rem;
+}
+
+.contact-fields input,
+.contact-fields textarea {
+  width: 100%;
+  min-height: 2.75rem;
+  padding: .55rem .7rem;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: 7px;
+}
+
+.contact-fields textarea {
+  display: block;
+  resize: vertical;
+}
+
+.contact-fields :disabled {
+  opacity: 1;
+  background: #f7f9fb;
+}
+
+.contact-note {
+  margin: 0 0 .4rem;
+  font-size: .94rem;
+}
+
+.contact-check {
+  display: flex;
+  align-items: flex-start;
+  gap: .65rem;
+  margin-top: 1rem;
+  font-size: .94rem;
+}
+
+.contact-check input {
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  margin: .28rem 0 0;
+}
+
+.contact-form .button {
+  margin-top: 1.2rem;
+}
+
+.contact-form .button:disabled {
+  color: var(--deep);
+  background: var(--water);
+  box-shadow: none;
+  cursor: default;
+}
+
+.contact-sidebar {
+  padding: clamp(1.15rem, 2.4vw, 1.8rem);
+  border: 1px solid var(--stroke);
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+.contact-sidebar > .ink {
+  display: block;
+  margin-bottom: .65rem;
+}
+
+.contact-appointment {
+  margin-top: 1.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--stroke);
+}
+
+.contact-appointment h3 {
+  margin-bottom: .35rem;
+  text-align: left;
+}
+
+.contact-sidebar .referral-link {
+  margin-top: 1rem;
+}
+
+@media (max-width: 780px) {
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
