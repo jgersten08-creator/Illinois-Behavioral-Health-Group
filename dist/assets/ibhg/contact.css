@@ -26,6 +26,12 @@
   overflow-wrap: anywhere;
 }
 
+.contact-fax {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+}
+
 .contact-form {
   margin-top: 1.5rem;
 }
