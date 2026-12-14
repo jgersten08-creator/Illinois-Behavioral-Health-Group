@@ -1868,3 +1868,16 @@ main#content:has(>.intro)+.site-end .foot-contact a.button[href^="/appointment-r
  color:#fff;
  border-color:var(--blue);
 }
+
+/* Access to intake from testing, office and provider pages. */
+#new-patient-request { scroll-margin-top: 8rem; }
+.prose .care-request { margin-top: 1rem; }
+.prose .care-request .button { text-decoration: none; }
+.testing-paths .testing-location a {
+    display: inline;
+    min-height: auto;
+    font-weight: 600;
+}
+.testing-paths .testing-location a::after { content: none; }
+.contact-choices .referral-link { margin: 1rem 0 0; }
+.referral-content .request-support > p { max-width: 75ch; }

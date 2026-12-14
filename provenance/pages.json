@@ -795,8 +795,8 @@
     "bytes": 85882
   },
   {
-    "source_url": "https://illinoisbhg.com/staff/ryanbrmarketing-outreach-coordinator",
-    "output": "staff/ryanbrmarketing-outreach-coordinator/index.html",
+    "source_url": "https://illinoisbhg.com/staff/ryan",
+    "output": "staff/ryan/index.html",
     "bytes": 85172
   },
   {
@@ -1268,5 +1268,11 @@
     "source_url": "https://illinoisbhg.com/blog?authors=stacey-lipson",
     "output": "blog/author/stacey-lipson/index.html",
     "bytes": 88859
+  },
+  {
+    "source_url": "https://illinoisbhg.com/refer-a-patient",
+    "output": "refer-a-patient/index.html",
+    "bytes": 15753,
+    "added_in_redesign": true
   }
 ]

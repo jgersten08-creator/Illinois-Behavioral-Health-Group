@@ -30,13 +30,21 @@ for path,doc in docs.items():
             assert dest in docs and docs[dest].xpath('//*[@id=$id]',id=url.fragment), (path,raw)
             counter['local anchors']+=1
     for link in doc.xpath('//a[normalize-space(.)="Request an Appointment"]'):
-        assert link.get('href') in ('/appointment-request/','#intake-options'),path
+        assert link.get('href') in ('/appointment-request/','/appointment-request/#new-patient-request','#intake-options'),path
         counter['appointment links']+=1
     for link in doc.xpath('//a[contains(@href,"/myio/")]'):
         assert 'portal' in link.text_content().lower(), path
         counter['client portal links']+=1
     counter['pages including 404']+=1
 assert len(docs['/appointment-request'].xpath('//main//a[contains(@href,"/prospectivepatient/")]'))==1
+intake = docs['/appointment-request']
+assert intake.xpath('//*[@id="intake-options"]/section[1][@id="new-patient-request"]//a[contains(@href,"/prospectivepatient/")]')
+for path in ('/assessments','/adhd-testing-skokie-il','/adhd-testing-oak-brook-il','/autism-testing-skokie-il','/austism-testin-oak-brook-il'):
+    assert docs[path].xpath('//main//a[@href="/appointment-request/#new-patient-request" and normalize-space(.)="Request a Testing Appointment"]'),path
+assert docs['/refer-a-patient'].xpath('//main//a[@href="tel:+18473299210"]')
+assert docs['/contact'].xpath('//main//a[@href="/refer-a-patient"]')
+assert docs['/administrators'].xpath('//main//a[@href="/staff/ryan"]')
+
 for path in ('/couples-counseling','/family-therapy'):
     topic=docs[path].xpath(f'//main/*[{has_class("topic-head")}]')[0]
     assert topic.xpath('.//a/@href')==['/services'],path

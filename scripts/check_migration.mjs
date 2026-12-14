@@ -34,4 +34,6 @@ assert.equal(archives,51);
 for(const unknown of ['/blog?categories=not-a-category','/blog?page=987654','/blog?page=2&page=3']){
   assert.equal(resolveTarget(unknown,routes).status,404);
 }
-console.log('Original URL map passed for',records.length,'addresses, including',archives,'archive views. Browser fallback also passed for these archives.');
+const originalCount=records.filter(entry=>!entry.added_in_redesign).length;
+console.log('URL map passed for',originalCount,'original addresses and',records.length-originalCount,
+  'new addresses, including',archives,'archive views. Browser fallback also passed for the archive views.');

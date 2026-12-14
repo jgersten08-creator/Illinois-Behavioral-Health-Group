@@ -23,5 +23,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/staff/ryanbrmarketing-outreach-coordinator",
+      "destination": "/staff/ryan",
+      "permanent": true
+    }
   ]
 }

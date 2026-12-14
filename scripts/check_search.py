@@ -21,7 +21,7 @@ def has_class(name):
 def check(folder,mode):
     seen_titles=set();seen_desc=set();wanted=set();stats=Counter()
     preview=mode=='review'
-    assert len(records)==254
+    assert sum(not item.get("added_in_redesign") for item in records)==254
     assert len(list(folder.rglob('*.html')))==len(records)+1
     for item in records:
         rel=item['output']
