@@ -310,50 +310,91 @@
   desktop.addEventListener('change',() => { if (!desktop.matches) dismiss(); });
 })();
 
-/* IBHG independent Google Reviews panel (no DearDoc). */
+/* IBHG independent rotating Google review excerpts, without DearDoc. */
 (() => {
-  const googleMapsUrl = 'https://goo.gl/maps/ekqeW8ouHMfM2j9g6';
+  'use strict';
+  const excerpts = [
+    { author: 'Anna', text: 'Communication is prompt and scheduling is easy.' },
+    { author: 'Jacob Frankiel', text: 'People are punctual, professional, and caring.' },
+    { author: 'Tomasz T. Serafin', text: 'They really care about your health.' }
+  ];
+  // Public review excerpts, a dated editorial snapshot. Not a live Google API feed.
+  const source = 'https://reviews.birdeye.com/illinois-behavioral-health-group-ibhg-177000512660186';
+  const offices = [
+    ['Chicago', '1801 W Warner Ave, Chicago, IL'],
+    ['Skokie', '5550 W Touhy Ave, Skokie, IL'],
+    ['Northfield', '191 Waukegan Rd, Northfield, IL'],
+    ['Oak Brook', '1100 Jorie Blvd, Oak Brook, IL']
+  ];
+  function element(tag, className, text) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (text != null) el.textContent = text;
+    return el;
+  }
   function setup() {
     if (document.querySelector('.ibhg-google-reviews')) return;
-    const root = document.createElement('aside');
-    root.className = 'ibhg-google-reviews';
-    root.setAttribute('aria-label', 'Google Reviews');
-    const toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'ibhg-review-toggle';
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.innerHTML = '<span class="ibhg-star" aria-hidden="true">★</span><span>Google Reviews</span>';
-    const panel = document.createElement('div');
-    panel.className = 'ibhg-review-popover';
+    const root = element('aside', 'ibhg-google-reviews');
+    root.setAttribute('aria-label', 'Google review excerpts');
+    const card = element('div', 'ibhg-review-card');
+    const headline = element('div', 'ibhg-review-heading');
+    headline.append(element('span','ibhg-review-g','G'),element('strong',null,'Google reviews'));
+    const quote = element('blockquote','ibhg-review-quote');
+    const author = element('p','ibhg-review-author');
+    const footer = element('div','ibhg-review-footer');
+    const count = element('span','ibhg-review-count');
+    const open = element('button','ibhg-review-details','View reviews');
+    open.type = 'button';
+    open.setAttribute('aria-expanded','false');
+    open.setAttribute('aria-controls','ibhg-review-popover');
+    footer.append(count,open);
+    card.append(headline,quote,author,footer);
+    const panel = element('div','ibhg-review-popover');
     panel.id = 'ibhg-review-popover';
     panel.hidden = true;
-    toggle.setAttribute('aria-controls', panel.id);
-    const heading = document.createElement('h2');
-    heading.textContent = 'Google Reviews';
-    const copy = document.createElement('p');
-    copy.textContent = 'Read public reviews of Illinois Behavioral Health Group on Google.';
-    const link = document.createElement('a');
-    link.href = googleMapsUrl;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.textContent = 'Read reviews on Google';
-    const close = document.createElement('button');
+    const close = element('button','ibhg-review-close','×');
     close.type = 'button';
-    close.className = 'ibhg-review-close';
-    close.setAttribute('aria-label', 'Close reviews panel');
-    close.textContent = '×';
-    const dismiss = () => { panel.hidden = true; toggle.setAttribute('aria-expanded', 'false'); };
-    toggle.addEventListener('click', () => {
-      panel.hidden = !panel.hidden;
-      toggle.setAttribute('aria-expanded', String(!panel.hidden));
+    close.setAttribute('aria-label','Close reviews panel');
+    const title = element('h2',null,'Read Google reviews');
+    const detail = element('p',null,'These are selected public Google review excerpts, not a live rating or continuously updated feed. Visit Google to read the latest reviews for each office.');
+    const locations = element('nav','ibhg-review-offices');
+    locations.setAttribute('aria-label','Google reviews by office');
+    offices.forEach(([name,address]) => {
+      const link = element('a',null,name);
+      link.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Illinois Behavioral Health Group ' + address);
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      locations.append(link);
     });
-    close.addEventListener('click', () => { dismiss(); toggle.focus(); });
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !panel.hidden) dismiss(); });
-    document.addEventListener('click', (e) => { if (!root.contains(e.target) && !panel.hidden) dismiss(); });
-    panel.append(heading, copy, link, close);
-    root.append(toggle, panel);
-    document.body.appendChild(root);
+    const sourceLink = element('a','ibhg-review-source','View source excerpts');
+    sourceLink.href = source;
+    sourceLink.target = '_blank';
+    sourceLink.rel = 'noopener noreferrer';
+    panel.append(title,detail,locations,sourceLink,close);
+    root.append(card,panel);
+    document.body.append(root);
+    let index=0;
+    function render() {
+      const review=excerpts[index];
+      quote.textContent = '“' + review.text + '”';
+      author.textContent = '— ' + review.author + ' · Google review';
+      count.textContent = (index+1) + ' / ' + excerpts.length;
+    }
+    const dismiss=()=>{panel.hidden=true;open.setAttribute('aria-expanded','false');};
+    open.addEventListener('click',()=>{panel.hidden=!panel.hidden;open.setAttribute('aria-expanded',String(!panel.hidden));});
+    close.addEventListener('click',()=>{dismiss();open.focus();});
+    document.addEventListener('keydown',(event)=>{if(event.key==='Escape'&&!panel.hidden)dismiss();});
+    document.addEventListener('click',(event)=>{if(!root.contains(event.target)&&!panel.hidden)dismiss();});
+    render();
+    const reduceMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(!reduceMotion){
+      window.setInterval(()=>{
+        if(document.hidden||!panel.hidden||root.matches(':hover')||root.contains(document.activeElement))return;
+        index=(index+1)%excerpts.length;
+        render();
+      },6500);
+    }
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup, {once:true});
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup,{once:true});
   else setup();
 })();
