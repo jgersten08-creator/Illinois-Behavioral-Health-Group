@@ -15,14 +15,18 @@
     background: #fff;
     box-shadow: 0 6px 24px rgb(24 45 68 / 18%);
 }
-.home-reviews:has(.home-reviews-feed:empty) { display: none; }
+.home-reviews:not([open]) {
+    width: auto;
+    border: 1px solid #496c95;
+    border-radius: 999px;
+}
 .home-reviews > summary {
     display: flex;
     min-height: 36px;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    padding: 4px 10px;
+    gap: 6px;
+    padding: 4px 9px;
     color: #284867;
     font-size: 13px;
     font-weight: 700;
@@ -48,7 +52,6 @@
         left: max(12px, env(safe-area-inset-left));
         bottom: max(12px, env(safe-area-inset-bottom));
     }
-    .home-reviews:not([open]) { width: auto; }
 }
 </style>
 </head><body><a id="top" class="skip" href="#content">Skip to content</a>
@@ -101,17 +104,26 @@
     <nav class="outreach" aria-label="Social media and directories"><a href="https://m.facebook.com/IllinoisBHG/" rel="noopener noreferrer"><svg class="ui i-facebook" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 22V13h3l.5-3.5H14V7q0-2 2-2h2V2h-3q-5 0-5 5v2.5H7V13h3v9"/></svg>Facebook</a><a href="https://www.linkedin.com/company/illinoisbhg/" rel="noopener noreferrer"><svg class="ui i-linkedin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h3v12H3ZM4.5 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM10 9h3v2c2-4 8-3 8 2v8h-3v-7q0-2.5-2.5-2.5T13 14v7h-3Z"/></svg>LinkedIn</a><a href="https://www.psychologytoday.com/us/therapists/stacey-lipson-oak-brook-il/1170349" rel="noopener noreferrer"><svg class="ui i-book" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2ZM12 6v15"/></svg>Psychology Today</a><a href="https://goo.gl/maps/ekqeW8ouHMfM2j9g6" rel="noopener noreferrer"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Google Maps</a></nav>
     <div class="legal"><span>© Illinois Behavioral Health Group</span><a href="/notice-of-privacy-practices">Privacy Policy</a></div>
     </div></footer>
-<details class="home-reviews" open>
+<details class="home-reviews">
     <summary>
-        Skokie Google reviews
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+        Google reviews
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
     </summary>
     <div class="home-reviews-feed elfsight-app-893db78e-1c34-4cba-a46d-4a697a1730b5"></div>
 </details>
 <script>
-    if (window.matchMedia('(max-width: 540px), (prefers-reduced-motion: reduce)').matches) {
-        document.querySelector('.home-reviews').open = false;
+    {
+        const reviews = document.querySelector('.home-reviews');
+
+        reviews.addEventListener('toggle', function loadReviews() {
+            if (!reviews.open) return;
+
+            const platform = document.createElement('script');
+            platform.src = 'https://elfsightcdn.com/platform.js';
+            platform.async = true;
+            document.head.append(platform);
+            reviews.removeEventListener('toggle', loadReviews);
+        });
     }
 </script>
-<script async src="https://elfsightcdn.com/platform.js"></script>
 </body></html>
