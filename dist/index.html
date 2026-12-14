@@ -6,9 +6,9 @@
 .home-reviews {
     position: fixed;
     z-index: 20;
-    left: max(16px, env(safe-area-inset-left));
-    bottom: max(16px, env(safe-area-inset-bottom));
-    width: min(220px, calc(100vw - 28px));
+    left: max(12px, env(safe-area-inset-left));
+    bottom: max(12px, env(safe-area-inset-bottom));
+    width: min(206px, calc(100vw - 24px));
     border: 1px solid #d7e0e8;
     border-radius: 12px;
     background: #fff;
@@ -43,11 +43,11 @@
 .home-reviews[open] > summary {
     position: absolute;
     z-index: 1;
-    right: 3px;
-    bottom: 4px;
+    right: -5px;
+    top: -8px;
     justify-content: center;
-    width: 28px;
-    min-height: 28px;
+    width: 24px;
+    min-height: 24px;
     padding: 0;
     border: 1px solid #d7e0e8;
     border-radius: 50%;
@@ -65,13 +65,7 @@
 .home-reviews-feed {
     max-height: 65dvh;
     overflow: auto;
-    padding: 3px 7px 0;
-}
-@media (max-width: 540px) {
-    .home-reviews {
-        left: max(12px, env(safe-area-inset-left));
-        bottom: max(12px, env(safe-area-inset-bottom));
-    }
+    padding: 2px 4px 0;
 }
 </style>
 </head><body><a id="top" class="skip" href="#content">Skip to content</a>
