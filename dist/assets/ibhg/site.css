@@ -1773,6 +1773,13 @@ main#content>.titlebar .title-heading.title-heading--hanging>.title-icon{
  align-self:start;margin-block-start:max(0px,calc((var(--page-heading-size)*1.15 - var(--title-icon-size))/2));
 }
 
+/* Preserve centered hanging titles and intact words on narrow phones. */
+@media(max-width:480px){
+ main#content>.titlebar .title-heading.title-heading--hanging{
+  --title-icon-size:2rem;--page-heading-size:clamp(1.4rem,5.6vw,1.8rem);column-gap:.35rem;
+ }
+}
+
 /* One proportional line weight for decorative icons, with distinct symbols by topic. */
 main#content .ink svg{stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 main#content .ink svg[viewBox="0 0 24 24"]{stroke-width:.85}
