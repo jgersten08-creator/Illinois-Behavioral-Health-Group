@@ -165,8 +165,8 @@ for key,doc in docs.items():
     assert len(photos)==len(set(photos)),key
     for label in doc.xpath('//main//a[@class="person-card"]'):
         page=label.get('href').rstrip('/')
-        person=label.xpath('string(./h3)').split(',')[0].strip().lower()
-        assert person in docs[page].xpath('string(//h1)').lower(),page
+        person=label.xpath('string(./h2 | ./h3)').split(',')[0].strip().lower()
+        assert person and person in docs[page].xpath('string(//h1)').lower(),page
     for item in doc.xpath('//a/@href'):
         url=urlsplit(item)
         if url.scheme=='tel':

@@ -208,7 +208,7 @@ main .careers-lead .story-intro[data-scene] h1{line-height:1.11;text-wrap:balanc
 .role[open] .toggle-role svg{transform:rotate(180deg)}
 .role>.job-text{padding:0 0 2.25rem;margin-left:96px;max-width:780px}
 .job-text p+p{margin-top:.85rem}
-.job-text h4{font-size:1.23rem;margin:1.4rem 0 .75rem}
+.job-text :is(h3,h4){font-size:1.23rem;line-height:1.3;margin:1.4rem 0 .75rem}
 .job-text ul{padding-left:1.35rem;line-height:1.5;margin-top:.65rem}
 .job-text li{margin-bottom:.58rem;padding-left:.18rem}
 .job-text li::marker{color:#916140}

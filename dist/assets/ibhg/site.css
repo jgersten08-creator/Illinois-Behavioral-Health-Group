@@ -1,13 +1,14 @@
-@font-face{font-family:DM;src:url(DMSans_400Regular.ttf) format("truetype");font-display:swap}
-@font-face{font-family:DM;src:url(DMSans_700Bold.ttf) format("truetype");font-weight:600 900;font-display:swap}
-@font-face{font-family:DM;src:url(DMSans_400Regular_Italic.ttf) format("truetype");font-style:italic;font-display:swap}
-@font-face{font-family:DM;src:url(DMSans_700Bold_Italic.ttf) format("truetype");font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(DMSans_400Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:DM;src:url(DMSans_700Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url(DMSans_400Regular_Italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(DMSans_700Bold_Italic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap}
 :root{
  /* One denim-blue palette, harmonized with the original logo lettering. */
  --blue:#496c95;--deep:#3e5e82;
  --brand:var(--blue);--sea:var(--blue);--ocean:var(--deep);--mist:#a3bcc2;
  --water:#e8eef5;--pale:#edf2f7;--stroke:#cfdbe7;
  --text:#46515d;--muted:#5d6876;--control-border:#7b8fa8;--white:#fff;
+ --reading-size:clamp(1.0625rem,calc(1rem + .15vw),1.125rem);--reading-leading:1.7;
  --display:DM,Arial,sans-serif;--body:DM,Arial,sans-serif;--width:min(88%,1320px);--pad:clamp(3.6rem,5.25vw,5.4rem);--radius:18px
 }
 *{box-sizing:border-box}
@@ -495,11 +496,6 @@ footer a:hover{color:var(--deep);text-decoration:underline}
  .insurance-search{grid-column:2;grid-row:1/4;width:100%;margin:0}
  .titlebar:has(.insurance-search) p{font-size:1.07rem}
 }
-@media(max-width:1110px) and (min-width:1151px){
- #nav{gap:.86rem;font-size:.91rem}
- #nav .nav-contact{font-size:.92rem;padding-inline:1.1rem}
- .nav-bar{gap:20px}
-}
 @media(max-width:1150px){
  .menu-on #nav{gap:0}
 }
@@ -603,10 +599,6 @@ html{scroll-padding-top:1.3rem}
 @media(min-width:1251px) and (max-width:1350px){
  #nav{font-size:.965rem;gap:1.55vw}
  .nav-contact{font-size:.965rem}
-}
-@media(min-width:1151px) and (max-width:1100px){
- #nav{gap:1.12vw}
- .mast .brand{width:22.7vw}
 }
 @media(min-width:1151px) and (max-height:700px){
  .mast{position:relative;top:auto}
@@ -1710,13 +1702,10 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .mast .nav-contact{background:var(--blue);box-shadow:0 3px 9px #46515d20}
 .mast .nav-contact:hover{background:var(--deep);box-shadow:0 4px 12px #46515d30}
 @media(min-width:1151px){
- #nav{font-size:1.2rem;gap:clamp(1rem,1.8vw,2rem)}
- .mast .nav-contact{font-size:1.25rem;min-height:60px;min-width:166px;padding-inline:1.6rem}
-}
-@media(min-width:1151px) and (max-width:1270px){
- .mast .brand{width:25.5vw}
- #nav{gap:1vw}
- .mast .nav-contact{min-width:158px;padding-inline:1.2rem}
+ .mast .nav-bar{gap:clamp(.75rem,1.2vw,1.25rem)}
+ .mast .brand{width:clamp(18.35rem,calc(46vw - 14.75rem),25.6rem)}
+ #nav{font-size:1.2rem;gap:clamp(.75rem,calc(6vw - 3.56rem),1.5rem)}
+ .mast .nav-contact{font-size:1.25rem;min-height:60px;min-width:clamp(158px,12.5vw,166px);padding-inline:clamp(1.2rem,1.8vw,1.6rem)}
 }
 @media(min-width:736px) and (max-width:1150px){
  .mast .nav-contact{font-size:1.2rem;min-height:58px;padding-inline:1.4rem}
@@ -1773,13 +1762,65 @@ main#content>.titlebar .title-heading.title-heading--hanging>.title-icon{
  align-self:start;margin-block-start:max(0px,calc((var(--page-heading-size)*1.15 - var(--title-icon-size))/2));
 }
 
-/* Preserve centered hanging titles and intact words on narrow phones. */
-@media(max-width:480px){
+/* Scale the wording and its balanced gutters continuously on smaller screens. */
+@media(max-width:735px){
  main#content>.titlebar .title-heading.title-heading--hanging{
-  --title-icon-size:2rem;--page-heading-size:clamp(1.4rem,5.6vw,1.8rem);column-gap:.35rem;
+  --title-icon-size:clamp(2rem,calc(1.807rem + .965vw),2.25rem);
+  --page-heading-size:clamp(1.4rem,calc(.588rem + 4.06vw),2.4525rem);
+  column-gap:clamp(.35rem,calc(.196rem + .77vw),.55rem);
  }
 }
 
 /* One proportional line weight for decorative icons, with distinct symbols by topic. */
 main#content .ink svg{stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 main#content .ink svg[viewBox="0 0 24 24"]{stroke-width:.85}
+
+/* Shared reading rhythm, with a distinct hierarchy for article browsing. */
+main#content .prose,
+main#content .content-body .split[data-scene]>.prose,
+main#content .career-body,
+main#content .career-body .job-text,
+main#content .post-info>p{
+ font-size:var(--reading-size);line-height:var(--reading-leading);
+}
+main#content .reading>.prose{max-width:72ch}
+main#content .archive h2.post-title{
+ font-size:clamp(1.5rem,calc(1.2rem + .8vw),1.875rem);line-height:1.22;
+ text-wrap:pretty;letter-spacing:-.025em;
+}
+main#content .post-info__meta{line-height:1.5;row-gap:.45rem}
+main#content .post-title a:hover{text-decoration:underline;text-underline-offset:.15em;text-decoration-thickness:1px}
+
+/* Names remain visually compact while following the document heading hierarchy. */
+main#content .clinical-officer .person-name{
+ font-size:clamp(1.29rem,1.55vw,1.65rem);line-height:1.25;
+ margin:1.2rem 0 .45rem;letter-spacing:-.025em;white-space:nowrap;
+}
+main#content #administrators .person-name{
+ font-size:1.5rem;line-height:1.25;letter-spacing:-.025em;
+ margin:.7rem 0 .22rem;white-space:nowrap;
+}
+@media(max-width:700px){
+ main#content .clinical-officer .person-name{font-size:1.23rem;margin-top:.85rem}
+}
+@media(max-width:735px){
+ main#content #administrators .person-name{font-size:1.23rem}
+}
+
+/* Make navigation affordances consistent without adding another visual layer. */
+.index-services .directory a{
+ display:flex;align-items:center;justify-content:space-between;gap:1rem;
+ min-height:52px;padding:.85rem .35rem .85rem 0;
+}
+.index-services .directory a::after,
+.post-info .content-btn::after,
+.person-card .more::after{
+ content:"";flex:none;width:.4rem;height:.4rem;border-top:1.5px solid currentColor;
+ border-right:1.5px solid currentColor;transform:rotate(45deg);margin-right:.2rem;
+}
+.index-services .directory a:hover,.index-services .directory a:focus-visible{background:#edf2f780;color:var(--deep)}
+.person-card:focus-visible img{box-shadow:0 8px 25px #46515d26}
+.person-card:is(:hover,:focus-visible) :is(h3,.person-name){color:var(--deep)}
+.person-card:is(:hover,:focus-visible) .more{color:var(--deep)}
+#nav .flyout a:focus-visible{outline-offset:1px;background:var(--pale)}
+.utility a:focus-visible{outline-color:#fff;outline-offset:4px}

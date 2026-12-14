@@ -5,13 +5,19 @@
   const small = matchMedia('(max-width: 1150px)');
   const closeGroups = except => groups.forEach(g => { if (g !== except) g.open = false; });
   const menu = show => {
+    const restoreFocus = !show && small.matches && nav.contains(document.activeElement);
     toggle.setAttribute('aria-expanded', String(show));
     toggle.setAttribute('aria-label', show ? 'Close navigation' : 'Open navigation');
     document.body.classList.toggle('menu-on', show);
     if (!show) closeGroups();
+    if (restoreFocus) toggle.focus({preventScroll:true});
   };
   toggle.addEventListener('click', () => menu(!document.body.classList.contains('menu-on')));
-  small.addEventListener('change', () => menu(false));
+  small.addEventListener('change', () => {
+    const focusOnToggle = document.activeElement === toggle;
+    menu(false);
+    if (!small.matches && focusOnToggle) nav.querySelector('summary, a[href]')?.focus({preventScroll:true});
+  });
   groups.forEach(group => {
     group.addEventListener('toggle', () => { if (group.open) closeGroups(group); });
   });
@@ -197,29 +203,36 @@
 // Keep the complete resource list available without JavaScript.
 (() => {
   const compact=matchMedia('(max-width: 735px)');
-  const topics=[...document.querySelectorAll('.foot-topic')];
-  const refresh=()=>{
-    topics.forEach((topic,i)=>{
-      const head=topic.querySelector('h2');
-      const items=topic.querySelector('.foot-items');
-      const title=head.textContent;
-      head.textContent=title;
-      items.hidden=false;
-      if(!compact.matches)return;
-      const button=document.createElement('button');
-      button.type='button';
-      button.textContent=title;
-      items.id='footer-topic-'+i;
-      items.hidden=true;
-      button.setAttribute('aria-expanded','false');
-      button.setAttribute('aria-controls',items.id);
-      button.addEventListener('click',()=>{
-        items.hidden=!items.hidden;
-        button.setAttribute('aria-expanded',String(!items.hidden));
-      });
-      head.replaceChildren(button);
-    });
-  };
+  const topics=[...document.querySelectorAll('.foot-topic')].map((topic,i)=>{
+    const head=topic.querySelector('h2');
+    const items=topic.querySelector('.foot-items');
+    const title=head.textContent;
+    const button=document.createElement('button');
+    button.type='button';
+    button.textContent=title;
+    items.id='footer-topic-'+i;
+    button.setAttribute('aria-controls',items.id);
+    let expanded=false;
+    const expand=show=>{
+      expanded=show;
+      items.hidden=!show;
+      button.setAttribute('aria-expanded',String(show));
+    };
+    button.addEventListener('click',()=>expand(!expanded));
+    return ()=>{
+      if(compact.matches){
+        head.replaceChildren(button);
+        // A width change must not hide the resource someone is using.
+        expand(expanded || items.contains(document.activeElement));
+      }else{
+        const focusOnButton=document.activeElement===button;
+        head.textContent=title;
+        items.hidden=false;
+        if(focusOnButton) items.querySelector('a[href]')?.focus({preventScroll:true});
+      }
+    };
+  });
+  const refresh=()=>topics.forEach(update=>update());
   compact.addEventListener('change',refresh);
   refresh();
 })();
