@@ -1760,11 +1760,15 @@ main#content a[href^="/appointment-request"]:not(.button){font-size:1.08em}
 .call-help :is(a,button):focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 @media(max-width:535px){.call-help{right:1rem;bottom:1rem}}
 
-/* Left-aligned title text with its icon hanging beside the first line. */
+/* Center the wording itself; equal side gutters leave the icon hanging to its left. */
 main#content>.titlebar .title-heading.title-heading--hanging{
- display:grid;grid-template-columns:var(--title-icon-size) minmax(0,1fr);align-items:start;
+ display:grid;grid-template-columns:var(--title-icon-size) minmax(0,max-content) var(--title-icon-size);
+ align-items:start;width:fit-content;max-width:100%;margin-inline:auto;
 }
-main#content>.titlebar .title-heading.title-heading--hanging>h1{text-align:left}
+main#content>.titlebar .title-heading.title-heading--hanging>h1{
+ width:max-content;max-width:100%;text-align:left;
+}
+main#content>.titlebar .title-heading.title-heading--hanging .title-line{display:block}
 main#content>.titlebar .title-heading.title-heading--hanging>.title-icon{
  align-self:start;margin-block-start:max(0px,calc((var(--page-heading-size)*1.15 - var(--title-icon-size))/2));
 }
