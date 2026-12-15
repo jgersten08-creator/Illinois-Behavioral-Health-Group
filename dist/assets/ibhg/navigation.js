@@ -263,25 +263,21 @@
   const phone = 'tel:+18473299210';
   const number = '(847) 329-9210';
   const help = 'If your calling app does not open, dial this number on your phone or copy it to your calling app.';
-  let notice, message, copy, opener;
+  let notice, title, numberDisplay, message, copy, opener, displayVersion = 0;
   function dismiss() {
     if (!notice || notice.hidden) return;
     const restoreFocus = notice.contains(document.activeElement);
     notice.hidden = true;
     if (restoreFocus && opener?.isConnected) opener.focus({preventScroll:true});
   }
-  function show(link) {
+  function show(trigger, faxNumber) {
     if (!notice) {
       notice = document.createElement('aside');
       notice.className = 'call-help';
       notice.setAttribute('aria-labelledby','call-help-title');
-      const title = document.createElement('h2');
+      title = document.createElement('h2');
       title.id = 'call-help-title';
-      title.textContent = 'Call our office';
-      const numberLink = document.createElement('a');
-      numberLink.className = 'call-help-number';
-      numberLink.href = phone;
-      numberLink.textContent = number;
+      numberDisplay = document.createElement('div');
       message = document.createElement('p');
       message.setAttribute('role','status');
       message.setAttribute('aria-live','polite');
@@ -290,15 +286,24 @@
       copy.className = 'call-help-copy';
       copy.textContent = 'Copy number';
       copy.addEventListener('click',async () => {
+        const displayedNumber = numberDisplay.firstElementChild;
+        const isFax = displayedNumber.tagName === 'SPAN';
+        const version = displayVersion;
         copy.disabled = true;
         try {
-          await navigator.clipboard.writeText(number);
-          message.textContent = 'Phone number copied. You can paste it into your calling app.';
+          await navigator.clipboard.writeText(displayedNumber.textContent);
+          if (version !== displayVersion) return;
+          message.textContent = isFax
+            ? 'Fax number copied.'
+            : 'Phone number copied. You can paste it into your calling app.';
           copy.textContent = 'Copied';
         } catch {
-          message.textContent = 'Select the number above to copy it, or dial it on your phone.';
+          if (version !== displayVersion) return;
+          message.textContent = isFax
+            ? 'Select the fax number above to copy it.'
+            : 'Select the number above to copy it, or dial it on your phone.';
         } finally {
-          copy.disabled = false;
+          if (version === displayVersion) copy.disabled = false;
         }
       });
       const close = document.createElement('button');
@@ -307,17 +312,31 @@
       close.setAttribute('aria-label','Close call help');
       close.textContent = '\u00d7';
       close.addEventListener('click',dismiss);
-      notice.append(title,numberLink,message,copy,close);
+      notice.append(title,numberDisplay,message,copy,close);
       document.body.append(notice);
     }
-    if (!notice.contains(link)) opener = link;
-    message.textContent = help;
+    if (!notice.contains(trigger)) opener = trigger;
+    displayVersion += 1;
+    title.textContent = faxNumber ? 'Fax number' : 'Call our office';
+    const displayedNumber = document.createElement(faxNumber ? 'span' : 'a');
+    displayedNumber.className = 'call-help-number';
+    displayedNumber.textContent = faxNumber || number;
+    if (!faxNumber) displayedNumber.href = phone;
+    numberDisplay.replaceChildren(displayedNumber);
+    message.textContent = faxNumber ? '' : help;
     copy.textContent = 'Copy number';
+    copy.disabled = false;
     notice.hidden = false;
   }
   document.addEventListener('click',event => {
-    if (!desktop.matches || event.defaultPrevented || event.button !== 0 ||
-        event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    if (event.defaultPrevented || event.button !== 0) return;
+    const faxButton = event.target.closest?.('.fax-number-button');
+    if (faxButton) {
+      show(faxButton, faxButton.querySelector('[data-fax-number]').textContent);
+      copy.focus({preventScroll:true});
+      return;
+    }
+    if (!desktop.matches || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
     const link = event.target.closest?.('a[href="tel:+18473299210"]');
     if (link) {
       show(link); // Do not cancel or replace the native tel: navigation.
@@ -327,5 +346,7 @@
   document.addEventListener('keydown',event => {
     if (event.key === 'Escape') dismiss();
   });
-  desktop.addEventListener('change',() => { if (!desktop.matches) dismiss(); });
+  desktop.addEventListener('change',() => {
+    if (!desktop.matches && numberDisplay?.firstElementChild?.tagName === 'A') dismiss();
+  });
 })();
