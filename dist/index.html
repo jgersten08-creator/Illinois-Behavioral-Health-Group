@@ -6,13 +6,24 @@
 @media (min-width: 736px) {
     .intro .hero-photo {
         right: max(0px, calc(50% - 1000px));
-        width: min(60%, 1170px);
+        width: min(56%, 1170px);
+        mask-image: none;
     }
     .intro .hero-photo img {
-        object-position: 80% 12%;
+        object-position: 72% 12%;
     }
     .intro::before {
-        background: linear-gradient(90deg, #faf6ef 42%, #faf6efd9 46%, #faf6ef66 52%, transparent 61%);
+        background: linear-gradient(90deg, #faf6ef 43%, #faf6efd9 47%, #faf6ef66 53%, transparent 61%);
+    }
+}
+@media (min-width: 2001px) {
+    .intro .hero-photo {
+        mask-image: linear-gradient(90deg, transparent, black 8%, black 93%, transparent);
+    }
+}
+@media (max-width: 735px) {
+    .intro .hero-photo img {
+        object-position: 75% 23%;
     }
 }
 
