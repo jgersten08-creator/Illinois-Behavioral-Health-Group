@@ -77,12 +77,25 @@
     }
 }
 
-/* Separate the locations and telehealth links from the footer appointment button. */
+/* Balance the spacing between the lower homepage sections. */
+main#content > .voices > .wrap {
+    padding-bottom: clamp(3.2rem, 5vw, 5.25rem);
+}
+main#content > .insure {
+    padding-block: clamp(1.2rem, 2.15vw, 1.85rem) clamp(2rem, 3.1vw, 2.85rem);
+}
+.insure .coverage-intro .ink {
+    margin-bottom: .55rem;
+}
 main#content > .locator {
+    padding-top: clamp(1.9rem, 3.1vw, 3.25rem);
     padding-bottom: 1rem;
 }
 main#content:has(> .intro) + .site-end > .wrap {
     border-top: 1px solid #e1e8ef;
+}
+main#content:has(> .intro) + .site-end .foot-columns {
+    padding-top: 2.125rem;
 }
 
 .home-reviews {
