@@ -147,6 +147,7 @@ main#content > .insure {
     padding-block: clamp(1.45rem, 2.5vw, 2.5rem);
     grid-template-columns: minmax(0, .85fr) minmax(0, 1.35fr);
     gap: clamp(1.25rem, 5vw, 4.5rem);
+    border-bottom: 1px solid #e2e8ee;
 }
 main#content > .insure::before,
 main#content > .insure::after {
@@ -233,11 +234,34 @@ main#content > .locator {
         margin-inline: 0;
     }
 }
-@media (max-width: 480px) {
-    .home-intake-inner,
+@media (max-width: 560px) {
+    .home-intake-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: .65rem;
+        padding-block: 1.35rem 1.15rem;
+    }
     .home-intake-actions {
         flex-direction: column;
-        align-items: flex-start;
+        align-items: stretch;
+        gap: .2rem;
+    }
+    .home-intake-phone {
+        align-self: center;
+    }
+}
+@media (max-width: 480px) {
+    main#content > .insure {
+        gap: 1rem;
+        padding-block: 1.55rem 1.35rem;
+    }
+    main#content > .insure .logos {
+        max-width: none;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .25rem 6%;
+    }
+    main#content > .insure .logos a {
+        height: 64px;
     }
 }
 </style>
