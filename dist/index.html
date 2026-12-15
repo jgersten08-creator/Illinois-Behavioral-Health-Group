@@ -3,6 +3,19 @@
 <link rel="preload" as="font" href="/assets/ibhg/DMSans_700Bold.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/ibhg/site.css?v=29.0"><script defer src="/assets/portable.js"></script><script defer src="/assets/ibhg/navigation.js?v=29.0"></script>
 <style>
+@media (min-width: 736px) {
+    .intro .hero-photo {
+        right: max(0px, calc(50% - 1000px));
+        width: min(60%, 1170px);
+    }
+    .intro .hero-photo img {
+        object-position: 36% 24%;
+    }
+    .intro::before {
+        background: linear-gradient(90deg, #faf6ef 42%, #faf6eff2 47%, #faf6ef77 54%, transparent 64%);
+    }
+}
+
 .home-reviews {
     position: fixed;
     z-index: 20;
