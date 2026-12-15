@@ -77,6 +77,14 @@
     }
 }
 
+/* Separate the locations and telehealth links from the footer appointment button. */
+main#content > .locator {
+    padding-bottom: 1rem;
+}
+main#content:has(> .intro) + .site-end > .wrap {
+    border-top: 1px solid #e1e8ef;
+}
+
 .home-reviews {
     position: fixed;
     z-index: 20;
