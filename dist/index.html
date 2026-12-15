@@ -169,7 +169,7 @@ main#content > .insure .logos a {
 
 main#content > .locator {
     padding-top: clamp(2.15rem, 4vw, 4.5rem);
-    padding-bottom: clamp(1.15rem, 2.5vw, 2.25rem);
+    padding-bottom: clamp(.75rem, 1vw, 1.1rem);
 }
 .locator .remote {
     border-bottom: 1px solid var(--stroke);
@@ -185,44 +185,19 @@ main#content > .locator {
     text-underline-offset: .2em;
 }
 
-.home-intake {
-    background: var(--pale);
-    border-block: 1px solid var(--stroke);
+main#content:has(> .intro) + .site-end .foot-columns {
+    padding-block: 1.25rem 1.45rem;
 }
-.home-intake-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 1rem 2rem;
-    max-width: 1240px;
-    padding-block: clamp(1.35rem, 2.7vw, 2.3rem);
+main#content:has(> .intro) + .site-end .foot-contact .button + .call {
+    margin-top: .65rem;
 }
-.home-intake-inner h2 {
-    margin: 0;
-    text-align: left;
-}
-.home-intake-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: .4rem 1.3rem;
-}
-.home-intake-actions .button {
-    min-height: 50px;
-    padding: .65rem 1.1rem;
-    font-size: 1.02rem;
-}
-.home-intake-actions .button .ui {
-    flex: none;
-}
-.home-intake-phone {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    color: var(--deep);
-    font-weight: 700;
-    text-underline-offset: .18em;
+@media (max-width: 735px) {
+    main#content:has(> .intro) + .site-end .foot-columns {
+        padding-block: .65rem 0;
+    }
+    main#content:has(> .intro) + .site-end .foot-contact {
+        padding-bottom: 1.15rem;
+    }
 }
 
 @media (max-width: 810px) {
@@ -232,22 +207,6 @@ main#content > .locator {
     }
     main#content > .insure .logos {
         margin-inline: 0;
-    }
-}
-@media (max-width: 560px) {
-    .home-intake-inner {
-        flex-direction: column;
-        align-items: stretch;
-        gap: .65rem;
-        padding-block: 1.35rem 1.15rem;
-    }
-    .home-intake-actions {
-        flex-direction: column;
-        align-items: stretch;
-        gap: .2rem;
-    }
-    .home-intake-phone {
-        align-self: center;
     }
 }
 @media (max-width: 480px) {
@@ -312,19 +271,10 @@ main#content > .locator {
           <div class="address-block"><address>5550 W. Touhy Ave., Suite 404<br>Skokie, IL 60077</address><div class="directions"><a aria-label="Directions to our Skokie office" href="https://www.google.com/maps/dir/?api=1&amp;destination=5550+W.+Touhy+Ave.%2C+Skokie%2C+IL+60077" class="office-route" rel="noopener noreferrer"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg>Directions</a></div></div></details><details name="office" class="office" id="northfield"><summary><span class="ink art-12"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 55h58M11 55V29l22-15 23 15v26M6 31l27-19 28 19M29 55V39h9v16M18 32h5v7h-5zm26 0h5v7h-5zM33 24v5M8 55q-6-4-1-9t7 3m40-1q4-7 8-1t-1 8"></path></svg></span><span>Northfield</span><svg class="ui i-down" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
           <div class="address-block"><address>191 Waukegan Road, Suite 208<br>Northfield, IL 60093</address><div class="directions"><a aria-label="Directions to our Northfield office" href="https://www.google.com/maps/dir/?api=1&amp;destination=191+Waukegan+Road%2C+Northfield%2C+IL+60093" class="office-route" rel="noopener noreferrer"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg>Directions</a></div></div></details><details name="office" class="office" id="oak-brook"><summary><span class="ink art-13"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 55h60M21 55V13h25v42M46 26h12v29M27 20h4m5 0h4m-13 7h4m5 0h4m-13 7h4m5 0h4m12-1h1m-1 7h1M30 55V42h7v13M12 55V40m0 4c-16 0-5-24 0-24s15 24 0 24Z"></path></svg></span><span>Oak Brook</span><svg class="ui i-down" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></summary>
           <div class="address-block"><address>1100 Jorie Boulevard, Suite 220<br>Oak Brook, IL 60523</address><div class="directions"><a aria-label="Directions to our Oak Brook office" href="https://www.google.com/maps/dir/?api=1&amp;destination=1100+Jorie+Boulevard%2C+Oak+Brook%2C+IL+60523" class="office-route" rel="noopener noreferrer"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg>Directions</a></div></div></details><p class="remote"><a class="telehealth-location" href="/online-therapy"><span class="ink art-6" aria-hidden="true"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="11" y="13" width="46" height="34" rx="4"></rect><path d="M5 48h58l-2 4q-1 3-5 3H12q-4 0-5-3ZM24 40a10 8 0 0 1 20 0"></path><circle cx="34" cy="25" r="5.5"></circle></svg></span><span>Telehealth appointments</span><svg class="ui remote-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></p></div>
-    </section>  <section class="home-intake" aria-labelledby="home-intake-heading">
-      <div class="wrap home-intake-inner">
-        <h2 id="home-intake-heading">New patients</h2>
-        <div class="home-intake-actions">
-          <a href="/appointment-request/" class="button main-btn"><svg class="ui i-cal" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v5M17 2v5M3 10h18M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM8 15l3 3 5-5"/></svg>Request an Appointment</a>
-          <a class="home-intake-phone" href="tel:+18473299210">Call (847) 329-9210</a>
-        </div>
-      </div>
-    </section>
-</main>
+    </section></main>
 <footer class="site-end"><div class="wrap">
     <div class="foot-columns">
-        <section class="foot-contact" aria-label="Contact"><a href="tel:+18473299210" class="call"><svg class="ui i-phone" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H4a2 2 0 0 0-2 2C2.5 14 10 21.5 19 22a2 2 0 0 0 2-2v-3a1.7 1.7 0 0 0-1.3-1.8l-3.6-1a2 2 0 0 0-2 .5l-1.6 1.5a17 17 0 0 1-5.1-5.1l1.5-1.6a2 2 0 0 0 .5-2l-1-3A2 2 0 0 0 6 3Z"/></svg>(847) 329-9210</a><a href="mailto:support@illinoisbhg.com" class="mail"><svg class="ui i-email" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7q0-2 2-2ZM3 7l9 6 9-6"/></svg>support@illinoisbhg.com</a></section>
+        <section class="foot-contact" aria-label="Contact"><a href="/appointment-request/" class="button main-btn"><svg class="ui i-cal" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v5M17 2v5M3 10h18M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM8 15l3 3 5-5"/></svg>Request an Appointment</a><a href="tel:+18473299210" class="call"><svg class="ui i-phone" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3H4a2 2 0 0 0-2 2C2.5 14 10 21.5 19 22a2 2 0 0 0 2-2v-3a1.7 1.7 0 0 0-1.3-1.8l-3.6-1a2 2 0 0 0-2 .5l-1.6 1.5a17 17 0 0 1-5.1-5.1l1.5-1.6a2 2 0 0 0 .5-2l-1-3A2 2 0 0 0 6 3Z"/></svg>(847) 329-9210</a><a href="mailto:support@illinoisbhg.com" class="mail"><svg class="ui i-email" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7q0-2 2-2ZM3 7l9 6 9-6"/></svg>support@illinoisbhg.com</a></section>
         <section class="foot-topic"><h2>Patient resources</h2><div class="foot-items"><a href="/client-forms">Client Forms</a><a href="/faqs">FAQs</a><a href="/conditions-treated">Conditions Treated</a></div></section>
         <section class="foot-topic"><h2>Explore</h2><div class="foot-items"><a href="/blog/">Blog</a><a href="/mental-health-links">Mental Health Links</a><a href="/physical-health-links">Physical Health Links</a></div></section>
         <section class="foot-topic"><h2>Professional training</h2><div class="foot-items"><a href="/doctoral-internship-in-clinical-psychology">Doctoral Internship</a><a href="/postdoctoral-training">Postdoctoral Training</a><a href="/job-positions#education">Continuing Education</a></div></section>
