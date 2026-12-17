@@ -195,7 +195,10 @@ main#content > .voices + .insure::before {
     object-fit: cover;
     object-position: center 57%;
     border-radius: 6px;
-    mask-image: linear-gradient(to left, transparent, #000 13%);
+    mask-image:
+        linear-gradient(to left, transparent, #0001 5%, #0004 10%, #0009 16%, #000e 22%, #000 29%),
+        linear-gradient(to bottom, transparent, #000 12px, #000 calc(100% - 20px), transparent);
+    mask-composite: intersect;
 }
 
 .belief-copy {
@@ -226,7 +229,9 @@ main#content > .voices + .insure::before {
 
     .belief .family-photo {
         aspect-ratio: 4 / 3;
-        mask-image: linear-gradient(to top, transparent, #000 24px);
+        mask: linear-gradient(to top,
+            transparent, #0001 8px, #0005 17px, #000a 29px, #000e 43px, #000 57px,
+            #000 calc(100% - 12px), transparent);
     }
 }
 
