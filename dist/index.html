@@ -3,7 +3,7 @@
 <link rel="preload" as="font" href="/assets/ibhg/DMSans_700Bold.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/ibhg/site.css?v=29.0"><script defer src="/assets/portable.js"></script><script defer src="/assets/ibhg/navigation.js?v=29.0"></script>
 <style>
-/* Use the homepage photographs at their natural color with a single edge blend. */
+/* Keep the photos defined and soften the edge next to the copy. */
 .intro::before,
 .intro::after,
 .intro .hero-photo::after {
@@ -46,8 +46,8 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
 
     .intro .hero-photo {
         right: max(0px, calc(50% - 1000px));
-        width: min(56%, 1170px);
-        mask-image: linear-gradient(90deg, transparent, #000 17%);
+        width: min(58%, 1170px);
+        mask-image: linear-gradient(to right, transparent, #0003 5%, #000d 15%, #000 21%);
     }
 
     .intro .intro-text > p {
@@ -58,7 +58,7 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
 @media (min-width: 736px) and (max-width: 1000px) {
     .intro .hero-photo {
         width: 53%;
-        mask-image: linear-gradient(90deg, transparent, #000 13%);
+        mask-image: linear-gradient(to right, transparent, #0003 4%, #000d 11%, #000 16%);
     }
 
     .intro .hero-photo img {
@@ -77,11 +77,15 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
 
 @media (min-width: 2001px) {
     .intro .hero-photo {
-        mask-image: linear-gradient(90deg, transparent, #000 17%, #000 94%, transparent);
+        mask-image: linear-gradient(to right, transparent, #0003 5%, #000d 15%, #000 21%, #000 96%, transparent);
     }
 }
 
 @media (max-width: 735px) {
+    .intro .hero-photo {
+        mask-image: linear-gradient(to bottom, transparent, #000 24px);
+    }
+
     .intro .hero-photo img {
         object-position: 28% 23%;
     }
@@ -186,7 +190,7 @@ main#content > .voices + .insure::before {
     object-fit: cover;
     object-position: center 57%;
     border-radius: 6px;
-    mask-image: none;
+    mask-image: linear-gradient(to left, transparent, #000 13%);
 }
 
 .belief-copy {
@@ -217,6 +221,7 @@ main#content > .voices + .insure::before {
 
     .belief .family-photo {
         aspect-ratio: 4 / 3;
+        mask-image: linear-gradient(to top, transparent, #000 24px);
     }
 }
 
