@@ -127,9 +127,23 @@ main#content > .care .care-link .ink svg {
     height: 40px;
 }
 
+main#content > .care .care-link[href="/assessments"] h2 {
+    white-space: nowrap;
+}
+
 @media (min-width: 736px) {
+    main#content > .care {
+        grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(max-content, 1fr);
+    }
+
     main#content > .care .care-link + .care-link {
         border-inline-start: 1px solid var(--stroke);
+    }
+}
+
+@media (max-width: 735px) {
+    main#content > .care .care-link[href="/assessments"] {
+        width: max-content;
     }
 }
 
