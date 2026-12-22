@@ -3,7 +3,7 @@
 <link rel="preload" as="font" href="/assets/ibhg/DMSans_700Bold.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/ibhg/site.css?v=29.0"><script defer src="/assets/portable.js"></script><script defer src="/assets/ibhg/navigation.js?v=29.0"></script>
 <style>
-/* Feather the hero photo into the cream background. */
+/* Feather the hero photos into the cream background. */
 .intro::before,
 .intro::after,
 .intro .hero-photo::after {
@@ -11,7 +11,76 @@
 }
 
 .intro .hero-photo img {
+    position: absolute;
+    inset: 0;
     object-position: center;
+    transition: opacity .5s ease;
+}
+
+.intro .hero-photo img[aria-hidden="true"] {
+    opacity: 0;
+}
+
+.intro .hero-photo .hero-family-photo {
+    object-position: center 53%;
+}
+
+.hero-photo-controls {
+    position: absolute;
+    z-index: 1;
+    right: max(1rem, calc(50% - 960px));
+    bottom: 1rem;
+    display: flex;
+    padding: 2px;
+    border-radius: 8px;
+    background: #faf6ef;
+    color: var(--blue);
+}
+
+.hero-photo-controls[hidden] {
+    display: none;
+}
+
+.hero-photo-controls button {
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.hero-photo-controls button:hover {
+    background: var(--water);
+}
+
+.hero-photo-controls button:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+}
+
+.hero-photo-controls svg {
+    width: 18px;
+    height: 18px;
+}
+
+.hero-photo-controls [data-play] path:last-child,
+.hero-photo-controls [data-playing="false"] path:first-child {
+    display: none;
+}
+
+.hero-photo-controls [data-playing="false"] path:last-child {
+    display: block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .intro .hero-photo img {
+        transition: none;
+    }
 }
 
 .intro .hero-secondary-links {
@@ -86,6 +155,7 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
         mask-image: linear-gradient(to bottom,
             transparent, #0001 4px, #0005 10px, #000a 17px, #000e 25px, #000 38px);
     }
+
 }
 
 @media (max-width: 440px) {
@@ -444,7 +514,22 @@ main#content:has(> .intro) + .site-end .foot-columns {
   </div>
 </header>
 <main id="content"><section class="intro">
-      <div class="hero-photo"><img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280"></div>
+      <div class="hero-photo">
+        <img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280">
+        <img alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
+        <img class="hero-family-photo" alt="A family lifting their child into the air outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/32c1af83-0153-4f1c-8877-005655c356e0-c223b10984.jpg" width="1555" height="1920">
+      </div>
+      <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
+        <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/><path d="m8 5 12 7-12 7z"/></svg>
+        </button>
+        <button type="button" data-previous aria-label="Previous photo" title="Previous photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" data-next aria-label="Next photo" title="Next photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
       <div class="wrap intro-text">
         <h1>Compassionate care, <br><span>meaningful change.</span></h1>
         <p>Therapy and psychological testing for children, teens, adults, couples, and families.</p>
@@ -494,6 +579,68 @@ main#content:has(> .intro) + .site-end .foot-columns {
     <div class="home-reviews-feed elfsight-app-893db78e-1c34-4cba-a46d-4a697a1730b5"></div>
 </details>
 <script>
+    {
+        const photos = [...document.querySelectorAll('.intro .hero-photo img')];
+        const controls = document.querySelector('.hero-photo-controls');
+        const play = controls.querySelector('[data-play]');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+        let current = 0;
+        let rotating = !reducedMotion.matches;
+        let timer;
+
+        function advance(direction) {
+            for (let distance = 1; distance < photos.length; distance += 1) {
+                const next = (current + direction * distance + photos.length) % photos.length;
+                if (!photos[next].naturalWidth) continue;
+
+                photos[current].setAttribute('aria-hidden', 'true');
+                photos[next].removeAttribute('aria-hidden');
+                current = next;
+                break;
+            }
+        }
+
+        function updateRotation() {
+            window.clearInterval(timer);
+            if (rotating && !document.hidden) {
+                timer = window.setInterval(() => advance(1), 5000);
+            }
+
+            const label = rotating ? 'Pause slideshow' : 'Play slideshow';
+            play.setAttribute('aria-label', label);
+            play.title = label;
+            play.dataset.playing = String(rotating);
+        }
+
+        function moveManually(direction) {
+            rotating = false;
+            updateRotation();
+            advance(direction);
+        }
+
+        play.addEventListener('click', () => {
+            rotating = !rotating;
+            updateRotation();
+        });
+        controls.querySelector('[data-previous]').addEventListener('click', () => moveManually(-1));
+        controls.querySelector('[data-next]').addEventListener('click', () => moveManually(1));
+        controls.addEventListener('focusin', (event) => {
+            if (event.target.matches(':focus-visible')) {
+                rotating = false;
+                updateRotation();
+            }
+        });
+        reducedMotion.addEventListener('change', () => {
+            if (reducedMotion.matches) {
+                rotating = false;
+                updateRotation();
+            }
+        });
+        document.addEventListener('visibilitychange', updateRotation);
+        updateRotation();
+        controls.hidden = false;
+    }
+
     {
         const reviews = document.querySelector('.home-reviews');
 
