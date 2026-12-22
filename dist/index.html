@@ -3,27 +3,79 @@
 <link rel="preload" as="font" href="/assets/ibhg/DMSans_700Bold.woff2" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/ibhg/site.css?v=29.0"><script defer src="/assets/portable.js"></script><script defer src="/assets/ibhg/navigation.js?v=29.0"></script>
 <style>
-/* Feather the hero photos into the cream background. */
+@font-face {
+    font-family: Fraunces;
+    src: url('/assets/ibhg/Fraunces_400Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+}
+
+main#content:has(> .intro) {
+    --home-width: min(90%, 1200px);
+    --home-space: clamp(2.65rem, 5.1vw, 4.65rem);
+    --home-ink: #263b4b;
+    background: #fff;
+}
+
+@media (min-width: 1151px) {
+    .mast .nav-bar {
+        min-height: 82px;
+        width: min(92%, 1280px);
+    }
+
+    .mast .brand {
+        width: min(26vw, 306px);
+    }
+
+    .mast #nav {
+        font-size: 1.0625rem;
+    }
+}
+
+.intro {
+    display: block;
+}
+
 .intro::before,
+.intro::after,
 .intro .hero-photo::after {
     content: none;
 }
 
+.intro .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: clamp(1.75rem, 4.1vw, 4.25rem);
+    width: var(--home-width);
+    padding-block: var(--home-space) clamp(1.6rem, 3.3vw, 2.65rem);
+}
+
 .intro .hero-photo {
-    isolation: isolate;
+    position: relative;
+    inset: auto;
+    z-index: auto;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 3px;
+    mask-image: linear-gradient(to right,
+        transparent, #0002 3%, #0007 6%, #000c 9%, #000 15%);
 }
 
 .intro .hero-photo img {
     position: absolute;
     inset: 0;
     object-position: 50% 49%;
-    /* Keep the combined opacity constant through the crossfade. */
-    mix-blend-mode: plus-lighter;
-    transition: opacity .9s ease-in-out;
 }
 
 .intro .hero-photo img[aria-hidden="true"] {
     opacity: 0;
+}
+
+.intro .hero-photo img:not([aria-hidden]) {
+    z-index: 1;
 }
 
 .intro .hero-photo .hero-landscape-photo {
@@ -35,14 +87,9 @@
 }
 
 .hero-photo-controls {
-    position: absolute;
-    z-index: 1;
-    right: max(1rem, calc(50% - 960px));
-    bottom: 1rem;
     display: flex;
-    padding: 2px;
-    border-radius: 8px;
-    background: #faf6ef;
+    justify-content: flex-end;
+    margin-top: .3rem;
     color: var(--blue);
 }
 
@@ -86,99 +133,111 @@
     display: block;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .intro .hero-photo img {
-        transition: none;
-    }
-}
-
 .intro .hero-secondary-links {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: .25rem 1.4rem;
 }
 
 .intro .hero-secondary-links .button {
     width: auto;
-    min-height: 28px;
+    min-height: 38px;
+    font-size: 1rem;
+    font-weight: 700;
     line-height: 1.25;
-    white-space: nowrap;
+    text-decoration-thickness: 1px;
+}
+
+.intro .intro-text {
+    width: auto;
+    padding: 0;
+    text-align: left;
+}
+
+main#content > .intro h1,
+main#content > .belief h2,
+main#content > .voices h2,
+main#content > .insure h2,
+main#content > .locator h2 {
+    color: var(--home-ink);
+    font-family: Fraunces, Georgia, serif;
+    font-weight: 400;
+    letter-spacing: -.025em;
 }
 
 main#content > .intro h1 {
-    letter-spacing: -.024em;
+    font-size: clamp(2.2rem, 3.7vw, 3.45rem);
+    line-height: 1.08;
+    text-wrap: initial;
+}
+
+main#content > .intro h1 span {
+    color: inherit;
+}
+
+.intro .intro-text > p {
+    width: 100%;
+    max-width: 38ch;
+    margin: 1.1rem 0 1.4rem;
+    font-size: var(--reading-size);
+    line-height: 1.55;
+    text-wrap: pretty;
+}
+
+.intro .hero-buttons {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .3rem;
+}
+
+.intro .hero-buttons .main-btn {
+    width: auto;
+    min-height: 48px;
+    font-size: 1rem;
+}
+
+.intro .hero-buttons .main-btn .ui {
+    display: none;
+}
+
+.intro .cities {
+    justify-content: flex-start;
+    margin-top: .65rem;
+    font-size: clamp(.875rem, 1.25vw, 1rem);
+}
+
+.intro .cities a+a::before {
+    margin-inline: .55em;
+    background: var(--blue);
 }
 
 .intro .hero-buttons .main-btn,
 .insure .coverage-intro .button,
 main#content:has(> .intro) + .site-end .foot-contact .button,
 .mast .nav-contact {
-    border-radius: 8px;
+    border-radius: 4px;
     box-shadow: none;
 }
 
-@media (min-width: 736px) {
-    .intro .intro-text {
-        padding-block: clamp(2.65rem, 4vw, 4.65rem) clamp(2.45rem, 3.9vw, 4.25rem);
-    }
-
-    .intro .hero-photo {
-        right: max(0px, calc(50% - 1000px));
-        width: min(58%, 1170px);
-        --hero-photo-right-mask: #000 100%;
-        mask-image: linear-gradient(to right,
-            transparent, #0001 6%, #0003 11%, #0007 17%, #000c 23%, #000f 34%,
-            var(--hero-photo-right-mask));
-    }
-
-    .intro .intro-text > p {
-        max-width: min(37vw, 30.5rem);
-    }
-}
-
-@media (min-width: 736px) and (max-width: 1000px) {
-    .intro .hero-photo {
-        width: 53%;
+@media (max-width: 800px) {
+    .intro .hero-layout {
+        grid-template-columns: minmax(0, 1fr);
+        max-width: 580px;
+        gap: 1.15rem;
+        padding-bottom: .8rem;
     }
 
     main#content > .intro h1 {
-        font-size: clamp(2rem, 4.2vw, 2.65rem);
+        font-size: clamp(1.8rem, 8.8vw, 3.2rem);
     }
 
-    .intro .hero-buttons {
-        max-width: 45vw;
-        gap: .55rem 1rem;
-    }
-}
-
-@media (min-width: 2001px) {
-    .intro .hero-photo {
-        --hero-photo-right-mask: #000 90%, #000e 93%, #000a 95%, #0005 97%, #0001 99%, transparent;
-    }
-}
-
-@media (max-width: 735px) {
     .intro .hero-photo {
         mask-image: linear-gradient(to bottom,
-            transparent, #0001 7px, #0004 16px, #0008 28px, #000d 42px, #000 60px);
+            transparent, #0004 8px, #000a 16px, #000 28px);
     }
 
     .intro .hero-photo .hero-family-photo {
         object-position: 47% 33%;
-    }
-}
-
-@media (max-width: 440px) {
-    .intro .hero-secondary-links {
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        column-gap: 1rem;
-        width: 100%;
-    }
-
-    .intro .hero-secondary-links .button {
-        min-height: 36px;
     }
 }
 
@@ -191,21 +250,29 @@ main#content > :is(.care, .insure, .locator) .ink::before {
     content: none;
 }
 
+main#content > :is(.care, .insure, .locator),
+main#content > :is(.belief, .voices) > .wrap {
+    width: var(--home-width);
+}
+
 main#content > .care {
-    width: min(90%, 1240px);
-    padding-block: clamp(1.55rem, 2.8vw, 2.65rem);
+    padding-block: clamp(1.6rem, 3.3vw, 2.9rem);
     row-gap: 1.6rem;
 }
 
 main#content > .care .care-link .ink {
-    width: 52px;
-    height: 44px;
+    width: 40px;
+    height: 36px;
     margin-bottom: .5rem;
 }
 
 main#content > .care .care-link .ink svg {
-    width: 40px;
-    height: 40px;
+    width: 32px;
+    height: 32px;
+}
+
+main#content > .care .care-link h2 {
+    font-size: clamp(.95rem, 1.25vw, 1.075rem);
 }
 
 main#content > .care .care-link[href="/assessments"] h2 {
@@ -228,20 +295,21 @@ main#content > .care .care-link[href="/assessments"] h2 {
     }
 }
 
-main#content > :is(.care, .voices, .insure)::before,
-main#content > :is(.care, .insure)::after {
+main#content > .care::after {
     background: var(--stroke);
     opacity: .7;
 }
 
 main#content > .care::before,
-main#content > .voices + .insure::before {
+main#content > .insure::before,
+main#content > .insure::after,
+main#content > .voices::before {
     content: none;
 }
 
 /* Present the original Vision and Approach copy beside a single photograph. */
 .belief {
-    background: #faf6ef;
+    background: #fff;
 }
 
 .belief::before,
@@ -251,12 +319,11 @@ main#content > .voices + .insure::before {
 
 .belief > .wrap {
     display: grid;
-    grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
     gap: clamp(2rem, 5vw, 5rem);
     align-items: center;
-    max-width: 1240px;
     min-height: 0;
-    padding-block: clamp(2.4rem, 4.6vw, 4.25rem);
+    padding-block: var(--home-space);
 }
 
 .belief .family-photo {
@@ -266,11 +333,8 @@ main#content > .voices + .insure::before {
     aspect-ratio: 4 / 5;
     object-fit: cover;
     object-position: center 57%;
-    border-radius: 6px;
-    mask-image:
-        linear-gradient(to left, transparent, #0001 7%, #0004 14%, #0009 22%, #000e 31%, #000 38%),
-        linear-gradient(to bottom, transparent, #000 12px, #000 calc(100% - 20px), transparent);
-    mask-composite: intersect;
+    border-radius: 3px;
+    mask: none;
 }
 
 .belief-copy {
@@ -300,20 +364,18 @@ main#content > .voices + .insure::before {
     }
 
     .belief .family-photo {
-        aspect-ratio: 4 / 3;
-        mask: linear-gradient(to top,
-            transparent, #0001 10px, #0005 23px, #000a 38px, #000e 55px, #000 72px,
-            #000 calc(100% - 12px), transparent);
+        aspect-ratio: 3 / 2;
+        object-position: center 42%;
     }
 }
 
 /* Use a solid field and regular typography for the existing survey results. */
 main#content > .voices {
-    background: #f0f4f7;
+    background: #edf3f7;
 }
 
 main#content > .voices > .wrap {
-    padding-block: clamp(2rem, 3.6vw, 3.25rem);
+    padding-block: clamp(2.4rem, 4.3vw, 3.65rem);
     text-align: left;
 }
 
@@ -335,7 +397,9 @@ main#content > .voices .responses > div + div {
 }
 
 main#content > .voices .responses strong {
-    font-size: clamp(2.35rem, 3.4vw, 3.15rem);
+    font-family: Fraunces, Georgia, serif;
+    font-size: clamp(2.35rem, 3.4vw, 3.05rem);
+    font-weight: 400;
     letter-spacing: -.025em;
 }
 
@@ -345,12 +409,13 @@ main#content > .voices .responses strong span {
 
 main#content > .voices .responses p {
     color: var(--text);
+    font-size: var(--reading-size);
     text-wrap: pretty;
 }
 
 @media (max-width: 735px) {
     main#content > .voices .responses > div {
-        align-items: center;
+        align-items: flex-start;
         padding-inline: 0;
     }
 
@@ -360,13 +425,8 @@ main#content > .voices .responses p {
     }
 }
 
-/* A clean map frame keeps the office list and map controls in their existing order. */
-main#content:has(> .intro) {
-    background: #fff;
-}
-
 main#content > .insure {
-    padding-block: clamp(2rem, 3.3vw, 3.5rem);
+    padding-block: var(--home-space);
 }
 
 .insure .coverage-intro .ink {
@@ -381,8 +441,7 @@ main#content > .insure {
 }
 
 main#content > .locator {
-    padding-top: clamp(1.9rem, 3.1vw, 3.25rem);
-    padding-bottom: clamp(1.75rem, 3.2vw, 3.25rem);
+    padding-block: var(--home-space);
 }
 
 main#content > .locator::before,
@@ -396,7 +455,7 @@ main#content > .locator .regional-map {
 }
 
 main#content > .locator .regional-map img {
-    border-radius: 6px;
+    border-radius: 3px;
     outline: 1px solid var(--stroke);
     mask-image: none;
 }
@@ -443,68 +502,27 @@ main#content:has(> .intro) + .site-end .foot-columns {
 }
 
 .home-reviews {
-    position: fixed;
-    z-index: 20;
-    left: max(12px, env(safe-area-inset-left));
-    bottom: max(12px, env(safe-area-inset-bottom));
-    width: min(216px, calc(100vw - 24px));
-    border: 1px solid #d7e0e8;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow: 0 6px 24px rgb(24 45 68 / 18%);
-}
-.home-reviews:not([open]) {
-    width: auto;
-    border: 1px solid #496c95;
-    border-radius: 999px;
+    margin-top: 1.25rem;
 }
 .home-reviews > summary {
-    display: flex;
-    min-height: 36px;
+    display: inline-flex;
+    min-height: 44px;
     align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    padding: 4px 9px;
-    color: #284867;
-    font-size: 13px;
+    gap: .45rem;
+    color: var(--blue);
+    font-size: 1rem;
     font-weight: 700;
-    line-height: 1.3;
     list-style: none;
+    text-decoration: underline;
+    text-underline-offset: .2em;
     cursor: pointer;
 }
 .home-reviews > summary::-webkit-details-marker { display: none; }
-.home-reviews > summary:focus-visible {
-    outline: 2px solid #496c95;
-    outline-offset: 2px;
-    border-radius: 6px;
-}
 .home-reviews > summary svg { flex: none; }
-.home-reviews[open] > summary {
-    position: absolute;
-    z-index: 1;
-    right: -5px;
-    top: -8px;
-    justify-content: center;
-    width: 24px;
-    min-height: 24px;
-    padding: 0;
-    border: 1px solid #d7e0e8;
-    border-radius: 50%;
-    background: #fff;
-}
-.home-reviews[open] > summary .reviews-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-}
 .home-reviews[open] > summary svg { transform: rotate(180deg); }
 .home-reviews-feed {
-    max-height: 65dvh;
-    overflow: auto;
-    padding: 2px 4px 0;
+    width: min(100%, 420px);
+    padding-top: .45rem;
 }
 </style>
 </head><body><a id="top" class="skip" href="#content">Skip to content</a>
@@ -524,27 +542,31 @@ main#content:has(> .intro) + .site-end .foot-columns {
   </div>
 </header>
 <main id="content"><section class="intro">
-      <div class="hero-photo">
-        <img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280">
-        <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
-        <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
-      </div>
-      <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
-        <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/><path d="m8 5 12 7-12 7z"/></svg>
-        </button>
-        <button type="button" data-previous aria-label="Previous photo" title="Previous photo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
-        </button>
-        <button type="button" data-next aria-label="Next photo" title="Next photo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-        </button>
-      </div>
-      <div class="wrap intro-text">
-        <h1>Compassionate care, <br><span>meaningful change.</span></h1>
-        <p>Therapy and psychological testing for children, teens, adults, couples, and families.</p>
-        <div class="hero-buttons"><a href="/appointment-request/" class="button main-btn"><svg class="ui i-cal" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v5M17 2v5M3 10h18M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM8 15l3 3 5-5"></path></svg>Request an Appointment</a><div class="hero-secondary-links"><a href="/about" class="button outline">Meet Our Team</a><a href="/insurances-accepted/#insurance-query" class="button outline">Check your insurance</a></div></div>
-        <nav class="cities" aria-label="Office locations"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg><a href="#chicago">Chicago</a><a href="#skokie">Skokie</a><a href="#northfield">Northfield</a><a href="#oak-brook">Oak Brook</a></nav>
+      <div class="wrap hero-layout">
+        <div class="intro-text">
+          <h1>Compassionate care, <br><span>meaningful change.</span></h1>
+          <p>Therapy and psychological testing for children, teens, adults, couples, and families.</p>
+          <div class="hero-buttons"><a href="/appointment-request/" class="button main-btn"><svg class="ui i-cal" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v5M17 2v5M3 10h18M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM8 15l3 3 5-5"></path></svg>Request an Appointment</a><div class="hero-secondary-links"><a href="/about" class="button outline">Meet Our Team</a><a href="/insurances-accepted/#insurance-query" class="button outline">Check your insurance</a></div></div>
+          <nav class="cities" aria-label="Office locations"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg><a href="#chicago">Chicago</a><a href="#skokie">Skokie</a><a href="#northfield">Northfield</a><a href="#oak-brook">Oak Brook</a></nav>
+        </div>
+        <div class="hero-media">
+          <div class="hero-photo">
+            <img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280">
+            <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
+            <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
+          </div>
+          <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
+            <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/><path d="m8 5 12 7-12 7z"/></svg>
+            </button>
+            <button type="button" data-previous aria-label="Previous photo" title="Previous photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <button type="button" data-next aria-label="Next photo" title="Next photo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
       </div>
     </section><section class="care wrap" aria-label="Explore our services"><a href="/individual-therapy" class="care-link"><span class="ink art-0"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 59v-7C5 41 9 12 32 11c12-.6 19 7 20 17l5 9-6 2-1 6q0 5-5 5l-7-1v10M23 44c7-4 13-12 16-23M35 32c-7-1-10-5-9-10 6 0 10 4 9 10ZM28 40c5-6 10-6 15-5-2 5-8 8-15 5Z"></path></svg></span><h2>Individual therapy</h2></a><a href="/couples-counseling" class="care-link"><span class="ink art-1"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="31" r="8"></circle><circle cx="50" cy="31" r="8"></circle><path d="M4 55v-3c0-15 28-15 28 0v3M36 55v-3c0-15 28-15 28 0v3M34 26l-8-8c-5-6 4-12 8-6 4-6 13 0 8 6Z"></path></svg></span><h2>Couples counseling</h2></a><a href="/family-therapy" class="care-link"><span class="ink art-16" aria-hidden="true"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="34" cy="20" r="8"></circle><circle cx="13" cy="30" r="6"></circle><circle cx="55" cy="30" r="6"></circle><path d="M19 55v-8a15 15 0 1 1 30 0v8M4 55v-5a11 11 0 0 1 13-10M64 55v-5a11 11 0 0 0-13-10"></path></svg></span><h2>Family therapy</h2></a><a href="/child-adolescent-therapy" class="care-link"><span class="ink art-2"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="18" r="7.5"></circle><circle cx="46" cy="35" r="5.6"></circle><path d="M8 56V41a14 14 0 0 1 28 0v5m-20-5v15m13 0V41m6 15v-2a11 11 0 0 1 22 0v2M51 9v12m-6-6h12m-1 9 5 5m-5 0 5-5"></path></svg></span><h2>Children &amp; teens</h2></a><a href="/assessments" class="care-link"><span class="ink art-3"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 14h-6q-4 0-4 4v38q0 4 4 4h32q4 0 4-4V18q0-4-4-4h-6M25 11h4a5 5 0 0 1 10 0h4v9H25ZM21 31l3 3 6-7m6 4h10M21 46l3 3 6-7m6 4h10"></path></svg></span><h2>Testing &amp; assessment</h2></a></section><section class="belief" id="approach"><div class="wrap">
       <img class="family-photo" alt="A family lifting their child into the air outdoors" src="/assets/images/32c1af83-0153-4f1c-8877-005655c356e0-c223b10984.jpg" loading="lazy" decoding="async" width="1555" height="1920">
@@ -561,6 +583,13 @@ main#content:has(> .intro) + .site-end .foot-columns {
       </div>
     </div></section><section class="voices"><div class="wrap">
       <h2>What our clients say</h2><div class="responses"><div><strong>98<span>%</span></strong><p>were satisfied with the comfort of our offices and telehealth visits</p></div><div><strong>95<span>%</span></strong><p>said their care addressed their individual needs</p></div><div><strong>96<span>%</span></strong><p>were satisfied with their therapist</p></div></div>
+      <details class="home-reviews">
+          <summary>
+              <span class="reviews-label">Google reviews</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+          </summary>
+          <div class="home-reviews-feed elfsight-app-893db78e-1c34-4cba-a46d-4a697a1730b5"></div>
+      </details>
     </div></section><section class="insure wrap"><div class="coverage-intro"><span class="ink art-8"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M34 7q11 8 22 9v14c0 16-12 26-22 31-10-5-22-15-22-31V16q11-1 22-9ZM24 33l7 7 14-15"></path></svg></span><h2>Insurance we accept</h2><p>Check your plan or HMO site number.</p><a href="/insurances-accepted" class="button outline">View insurance plans</a></div><div class="logos"><a href="/insurances-accepted"><img class="mark-blue-cross-blue-shield" alt="Blue Cross Blue Shield" src="/assets/images/dcd3baef-c42d-47ac-ac29-cbd3a6447bb3-e76301ab17.png" loading="lazy" decoding="async" width="400" height="400"></a><a href="/insurances-accepted"><img class="mark-aetna" alt="Aetna" src="/assets/images/d9a0dc22-5cc9-433d-84b5-dca10292a601-f4c0c3dbb6.png" loading="lazy" decoding="async" width="400" height="400"></a><a href="/insurances-accepted"><img class="mark-unitedhealthcare-and-optum" alt="UnitedHealthcare and Optum" src="/assets/images/d12ade59-4607-4afa-8368-0caa2178325b-b9ef5d88cb.jpg" loading="lazy" decoding="async" width="479" height="180"></a><a href="/insurances-accepted"><img class="mark-cigna-evernorth" alt="Cigna Evernorth" src="/assets/images/45daef25-d9fa-42fe-8844-7b8954541593-9088964756.jpg" loading="lazy" decoding="async" width="288" height="207"></a><a href="/insurances-accepted"><img class="mark-advocate-medical-group" alt="Advocate Medical Group" src="/assets/images/0f179b51-3487-422b-ae02-d0e5e8d0b9e2-ede4a18df9.jpg" loading="lazy" decoding="async" width="200" height="188"></a><a href="/insurances-accepted"><img class="mark-prime-healthcare" alt="Prime Healthcare" src="/assets/images/41f5e902-7950-437c-a741-c139e9a55f03-1bf41a76f3.jpg" loading="lazy" decoding="async" width="304" height="187"></a></div></section><section class="locator wrap" id="locations">
        <div class="locator-head"><h2>Our locations</h2></div>
        <div class="regional-map" role="group" aria-label="Chicagoland office map. Choose an office to see its address.">
@@ -581,13 +610,6 @@ main#content:has(> .intro) + .site-end .foot-columns {
     <nav class="outreach" aria-label="Social media and directories"><a href="https://m.facebook.com/IllinoisBHG/" rel="noopener noreferrer"><svg class="ui i-facebook" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 22V13h3l.5-3.5H14V7q0-2 2-2h2V2h-3q-5 0-5 5v2.5H7V13h3v9"/></svg>Facebook</a><a href="https://www.linkedin.com/company/illinoisbhg/" rel="noopener noreferrer"><svg class="ui i-linkedin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h3v12H3ZM4.5 3a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM10 9h3v2c2-4 8-3 8 2v8h-3v-7q0-2.5-2.5-2.5T13 14v7h-3Z"/></svg>LinkedIn</a><a href="https://www.psychologytoday.com/us/therapists/stacey-lipson-oak-brook-il/1170349" rel="noopener noreferrer"><svg class="ui i-book" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4q5-1 9 2 4-3 9-2v15q-5-1-9 2-4-3-9-2ZM12 6v15"/></svg>Psychology Today</a><a href="https://goo.gl/maps/ekqeW8ouHMfM2j9g6" rel="noopener noreferrer"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>Google Maps</a></nav>
     <div class="legal"><span>© Illinois Behavioral Health Group</span><a href="/notice-of-privacy-practices">Privacy Policy</a></div>
     </div></footer>
-<details class="home-reviews" open>
-    <summary>
-        <span class="reviews-label">Google reviews</span>
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
-    </summary>
-    <div class="home-reviews-feed elfsight-app-893db78e-1c34-4cba-a46d-4a697a1730b5"></div>
-</details>
 <script>
     {
         const photos = [...document.querySelectorAll('.intro .hero-photo img')];
@@ -596,6 +618,7 @@ main#content:has(> .intro) + .site-end .foot-columns {
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
         let current = 0;
         let rotating = !reducedMotion.matches;
+        let fades = [];
         let timer;
 
         function advance(direction) {
@@ -603,8 +626,19 @@ main#content:has(> .intro) + .site-end .foot-columns {
                 const next = (current + direction * distance + photos.length) % photos.length;
                 if (!photos[next].naturalWidth) continue;
 
-                photos[current].setAttribute('aria-hidden', 'true');
-                photos[next].removeAttribute('aria-hidden');
+                fades.forEach(fade => fade.cancel());
+                const outgoing = photos[current];
+                const incoming = photos[next];
+                outgoing.setAttribute('aria-hidden', 'true');
+                incoming.removeAttribute('aria-hidden');
+                if (!reducedMotion.matches) {
+                    // Keep the old photo fully visible underneath the new one during the fade.
+                    const duration = 900;
+                    fades = [
+                        outgoing.animate([{ opacity: 1 }, { opacity: 1 }], duration),
+                        incoming.animate([{ opacity: 0 }, { opacity: 1 }], { duration, easing: 'ease-in-out' }),
+                    ];
+                }
                 current = next;
                 break;
             }
@@ -642,6 +676,7 @@ main#content:has(> .intro) + .site-end .foot-columns {
         });
         reducedMotion.addEventListener('change', () => {
             if (reducedMotion.matches) {
+                fades.forEach(fade => fade.cancel());
                 rotating = false;
                 updateRotation();
             }
@@ -664,15 +699,7 @@ main#content:has(> .intro) + .site-end .foot-columns {
             reviews.removeEventListener('toggle', loadReviews);
         }
 
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-            reviews.open = false;
-        }
-
-        if (reviews.open) {
-            loadReviews();
-        } else {
-            reviews.addEventListener('toggle', loadReviews);
-        }
+        reviews.addEventListener('toggle', loadReviews);
     }
 </script>
 </body></html>
