@@ -120,14 +120,8 @@
   document.querySelectorAll('.mast a').forEach(a => {
     if (a.origin === location.origin && a.pathname.replace(/\/$/,'') === here && !a.hash) a.setAttribute('aria-current','page');
   });
-  const terms = ['BCBS', 'Aetna', 'Optum', 'Cigna', 'Advocate', 'Prime Healthcare', 'Guidehealth', 'Ascension', 'Loyola', 'Trinity Health', 'EHP', 'Oak West'];
   const search = document.getElementById('insurance-query');
-  if (!search) {
-    document.querySelectorAll('.insure .logos a').forEach((a,i) => {
-      if (terms[i] && terms[i] !== 'Trinity Health') a.href='/insurances-accepted/?plan='+encodeURIComponent(terms[i]);
-    });
-    return;
-  }
+  if (!search) return;
   const groups = [...document.querySelectorAll('#hmo details')];
   const plans = [...document.querySelectorAll('.plan-list li')];
   const status = document.getElementById('plan-status');
@@ -149,14 +143,17 @@
     search.scrollIntoView({block:'center'});
   }
   clear.addEventListener('click',()=>choose(''));
-  const partners=document.querySelector('.partner-list');
-  document.querySelectorAll('.plans .logos a').forEach((a,i) => {
-    a.setAttribute('aria-label', terms[i]==='Trinity Health' ? 'Check Trinity Health coverage' : 'Show ' + terms[i] + ' plans');
-    a.href = '?plan='+encodeURIComponent(terms[i]);
-    a.addEventListener('click',event => {
+  const terms = new Set();
+  logos.querySelectorAll('a').forEach(link => {
+    const term = new URLSearchParams(link.search).get('plan');
+    terms.add(term);
+    if (!link.hasAttribute('aria-label')) {
+      link.setAttribute('aria-label', 'Show ' + link.querySelector('img').alt + ' plans');
+    }
+    link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      choose(terms[i]);
+      choose(term);
     });
   });
   function filterPlans() {
@@ -168,7 +165,6 @@
       .replace(/(?:hmo\s*)?site(?:s)?(?:\s*(?:number|no))?\s*#?\s*(?=\d)/g,' ');
     const tokens = phrase.split(/\s+/).filter(Boolean).map(normalize).filter(v=>v && !['site','sites','no','number','plan'].includes(v));
     logos.hidden = !!q;
-    if (partners) partners.hidden=!!q;
     clear.hidden = !search.value;
     const matches = text => {
       const target = normalize(text);
@@ -214,7 +210,7 @@
   }
   document.querySelector('.insurance-search').hidden = false;
   const choice = new URLSearchParams(location.search).get('plan');
-  if (choice && (terms.includes(choice) || /^0?\d{2,3}$/.test(choice))) search.value=choice;
+  if (choice && (terms.has(choice) || /^0?\d{2,3}$/.test(choice))) search.value=choice;
   search.addEventListener('input', filterPlans);
   search.addEventListener('keydown',event=>{ if(event.key==='Escape')choose(''); });
   filterPlans();
