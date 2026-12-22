@@ -37,31 +37,22 @@ main#content:has(> .intro) {
 }
 
 .intro::before,
-.intro::after,
 .intro .hero-photo::after {
     content: none;
 }
 
 .intro .hero-layout {
-    display: grid;
-    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
-    align-items: center;
-    gap: clamp(1.75rem, 4.1vw, 4.25rem);
     width: var(--home-width);
-    padding-block: var(--home-space) clamp(1.6rem, 3.3vw, 2.65rem);
+    padding-block: var(--home-space);
 }
 
 .intro .hero-photo {
-    position: relative;
-    inset: auto;
-    z-index: auto;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 3 / 2;
-    overflow: hidden;
-    border-radius: 3px;
+    right: max(0px, calc(50% - 1000px));
+    width: min(58%, 1170px);
+    --hero-photo-right-mask: #000 100%;
     mask-image: linear-gradient(to right,
-        transparent, #0002 3%, #0007 6%, #000c 9%, #000 15%);
+        transparent, #0001 6%, #0003 11%, #0007 17%, #000c 23%, #000 34%,
+        var(--hero-photo-right-mask));
 }
 
 .intro .hero-photo img {
@@ -87,9 +78,14 @@ main#content:has(> .intro) {
 }
 
 .hero-photo-controls {
+    position: absolute;
+    z-index: 1;
+    right: max(1rem, calc(50% - 960px));
+    bottom: 1rem;
     display: flex;
-    justify-content: flex-end;
-    margin-top: .3rem;
+    padding: 2px;
+    border-radius: 8px;
+    background: #faf6ef;
     color: var(--blue);
 }
 
@@ -149,7 +145,7 @@ main#content:has(> .intro) {
 }
 
 .intro .intro-text {
-    width: auto;
+    width: min(47%, 36rem);
     padding: 0;
     text-align: left;
 }
@@ -219,12 +215,26 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
     box-shadow: none;
 }
 
+@media (min-width: 2001px) {
+    .intro .hero-photo {
+        --hero-photo-right-mask: #000 90%, #000e 93%, #000a 95%, #0005 97%, #0001 99%, transparent;
+    }
+}
+
+@media (min-width: 801px) and (max-width: 1000px) {
+    .intro .hero-photo {
+        width: 53%;
+    }
+}
+
 @media (max-width: 800px) {
     .intro .hero-layout {
-        grid-template-columns: minmax(0, 1fr);
         max-width: 580px;
-        gap: 1.15rem;
-        padding-bottom: .8rem;
+        padding-bottom: 1.15rem;
+    }
+
+    .intro .intro-text {
+        width: auto;
     }
 
     main#content > .intro h1 {
@@ -232,8 +242,12 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
     }
 
     .intro .hero-photo {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: clamp(230px, 62vw, 335px);
         mask-image: linear-gradient(to bottom,
-            transparent, #0004 8px, #000a 16px, #000 28px);
+            transparent, #0001 7px, #0004 16px, #0008 28px, #000d 42px, #000 60px);
     }
 
     .intro .hero-photo .hero-family-photo {
@@ -549,24 +563,22 @@ main#content:has(> .intro) + .site-end .foot-columns {
           <div class="hero-buttons"><a href="/appointment-request/" class="button main-btn"><svg class="ui i-cal" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2v5M17 2v5M3 10h18M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM8 15l3 3 5-5"></path></svg>Request an Appointment</a><div class="hero-secondary-links"><a href="/about" class="button outline">Meet Our Team</a><a href="/insurances-accepted/#insurance-query" class="button outline">Check your insurance</a></div></div>
           <nav class="cities" aria-label="Office locations"><svg class="ui i-pin" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"></path></svg><a href="#chicago">Chicago</a><a href="#skokie">Skokie</a><a href="#northfield">Northfield</a><a href="#oak-brook">Oak Brook</a></nav>
         </div>
-        <div class="hero-media">
-          <div class="hero-photo">
-            <img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280">
-            <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
-            <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
-          </div>
-          <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
-            <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/><path d="m8 5 12 7-12 7z"/></svg>
-            </button>
-            <button type="button" data-previous aria-label="Previous photo" title="Previous photo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
-            </button>
-            <button type="button" data-next aria-label="Next photo" title="Next photo">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-            </button>
-          </div>
-        </div>
+      </div>
+      <div class="hero-photo">
+        <img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280">
+        <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
+        <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
+      </div>
+      <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
+        <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/><path d="m8 5 12 7-12 7z"/></svg>
+        </button>
+        <button type="button" data-previous aria-label="Previous photo" title="Previous photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" data-next aria-label="Next photo" title="Next photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
       </div>
     </section><section class="care wrap" aria-label="Explore our services"><a href="/individual-therapy" class="care-link"><span class="ink art-0"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 59v-7C5 41 9 12 32 11c12-.6 19 7 20 17l5 9-6 2-1 6q0 5-5 5l-7-1v10M23 44c7-4 13-12 16-23M35 32c-7-1-10-5-9-10 6 0 10 4 9 10ZM28 40c5-6 10-6 15-5-2 5-8 8-15 5Z"></path></svg></span><h2>Individual therapy</h2></a><a href="/couples-counseling" class="care-link"><span class="ink art-1"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="31" r="8"></circle><circle cx="50" cy="31" r="8"></circle><path d="M4 55v-3c0-15 28-15 28 0v3M36 55v-3c0-15 28-15 28 0v3M34 26l-8-8c-5-6 4-12 8-6 4-6 13 0 8 6Z"></path></svg></span><h2>Couples counseling</h2></a><a href="/family-therapy" class="care-link"><span class="ink art-16" aria-hidden="true"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="34" cy="20" r="8"></circle><circle cx="13" cy="30" r="6"></circle><circle cx="55" cy="30" r="6"></circle><path d="M19 55v-8a15 15 0 1 1 30 0v8M4 55v-5a11 11 0 0 1 13-10M64 55v-5a11 11 0 0 0-13-10"></path></svg></span><h2>Family therapy</h2></a><a href="/child-adolescent-therapy" class="care-link"><span class="ink art-2"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="18" r="7.5"></circle><circle cx="46" cy="35" r="5.6"></circle><path d="M8 56V41a14 14 0 0 1 28 0v5m-20-5v15m13 0V41m6 15v-2a11 11 0 0 1 22 0v2M51 9v12m-6-6h12m-1 9 5 5m-5 0 5-5"></path></svg></span><h2>Children &amp; teens</h2></a><a href="/assessments" class="care-link"><span class="ink art-3"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 14h-6q-4 0-4 4v38q0 4 4 4h32q4 0 4-4V18q0-4-4-4h-6M25 11h4a5 5 0 0 1 10 0h4v9H25ZM21 31l3 3 6-7m6 4h10M21 46l3 3 6-7m6 4h10"></path></svg></span><h2>Testing &amp; assessment</h2></a></section><section class="belief" id="approach"><div class="wrap">
       <img class="family-photo" alt="A family lifting their child into the air outdoors" src="/assets/images/32c1af83-0153-4f1c-8877-005655c356e0-c223b10984.jpg" loading="lazy" decoding="async" width="1555" height="1920">
