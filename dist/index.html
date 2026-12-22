@@ -25,11 +25,35 @@ main#content:has(> .intro) {
     }
 
     .mast .brand {
-        width: min(26vw, 306px);
+        width: min(28vw, 336px);
     }
 
     .mast #nav {
         font-size: 1.0625rem;
+    }
+}
+
+@media (max-width: 1150px) {
+    .mast .brand {
+        width: min(40vw, 390px);
+    }
+}
+
+@media (max-width: 895px) {
+    .mast .brand {
+        width: clamp(287px, 48vw, 370px);
+    }
+}
+
+@media (max-width: 735px) {
+    .mast .brand {
+        width: clamp(268px, 50vw, 346px);
+    }
+}
+
+@media (max-width: 535px) {
+    .mast .brand {
+        width: min(80vw, 337px, calc(100% - 3.25rem));
     }
 }
 
