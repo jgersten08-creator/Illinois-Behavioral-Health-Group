@@ -13,6 +13,7 @@
 main#content:has(> .intro) {
     --home-width: min(90%, 1200px);
     --home-space: clamp(2.65rem, 5.1vw, 4.65rem);
+    --home-section-break: clamp(1.5rem, 3vw, 2.5rem);
     --home-ink: #263b4b;
     background: #fff;
 }
@@ -322,7 +323,6 @@ main#content > .care::after {
 
 main#content > .care::before,
 main#content > .insure::before,
-main#content > .insure::after,
 main#content > .voices::before {
     content: none;
 }
@@ -446,7 +446,12 @@ main#content > .voices .responses p {
 }
 
 main#content > .insure {
-    padding-block: var(--home-space);
+    padding-block: var(--home-space) var(--home-section-break);
+}
+
+main#content > .insure::after {
+    width: 100%;
+    background: var(--stroke);
 }
 
 .insure .coverage-intro .ink {
@@ -461,7 +466,15 @@ main#content > .insure {
 }
 
 main#content > .locator {
-    padding-block: var(--home-space);
+    padding-block: var(--home-section-break) var(--home-space);
+}
+
+main#content > .locator::before {
+    content: none;
+}
+
+main#content > .locator .regional-map::before {
+    inset-block-start: 0;
 }
 
 main#content > .locator .map-marker svg {
