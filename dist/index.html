@@ -666,7 +666,7 @@ main#content:has(> .intro) + .site-end .foot-columns {
         function updateRotation() {
             window.clearInterval(timer);
             if (rotating && !document.hidden) {
-                timer = window.setInterval(() => advance(1), 5000);
+                timer = window.setInterval(() => advance(1), 4000);
             }
 
             const label = rotating ? 'Pause slideshow' : 'Play slideshow';
