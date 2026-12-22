@@ -5,24 +5,33 @@
 <style>
 /* Feather the hero photos into the cream background. */
 .intro::before,
-.intro::after,
 .intro .hero-photo::after {
     content: none;
+}
+
+.intro .hero-photo {
+    isolation: isolate;
 }
 
 .intro .hero-photo img {
     position: absolute;
     inset: 0;
-    object-position: center;
-    transition: opacity .5s ease;
+    object-position: 50% 49%;
+    /* Keep the combined opacity constant through the crossfade. */
+    mix-blend-mode: plus-lighter;
+    transition: opacity .9s ease-in-out;
 }
 
 .intro .hero-photo img[aria-hidden="true"] {
     opacity: 0;
 }
 
+.intro .hero-photo .hero-landscape-photo {
+    object-position: 50% 47%;
+}
+
 .intro .hero-photo .hero-family-photo {
-    object-position: center 53%;
+    object-position: 46% 24%;
 }
 
 .hero-photo-controls {
@@ -118,7 +127,7 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
         width: min(58%, 1170px);
         --hero-photo-right-mask: #000 100%;
         mask-image: linear-gradient(to right,
-            transparent, #0001 5%, #0004 9%, #0009 13.5%, #000e 18%, #000 25%,
+            transparent, #0001 6%, #0003 11%, #0007 17%, #000c 23%, #000f 34%,
             var(--hero-photo-right-mask));
     }
 
@@ -130,8 +139,6 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
 @media (min-width: 736px) and (max-width: 1000px) {
     .intro .hero-photo {
         width: 53%;
-        mask-image: linear-gradient(to right,
-            transparent, #0001 4%, #0004 7%, #0009 11%, #000e 15%, #000 21%);
     }
 
     main#content > .intro h1 {
@@ -146,16 +153,19 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
 
 @media (min-width: 2001px) {
     .intro .hero-photo {
-        --hero-photo-right-mask: #000 96%, transparent;
+        --hero-photo-right-mask: #000 90%, #000e 93%, #000a 95%, #0005 97%, #0001 99%, transparent;
     }
 }
 
 @media (max-width: 735px) {
     .intro .hero-photo {
         mask-image: linear-gradient(to bottom,
-            transparent, #0001 4px, #0005 10px, #000a 17px, #000e 25px, #000 38px);
+            transparent, #0001 7px, #0004 16px, #0008 28px, #000d 42px, #000 60px);
     }
 
+    .intro .hero-photo .hero-family-photo {
+        object-position: 47% 33%;
+    }
 }
 
 @media (max-width: 440px) {
@@ -516,8 +526,8 @@ main#content:has(> .intro) + .site-end .foot-columns {
 <main id="content"><section class="intro">
       <div class="hero-photo">
         <img alt="Black-and-white photograph of children and adults holding hands" fetchpriority="high" src="/assets/images/a62afe6d-4eb9-479a-8ed3-0648c03cd1ba-acb92befab.jpg" width="1920" height="1280">
-        <img alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
-        <img class="hero-family-photo" alt="A family lifting their child into the air outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/32c1af83-0153-4f1c-8877-005655c356e0-c223b10984.jpg" width="1555" height="1920">
+        <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
+        <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
       </div>
       <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
         <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
