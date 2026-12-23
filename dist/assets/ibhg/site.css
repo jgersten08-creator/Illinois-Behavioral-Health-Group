@@ -709,45 +709,34 @@ h2{font-size:var(--section-size)}
 .office-directory a{display:inline-flex;align-items:center;gap:.5rem;font-weight:700}
 
 /* Office names, map and directions */
-.locator{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.36fr);grid-template-rows:auto auto;gap:0 6%;max-width:1240px;padding-block:var(--pad)}
-.locator-head{align-self:end;margin-bottom:1.55rem}
+.locator{display:grid;grid-template-columns:minmax(0,40%) minmax(0,1fr);max-width:1240px;padding-block:var(--pad);container-type:inline-size}
+.locator-head{grid-column:1;grid-row:1;align-self:end;margin-bottom:1.55rem}
 .locator-head h1{font-size:clamp(2.25rem,3.85vw,3rem)}
-/* Keep marker positions tied to the artwork as the lake extends east. */
 main:has(>.locator){overflow-x:clip}
-.locator{position:relative;isolation:isolate}
-.locator::before{
- content:"";position:absolute;inset:-1rem calc((100% - 100vw)/2) 0;z-index:-1;pointer-events:none;
- background:linear-gradient(104deg,#f2f6fa,#faf6ef 44%,#f2f0ea 65%,#e3eff3);
- mask-image:linear-gradient(transparent,#0002 7%,#000c 28%,#000 50%,#000c 74%,transparent);
-}
 .regional-map{
- position:relative;align-self:center;grid-column:2;grid-row:1/3;overflow:visible;isolation:isolate;width:112%;margin-left:-11%;
- --map-horizontal-edges:linear-gradient(90deg,transparent,#000 9%);
- --map-vertical-edges:linear-gradient(transparent,#000 6%,#000 91%,transparent);
+ position:relative;container-type:inline-size;overflow:clip;background:#91bed9;
+ --map-art-width:min(100cqw,900px);
+ --map-core-height:calc(var(--map-art-width) * 500 / 680);
 }
-.regional-map::before{
- content:"";position:absolute;pointer-events:none;z-index:-1;inset:0 -26% 0 100%;
- background:linear-gradient(90deg,#91bed9 15%,#91bed900);
- -webkit-mask-image:var(--map-vertical-edges);
- mask-image:var(--map-vertical-edges);
+.regional-map img{position:absolute;top:50%;left:0;width:var(--map-art-width);height:auto;aspect-ratio:680/1020;transform:translateY(-50%)}
+/* Keep pin positions relative to the center 680 × 500 of the artwork. */
+.map-marker{
+ position:absolute;left:calc(var(--map-art-width) * var(--pin-x) / 100);
+ top:calc(50% + var(--map-core-height) * (var(--pin-y) - 50) / 100);
+ display:flex;gap:.4rem;align-items:center;color:var(--sea);padding:4px;
+ transform:translate(-22px,-83%);text-decoration:none;white-space:nowrap;
 }
-.regional-map img{
- width:100%;aspect-ratio:680/500;
- -webkit-mask-image:var(--map-horizontal-edges),var(--map-vertical-edges);-webkit-mask-composite:source-in;
- mask-image:var(--map-horizontal-edges),var(--map-vertical-edges);mask-composite:intersect;
-}
-.map-marker{position:absolute;display:flex;gap:.4rem;align-items:center;color:var(--sea);padding:4px;transform:translate(-22px,-83%);text-decoration:none;white-space:nowrap}
 .map-marker svg{order:-1;filter:drop-shadow(0 3px 3px #46515d50);flex-shrink:0;transition:transform .2s}
 .map-marker .map-name{display:block;line-height:1.2;font-weight:700;font-size:1.05rem;background:white;color:var(--blue);padding:.4em .63em;border-radius:7px;box-shadow:0 2px 9px #46515d24}
 .map-marker:hover .map-name,.map-marker[aria-expanded=true] .map-name{background:var(--blue);color:white}
 .map-marker[aria-expanded=true],.map-marker:hover{color:var(--deep)}
 .map-marker:hover svg{transform:translateY(-3px)}
-.point-chicago{left:66.35%;top:53.3%}
-.point-northfield{left:46.6%;top:12.3%}
-.point-skokie{left:51.7%;top:37.3%}
-.point-oak-brook{left:22.75%;top:86.4%}
+.point-chicago{--pin-x:66.35;--pin-y:53.3}
+.point-northfield{--pin-x:46.6;--pin-y:12.3}
+.point-skokie{--pin-x:51.7;--pin-y:37.3}
+.point-oak-brook{--pin-x:22.75;--pin-y:86.4}
 .point-northfield,.point-skokie{flex-direction:row-reverse;transform:translate(calc(-100% + 22px),-83%)}
-.office-list{align-self:start;grid-column:1}
+.office-list{align-self:start;grid-column:1;grid-row:2}
 .office{border-top:1px solid var(--stroke)}
 .office:last-of-type{border-bottom:1px solid var(--stroke)}
 .office summary,.remote a.telehealth-location{display:flex;align-items:center;gap:1rem;padding:.62rem 0;min-height:73px;color:var(--blue);font-weight:700;font-size:clamp(1.4rem,1.87vw,1.65rem);letter-spacing:-.018em}
@@ -766,8 +755,27 @@ main:has(>.locator){overflow-x:clip}
 .remote:has(>.telehealth-location){margin:0}
 .remote a.telehealth-location{width:100%;text-decoration:none}
 .remote a.telehealth-location:hover>span:last-child{text-decoration:underline;text-underline-offset:.2em}
-.full-locator .locator-head{margin-bottom:1.75rem}
-.full-locator .regional-map{align-self:center}
+.full-locator .locator-head{margin-bottom:1.75rem;text-align:left}
+@media(min-width:1051px){
+ .regional-map{
+  grid-column:2;grid-row:1/3;
+  width:calc(100% + (100vw - 100cqw)/2);min-height:590px;
+  margin-block:calc(-1 * var(--map-top-space,var(--pad))) calc(-1 * var(--map-bottom-space,var(--pad)));
+ }
+ .insure+.locator{
+  --map-top-space:var(--home-section-break);
+  --map-bottom-space:var(--home-space);
+ }
+}
+@media(max-width:1050px){
+ .locator{max-width:650px;grid-template-columns:minmax(0,1fr)}
+ .regional-map{
+  --map-art-width:min(100cqw,calc(520px * 680 / 500));
+  grid-column:1;grid-row:2;width:100vw;margin-inline:calc((100% - 100vw)/2);
+  height:min(calc(100vw * 500 / 680),520px);
+ }
+ .office-list{grid-row:3;margin-top:1.6rem}
+}
 .foot-grid{grid-template-columns:1.25fr 1fr 1fr 1fr;gap:4%}
 .foot-grid h2{font-size:1.2rem;letter-spacing:-.018em;margin:.22rem 0 .68rem}
 .foot-grid a{font-size:1.1rem;line-height:1.45}
@@ -778,11 +786,12 @@ main:has(>.locator){overflow-x:clip}
 .social{gap:1.3rem}
 .fine{justify-content:space-between;gap:1rem 1.55rem}
 @media(min-width:851px) and (max-width:1150px){
- .locator{gap:0 4%;grid-template-columns:minmax(0,.96fr) minmax(0,1.19fr)}
  .address-block{margin-left:0}
  .office summary,.remote a.telehealth-location{min-height:65px}
- .regional-map{max-width:none}
  .insure.wrap{gap:5%}
+}
+@media(min-width:1051px) and (max-width:1150px){
+ .locator{grid-template-columns:minmax(0,43%) minmax(0,1fr)}
 }
 @media(max-width:1150px){
  :root{--copy-size:1.18rem}
@@ -827,13 +836,6 @@ main:has(>.locator){overflow-x:clip}
  .cities .ui{display:none}
  .intro-text{padding-block:3rem}
  .intro-text>p{max-width:50%}
- .locator{max-width:650px;grid-template-columns:1fr;gap:0}
- .locator-head{grid-row:1}
- .regional-map,.full-locator .regional-map{grid-column:1;grid-row:2;width:106%;margin:0 0 0 -3%}
- .regional-map{--map-horizontal-edges:linear-gradient(90deg,transparent,#000 7%,#000 94%,transparent)}
- .regional-map::before{display:none}
- .locator::before{background:linear-gradient(#fff,#f4f2eb 31%,#f7f6f2 56%,#eff5fa)}
- .office-list{grid-row:3;margin-top:1.6rem}
  .insure.wrap{max-width:650px;grid-template-columns:1fr;gap:2rem;text-align:left}
  .coverage-intro .ink{margin-inline:0}
  .invitation p{font-size:1.15rem}
@@ -1519,12 +1521,6 @@ main#content>.services-index-title{padding-block:var(--page-title-padding)}
 main#content>.services-index-title .title-heading{margin-block:0}
 main#content>.topic-head :is(.service-book,.topic-picker){margin:0;max-width:100%}
 main#content>.topic-head .topic-picker select{max-width:100%}
-
-main>.full-locator>.locator-head{grid-column:1/-1;text-align:left}
-@media(min-width:851px){
- main>.full-locator>.regional-map{grid-column:2;grid-row:2}
- main>.full-locator>.office-list{grid-column:1;grid-row:2}
-}
 
 main:has(>.intro)>.intro h1,
 main:has(>.intro)>.belief h2,
