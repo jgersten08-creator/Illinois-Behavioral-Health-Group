@@ -1235,7 +1235,7 @@ main .service-detail .split .split-img:is(.photo-71,.photo-112,.photo-117,.photo
 /* Bring just the base of the homepage photograph into the service links. */
 .intro:after{
  content:"";position:absolute;inset:auto 0 -1px;pointer-events:none;z-index:-1;
- height:clamp(36px,4.15vw,64px);
+ height:clamp(16px,2vw,30px);
  background:linear-gradient(to bottom,#fff0,#ffffff09 18%,#ffffff32 35%,#ffffff82 56%,#ffffffd9 77%,#fffffff8 92%,#fff 99%);
 }
 .care-link+.care-link:before{display:none}
@@ -1269,7 +1269,7 @@ main .service-detail .split .split-img:is(.photo-71,.photo-112,.photo-117,.photo
  .family-photo{width:60%;object-position:40% 56%}
 }
 @media(max-width:735px){
- .intro:after{height:clamp(21px,6.6vw,35px)}
+ .intro:after{height:clamp(10px,3.25vw,17px)}
  .hero-photo:after{background:linear-gradient(#faf6ef,#faf6ef9c 1.8%,#faf6ef20 3.8%,transparent 5.5%)}
  .belief{--scene:clamp(278px,81vw,468px);background:linear-gradient(#f1eae5,#fcf5eb 45%,#faf5ef 90%)}
  .belief>.wrap{padding:calc(var(--scene) + .25rem) 0 4.1rem;min-height:0;max-width:535px}
