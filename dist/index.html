@@ -58,7 +58,6 @@ main#content:has(> .intro) {
 }
 
 .intro {
-    --hero-photo-edge: max(0px, calc(50% - 1000px));
     display: block;
 }
 
@@ -73,7 +72,7 @@ main#content:has(> .intro) {
 }
 
 .intro .hero-photo {
-    right: var(--hero-photo-edge);
+    right: max(0px, calc(50% - 1000px));
     width: min(58%, 1170px);
     --hero-photo-right-mask: #000 100%;
     mask-image: linear-gradient(to right,
@@ -101,65 +100,6 @@ main#content:has(> .intro) {
 
 .intro .hero-photo .hero-family-photo {
     object-position: 46% 24%;
-}
-
-.hero-photo-controls {
-    position: absolute;
-    z-index: 1;
-    right: calc(var(--hero-photo-edge) + .625rem);
-    bottom: .375rem;
-    display: flex;
-    color: var(--blue);
-}
-
-.hero-photo-controls::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: 8px 2px;
-    border-radius: 999px;
-    background: #faf6efe8;
-    pointer-events: none;
-}
-
-.hero-photo-controls[hidden] {
-    display: none;
-}
-
-.hero-photo-controls button {
-    display: grid;
-    width: 44px;
-    height: 44px;
-    place-items: center;
-    padding: 0;
-    border: 0;
-    border-radius: 50%;
-    background: transparent;
-    color: inherit;
-    cursor: pointer;
-}
-
-.hero-photo-controls button:is(:hover, :focus-visible) {
-    background: #faf6ef;
-}
-
-.hero-photo-controls button:focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: -2px;
-}
-
-.hero-photo-controls svg {
-    width: 14px;
-    height: 14px;
-}
-
-.hero-photo-controls [data-play] path:last-child,
-.hero-photo-controls [data-playing="false"] path:first-child {
-    display: none;
-}
-
-.hero-photo-controls [data-playing="false"] path:last-child {
-    display: block;
 }
 
 .intro .hero-secondary-links {
@@ -257,10 +197,6 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
 @media (min-width: 2001px) {
     .intro .hero-photo {
         --hero-photo-right-mask: #000 90%, #000e 93%, #000a 95%, #0005 97%, #0001 99%, transparent;
-    }
-
-    .hero-photo-controls {
-        right: calc(var(--hero-photo-edge) + 7.5rem);
     }
 }
 
@@ -605,17 +541,6 @@ main#content:has(> .intro) + .site-end .foot-columns {
         <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
         <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
       </div>
-      <div class="hero-photo-controls" role="group" aria-label="Homepage photo slideshow" hidden>
-        <button type="button" data-previous aria-label="Previous photo" title="Previous photo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
-        </button>
-        <button type="button" data-next aria-label="Next photo" title="Next photo">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
-        </button>
-        <button type="button" data-play aria-label="Pause slideshow" title="Pause slideshow">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 5v14m6-14v14"/><path d="m8 5 12 7-12 7z"/></svg>
-        </button>
-      </div>
     </section><section class="care wrap" aria-label="Explore our services"><a href="/individual-therapy" class="care-link"><span class="ink art-0"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 59v-7C5 41 9 12 32 11c12-.6 19 7 20 17l5 9-6 2-1 6q0 5-5 5l-7-1v10M23 44c7-4 13-12 16-23M35 32c-7-1-10-5-9-10 6 0 10 4 9 10ZM28 40c5-6 10-6 15-5-2 5-8 8-15 5Z"></path></svg></span><h2>Individual therapy</h2></a><a href="/couples-counseling" class="care-link"><span class="ink art-1"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="31" r="8"></circle><circle cx="50" cy="31" r="8"></circle><path d="M4 55v-3c0-15 28-15 28 0v3M36 55v-3c0-15 28-15 28 0v3M34 26l-8-8c-5-6 4-12 8-6 4-6 13 0 8 6Z"></path></svg></span><h2>Couples counseling</h2></a><a href="/family-therapy" class="care-link"><span class="ink art-16" aria-hidden="true"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="34" cy="20" r="8"></circle><circle cx="13" cy="30" r="6"></circle><circle cx="55" cy="30" r="6"></circle><path d="M19 55v-8a15 15 0 1 1 30 0v8M4 55v-5a11 11 0 0 1 13-10M64 55v-5a11 11 0 0 0-13-10"></path></svg></span><h2>Family therapy</h2></a><a href="/child-adolescent-therapy" class="care-link"><span class="ink art-2"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="18" r="7.5"></circle><circle cx="46" cy="35" r="5.6"></circle><path d="M8 56V41a14 14 0 0 1 28 0v5m-20-5v15m13 0V41m6 15v-2a11 11 0 0 1 22 0v2M51 9v12m-6-6h12m-1 9 5 5m-5 0 5-5"></path></svg></span><h2>Children &amp; teens</h2></a><a href="/assessments" class="care-link"><span class="ink art-3"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 14h-6q-4 0-4 4v38q0 4 4 4h32q4 0 4-4V18q0-4-4-4h-6M25 11h4a5 5 0 0 1 10 0h4v9H25ZM21 31l3 3 6-7m6 4h10M21 46l3 3 6-7m6 4h10"></path></svg></span><h2>Testing &amp; assessment</h2></a></section><section class="belief" id="approach"><div class="wrap">
       <img class="family-photo" alt="A family lifting their child into the air outdoors" src="/assets/images/32c1af83-0153-4f1c-8877-005655c356e0-c223b10984.jpg" loading="lazy" decoding="async" width="1555" height="1920">
       <div class="belief-copy">
@@ -681,17 +606,16 @@ main#content:has(> .intro) + .site-end .foot-columns {
 <script>
     {
         const photos = [...document.querySelectorAll('.intro .hero-photo img')];
-        const controls = document.querySelector('.hero-photo-controls');
-        const play = controls.querySelector('[data-play]');
         const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
         let current = 0;
-        let rotating = !reducedMotion.matches;
         let fades = [];
         let timer;
 
-        function advance(direction) {
+        function advance() {
+            if (reducedMotion.matches || document.hidden) return;
+
             for (let distance = 1; distance < photos.length; distance += 1) {
-                const next = (current + direction * distance + photos.length) % photos.length;
+                const next = (current + distance) % photos.length;
                 if (!photos[next].naturalWidth) continue;
 
                 fades.forEach(fade => fade.cancel());
@@ -699,14 +623,13 @@ main#content:has(> .intro) + .site-end .foot-columns {
                 const incoming = photos[next];
                 outgoing.setAttribute('aria-hidden', 'true');
                 incoming.removeAttribute('aria-hidden');
-                if (!reducedMotion.matches) {
-                    // Keep the old photo fully visible underneath the new one during the fade.
-                    const duration = 900;
-                    fades = [
-                        outgoing.animate([{ opacity: 1 }, { opacity: 1 }], duration),
-                        incoming.animate([{ opacity: 0 }, { opacity: 1 }], { duration, easing: 'ease-in-out' }),
-                    ];
-                }
+
+                // Keep the old photo fully visible underneath the new one during the fade.
+                const duration = 900;
+                fades = [
+                    outgoing.animate([{ opacity: 1 }, { opacity: 1 }], duration),
+                    incoming.animate([{ opacity: 0 }, { opacity: 1 }], { duration, easing: 'ease-in-out' }),
+                ];
                 current = next;
                 break;
             }
@@ -714,44 +637,16 @@ main#content:has(> .intro) + .site-end .foot-columns {
 
         function updateRotation() {
             window.clearInterval(timer);
-            if (rotating && !document.hidden) {
-                timer = window.setInterval(() => advance(1), 4000);
-            }
-
-            const label = rotating ? 'Pause slideshow' : 'Play slideshow';
-            play.setAttribute('aria-label', label);
-            play.title = label;
-            play.dataset.playing = String(rotating);
-        }
-
-        function moveManually(direction) {
-            rotating = false;
-            updateRotation();
-            advance(direction);
-        }
-
-        play.addEventListener('click', () => {
-            rotating = !rotating;
-            updateRotation();
-        });
-        controls.querySelector('[data-previous]').addEventListener('click', () => moveManually(-1));
-        controls.querySelector('[data-next]').addEventListener('click', () => moveManually(1));
-        controls.addEventListener('focusin', (event) => {
-            if (event.target.matches(':focus-visible')) {
-                rotating = false;
-                updateRotation();
-            }
-        });
-        reducedMotion.addEventListener('change', () => {
             if (reducedMotion.matches) {
                 fades.forEach(fade => fade.cancel());
-                rotating = false;
-                updateRotation();
+            } else if (!document.hidden) {
+                timer = window.setInterval(advance, 4000);
             }
-        });
+        }
+
+        reducedMotion.addEventListener('change', updateRotation);
         document.addEventListener('visibilitychange', updateRotation);
         updateRotation();
-        controls.hidden = false;
     }
 
     {
