@@ -136,8 +136,12 @@ main#content > .locator h2 {
     letter-spacing: -.025em;
 }
 
-main#content > .intro h1 {
+main#content > .intro h1,
+main#content > .belief .belief-copy h2 {
     font-size: clamp(2.2rem, 3.7vw, 3.45rem);
+}
+
+main#content > .intro h1 {
     line-height: 1.08;
     text-wrap: initial;
 }
@@ -218,7 +222,8 @@ main#content:has(> .intro) + .site-end .foot-contact .button,
         width: auto;
     }
 
-    main#content > .intro h1 {
+    main#content > .intro h1,
+    main#content > .belief .belief-copy h2 {
         font-size: clamp(1.8rem, 8.8vw, 3.2rem);
     }
 
@@ -345,7 +350,6 @@ main#content > .voices::before {
 }
 
 main#content > .belief .belief-copy h2 {
-    font-size: clamp(2.15rem, 3.25vw, 3rem);
     line-height: 1.12;
     text-align: center;
 }
@@ -356,11 +360,6 @@ main#content > .belief .belief-copy h2 {
     font-size: clamp(1.0625rem, calc(1rem + .2vw), 1.1875rem);
     line-height: 1.6;
     letter-spacing: normal;
-}
-
-.belief-copy section:first-child p {
-    text-align: center;
-    text-wrap: balance;
 }
 
 .belief-copy section + section {
