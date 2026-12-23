@@ -726,7 +726,7 @@ main:has(>.locator){overflow-x:clip}
  --map-vertical-edges:linear-gradient(transparent,#000 6%,#000 91%,transparent);
 }
 .regional-map::before{
- content:"";position:absolute;pointer-events:none;z-index:-1;inset:0 -26% 0 calc(100% - 1px);
+ content:"";position:absolute;pointer-events:none;z-index:-1;inset:0 -26% 0 100%;
  background:linear-gradient(90deg,#91bed9 15%,#91bed900);
  -webkit-mask-image:var(--map-vertical-edges);
  mask-image:var(--map-vertical-edges);
