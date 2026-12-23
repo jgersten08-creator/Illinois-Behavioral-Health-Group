@@ -184,7 +184,7 @@ main#content > .intro h1 span {
 .intro .cities {
     justify-content: flex-start;
     margin-top: .65rem;
-    font-size: clamp(.84375rem, 1.2vw, .9375rem);
+    font-size: clamp(.875rem, 1.25vw, 1rem);
 }
 
 .intro .cities a+a::before {
@@ -476,6 +476,10 @@ main#content > .locator {
 
 main#content > .locator::before {
     content: none;
+}
+
+main#content > .locator :is(.office summary, .remote .telehealth-location) > span:not(.ink) {
+    font-size: .94em;
 }
 
 main#content > .locator .map-marker svg {
