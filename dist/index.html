@@ -59,9 +59,11 @@ main#content:has(> .intro) {
 
 .intro {
     display: block;
+    border-bottom: 1px solid var(--stroke);
 }
 
 .intro::before,
+.intro::after,
 .intro .hero-photo::after {
     content: none;
 }
@@ -310,28 +312,32 @@ main#content > .voices::before {
 }
 
 .belief > .wrap {
+    position: relative;
     display: grid;
     grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
     gap: clamp(2rem, 5vw, 5rem);
     align-items: center;
     min-height: 0;
-    padding-block: var(--home-space);
+    padding-block: 0;
 }
 
 .belief .family-photo {
-    position: static;
+    position: absolute;
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    inset: 0;
     width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 5;
+    height: 100%;
     object-fit: cover;
-    object-position: center 57%;
-    border-radius: 3px;
+    object-position: 45% 57%;
     mask: none;
 }
 
 .belief-copy {
+    grid-column: 2;
     width: auto;
     max-width: 62ch;
+    padding-block: var(--home-space);
 }
 
 .belief-copy p {
@@ -348,16 +354,25 @@ main#content > .voices::before {
     border-top: 1px solid var(--stroke);
 }
 
-@media (max-width: 800px) {
+@media (max-width: 1080px) {
     .belief > .wrap {
         grid-template-columns: minmax(0, 1fr);
         gap: 1.6rem;
-        max-width: 580px;
+        max-width: 640px;
     }
 
     .belief .family-photo {
+        position: static;
+        grid-column: auto;
+        grid-row: auto;
+        height: auto;
         aspect-ratio: 3 / 2;
         object-position: center 42%;
+    }
+
+    .belief-copy {
+        grid-column: auto;
+        padding-block: 0 var(--home-space);
     }
 }
 
