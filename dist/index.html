@@ -291,8 +291,7 @@ main#content > .care .care-link[href="/assessments"] h2 {
 }
 
 main#content > .care::after {
-    background: var(--stroke);
-    opacity: .7;
+    content: none;
 }
 
 main#content > .care::before,
@@ -304,6 +303,7 @@ main#content > .voices::before {
 /* Present the original Vision and Approach copy beside a single photograph. */
 .belief {
     background: #fff;
+    border-top: 1px solid var(--stroke);
 }
 
 .belief::before,
@@ -312,21 +312,16 @@ main#content > .voices::before {
 }
 
 .belief > .wrap {
-    position: relative;
-    display: grid;
-    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
-    gap: clamp(2rem, 5vw, 5rem);
-    align-items: center;
+    display: block;
     min-height: 0;
     padding-block: 0;
 }
 
 .belief .family-photo {
     position: absolute;
-    grid-column: 1 / 2;
-    grid-row: 1 / 2;
-    inset: 0;
-    width: 100%;
+    display: block;
+    inset: 0 auto 0 0;
+    width: 50%;
     height: 100%;
     object-fit: cover;
     object-position: 45% 57%;
@@ -334,9 +329,9 @@ main#content > .voices::before {
 }
 
 .belief-copy {
-    grid-column: 2;
     width: auto;
     max-width: 62ch;
+    margin-inline-start: calc(50% + clamp(2rem, 3vw, 3.75rem));
     padding-block: var(--home-space);
 }
 
@@ -356,23 +351,19 @@ main#content > .voices::before {
 
 @media (max-width: 1080px) {
     .belief > .wrap {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 1.6rem;
         max-width: 640px;
     }
 
     .belief .family-photo {
         position: static;
-        grid-column: auto;
-        grid-row: auto;
-        height: auto;
-        aspect-ratio: 3 / 2;
+        width: 100%;
+        height: clamp(230px, 62vw, 440px);
         object-position: center 42%;
     }
 
     .belief-copy {
-        grid-column: auto;
-        padding-block: 0 var(--home-space);
+        margin-inline-start: 0;
+        padding-block: clamp(1.6rem, 4vw, 2.5rem) var(--home-space);
     }
 }
 
@@ -552,20 +543,23 @@ main#content:has(> .intro) + .site-end .foot-columns {
         <img class="hero-landscape-photo" alt="Mountain valley under a blue sky" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/a897fee6-eb87-4d66-8c84-c82e877f9813-d15d47f123.jpg" width="1920" height="1310">
         <img class="hero-family-photo" alt="A girl laughing with her parents outdoors" aria-hidden="true" loading="lazy" fetchpriority="low" src="/assets/images/3ada792f-5d7f-43ab-8580-3882799c08bc-f0c958111b.jpg" width="1600" height="800">
       </div>
-    </section><section class="care wrap" aria-label="Explore our services"><a href="/individual-therapy" class="care-link"><span class="ink art-0"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 59v-7C5 41 9 12 32 11c12-.6 19 7 20 17l5 9-6 2-1 6q0 5-5 5l-7-1v10M23 44c7-4 13-12 16-23M35 32c-7-1-10-5-9-10 6 0 10 4 9 10ZM28 40c5-6 10-6 15-5-2 5-8 8-15 5Z"></path></svg></span><h2>Individual therapy</h2></a><a href="/couples-counseling" class="care-link"><span class="ink art-1"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="31" r="8"></circle><circle cx="50" cy="31" r="8"></circle><path d="M4 55v-3c0-15 28-15 28 0v3M36 55v-3c0-15 28-15 28 0v3M34 26l-8-8c-5-6 4-12 8-6 4-6 13 0 8 6Z"></path></svg></span><h2>Couples counseling</h2></a><a href="/family-therapy" class="care-link"><span class="ink art-16" aria-hidden="true"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="34" cy="20" r="8"></circle><circle cx="13" cy="30" r="6"></circle><circle cx="55" cy="30" r="6"></circle><path d="M19 55v-8a15 15 0 1 1 30 0v8M4 55v-5a11 11 0 0 1 13-10M64 55v-5a11 11 0 0 0-13-10"></path></svg></span><h2>Family therapy</h2></a><a href="/child-adolescent-therapy" class="care-link"><span class="ink art-2"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="18" r="7.5"></circle><circle cx="46" cy="35" r="5.6"></circle><path d="M8 56V41a14 14 0 0 1 28 0v5m-20-5v15m13 0V41m6 15v-2a11 11 0 0 1 22 0v2M51 9v12m-6-6h12m-1 9 5 5m-5 0 5-5"></path></svg></span><h2>Children &amp; teens</h2></a><a href="/assessments" class="care-link"><span class="ink art-3"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 14h-6q-4 0-4 4v38q0 4 4 4h32q4 0 4-4V18q0-4-4-4h-6M25 11h4a5 5 0 0 1 10 0h4v9H25ZM21 31l3 3 6-7m6 4h10M21 46l3 3 6-7m6 4h10"></path></svg></span><h2>Testing &amp; assessment</h2></a></section><section class="belief" id="approach"><div class="wrap">
+    </section><section class="care wrap" aria-label="Explore our services"><a href="/individual-therapy" class="care-link"><span class="ink art-0"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M21 59v-7C5 41 9 12 32 11c12-.6 19 7 20 17l5 9-6 2-1 6q0 5-5 5l-7-1v10M23 44c7-4 13-12 16-23M35 32c-7-1-10-5-9-10 6 0 10 4 9 10ZM28 40c5-6 10-6 15-5-2 5-8 8-15 5Z"></path></svg></span><h2>Individual therapy</h2></a><a href="/couples-counseling" class="care-link"><span class="ink art-1"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="31" r="8"></circle><circle cx="50" cy="31" r="8"></circle><path d="M4 55v-3c0-15 28-15 28 0v3M36 55v-3c0-15 28-15 28 0v3M34 26l-8-8c-5-6 4-12 8-6 4-6 13 0 8 6Z"></path></svg></span><h2>Couples counseling</h2></a><a href="/family-therapy" class="care-link"><span class="ink art-16" aria-hidden="true"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="34" cy="20" r="8"></circle><circle cx="13" cy="30" r="6"></circle><circle cx="55" cy="30" r="6"></circle><path d="M19 55v-8a15 15 0 1 1 30 0v8M4 55v-5a11 11 0 0 1 13-10M64 55v-5a11 11 0 0 0-13-10"></path></svg></span><h2>Family therapy</h2></a><a href="/child-adolescent-therapy" class="care-link"><span class="ink art-2"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><circle cx="22" cy="18" r="7.5"></circle><circle cx="46" cy="35" r="5.6"></circle><path d="M8 56V41a14 14 0 0 1 28 0v5m-20-5v15m13 0V41m6 15v-2a11 11 0 0 1 22 0v2M51 9v12m-6-6h12m-1 9 5 5m-5 0 5-5"></path></svg></span><h2>Children &amp; teens</h2></a><a href="/assessments" class="care-link"><span class="ink art-3"><svg viewBox="0 0 68 68" fill="none" stroke="currentColor" stroke-width="2.05" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M24 14h-6q-4 0-4 4v38q0 4 4 4h32q4 0 4-4V18q0-4-4-4h-6M25 11h4a5 5 0 0 1 10 0h4v9H25ZM21 31l3 3 6-7m6 4h10M21 46l3 3 6-7m6 4h10"></path></svg></span><h2>Testing &amp; assessment</h2></a></section>
+    <section class="belief" id="approach">
       <img class="family-photo" alt="A family lifting their child into the air outdoors" src="/assets/images/32c1af83-0153-4f1c-8877-005655c356e0-c223b10984.jpg" loading="lazy" decoding="async" width="1555" height="1920">
-      <div class="belief-copy">
-        <section aria-labelledby="vision-heading">
-          <h2 id="vision-heading">Our vision</h2>
-          <p>To be a leader in behavioral health by providing exceptional services that empower our clients to build more meaningful lives, while advancing the field through ongoing research, education, and training.</p>
-        </section>
-        <section aria-labelledby="approach-heading">
-          <h2 id="approach-heading">Our approach</h2>
-          <p>At Illinois Behavioral Health Group, we are dedicated to providing compassionate, comprehensive, and personalized care to individuals and families across the lifespan. We emphasize the importance of treating everyone with dignity and respect, regardless of their backgrounds and beliefs. We believe that by staying at the forefront of best practices, we can provide you with the highest quality care possible.</p>
-          <p>Our team prioritizes your well-being by emphasizing respect for your personal values and fostering lasting behavioral change. In collaboration with you, our clinicians develop personalized treatment plans to help guide you on your journey toward self-fulfillment. We are committed to providing a safe and supportive environment to help you overcome obstacles and achieve your goals, so you can live a happier and healthier life.</p>
-        </section>
+      <div class="wrap">
+        <div class="belief-copy">
+          <section aria-labelledby="vision-heading">
+            <h2 id="vision-heading">Our vision</h2>
+            <p>To be a leader in behavioral health by providing exceptional services that empower our clients to build more meaningful lives, while advancing the field through ongoing research, education, and training.</p>
+          </section>
+          <section aria-labelledby="approach-heading">
+            <h2 id="approach-heading">Our approach</h2>
+            <p>At Illinois Behavioral Health Group, we are dedicated to providing compassionate, comprehensive, and personalized care to individuals and families across the lifespan. We emphasize the importance of treating everyone with dignity and respect, regardless of their backgrounds and beliefs. We believe that by staying at the forefront of best practices, we can provide you with the highest quality care possible.</p>
+            <p>Our team prioritizes your well-being by emphasizing respect for your personal values and fostering lasting behavioral change. In collaboration with you, our clinicians develop personalized treatment plans to help guide you on your journey toward self-fulfillment. We are committed to providing a safe and supportive environment to help you overcome obstacles and achieve your goals, so you can live a happier and healthier life.</p>
+          </section>
+        </div>
       </div>
-    </div></section><section class="voices"><div class="wrap">
+    </section><section class="voices"><div class="wrap">
       <h2>What our clients say</h2><div class="responses"><div><strong>98<span>%</span></strong><p>were satisfied with the comfort of our offices and telehealth visits</p></div><div><strong>95<span>%</span></strong><p>said their care addressed their individual needs</p></div><div><strong>96<span>%</span></strong><p>were satisfied with their therapist</p></div></div>
       <details class="home-reviews">
           <summary>
