@@ -1,9 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" fill="none">
  <title>Chicagoland and the western shore of Lake Michigan</title>
  <defs>
-   <linearGradient id="water" x1="0" x2="1" y1="0" y2=".8">
-    <stop stop-color="#accbd9"/><stop offset="1" stop-color="#d3e5ed"/>
-   </linearGradient>
    <pattern id="grid" patternUnits="userSpaceOnUse" width="34" height="31">
      <rect width="34" height="31" fill="#f2f0ea"/>
      <path stroke="#fff" stroke-width="1.8" d="M0 0H34V31H0Z"/>
@@ -40,7 +37,7 @@
  </g>
  <path d="M170 190L207 200 228 236 211 268 180 272 149 242 151 214Z" fill="#dfe4e5" stroke="white" stroke-width="2"/>
  <path d="M163 222H212M171 250H210M164 211L206 253M178 209L206 239" stroke="#fafafa" stroke-width="3"/>
- <use href="#shore" fill="url(#water)" stroke="#b1cbd1" stroke-width="2"/>
+ <use href="#shore" fill="#91bed9" stroke="#79a6c1" stroke-width="2"/>
  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#6e818e" font-size="15">
    <text x="114" y="64">Arlington Heights</text><text x="93" y="314">Addison</text>
    <text x="318" y="136">Glenview</text><text x="409" y="128">Evanston</text>
@@ -56,5 +53,5 @@
  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#65798b" font-size="12" font-weight="bold">
   <text x="252" y="220">90</text><text x="210" y="352">294</text><text x="373" y="389">290</text><text x="364" y="146">94</text>
  </g>
- <text x="568" y="178" font-family="Arial,sans-serif" text-anchor="middle" font-size="18" letter-spacing=".6" fill="#547b95">Lake Michigan</text>
+ <text x="568" y="178" font-family="Arial,sans-serif" text-anchor="middle" font-size="18" letter-spacing=".6" fill="#284e6a">Lake Michigan</text>
 </svg>
