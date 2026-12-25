@@ -18,6 +18,17 @@ for (const slug of ['therapy-for-anxiety-oak-brook-il', 'learning-disability-tes
 }
 // Existing review pages must keep their routes without entering the launch sitemap.
 const sitemap = read('docs/launch/sitemap.xml');
+// The patient guide stays out of the launch sitemap until editorial review.
+{
+  const slug = 'how-to-request-a-first-therapy-appointment';
+  const page = records.find(entry => entry.output === slug + '/index.html');
+  assert.equal(page?.added_in_redesign, true);
+  assert.equal(page.launch_hold, true);
+  assert.equal(page.source_url, 'https://illinoisbhg.com/' + slug);
+  assert.equal(resolveTarget('/' + slug + '/', routes).relativePath, page.output);
+  assert.ok(!sitemap.includes(page.source_url));
+  assert.ok(read('dist/blog/index.html').includes('href="/' + slug + '"'));
+}
 for (const office of ['chicago', 'northfield', 'oak-brook']) {
   const slug = 'child-and-adolescent-therapy-' + office + '-il';
   const page = records.find(entry => entry.source_url === 'https://illinoisbhg.com/' + slug);
