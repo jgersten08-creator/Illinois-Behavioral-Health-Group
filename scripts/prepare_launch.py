@@ -35,8 +35,9 @@ contact='''<section class="portable-form-notice" aria-label="Contact Illinois Be
 </section>'''
 changed_forms=0
 pages=json.loads((ROOT/'provenance/pages.json').read_text())
-# Preserve both URLs. Leave the unlisted profile out of search until confirmed.
+# Keep review-only pages out of search in both offline launch modes.
 hold={'thank-you/index.html','staff/shimon-gendelman-lcpc/index.html'}
+hold.update(page['output'] for page in pages if page.get('launch_hold'))
 archive_links={}
 for page in pages:
     source=urlsplit(page['source_url'])
@@ -101,4 +102,4 @@ for page in pages:
 (out/'robots.txt').write_text('User-agent: *\nAllow: /\n\nSitemap: '+domain+'/sitemap.xml\n')
 if args.routing=='preserve':
     (out/'assets/portable.js').write_text('// Production uses original URLs through scripts/serve.mjs or equivalent server routing.\n')
-print(f'Prepared {out}\nPages: {len(list(out.rglob("*.html")))}\nForms replaced with Valant contact panels: {changed_forms}\nRouting mode: {args.routing}\nSearch indexing enabled only for launch content in the separate output. The confirmation, unlisted profile and error pages remain excluded.\nReview docs/MIGRATION.md and docs/ROUTING.md, and test your chosen host before switching DNS.')
+print(f'Prepared {out}\nPages: {len(list(out.rglob("*.html")))}\nForms replaced with Valant contact panels: {changed_forms}\nRouting mode: {args.routing}\nSearch indexing enabled only for launch content in the separate output. The confirmation, unlisted profile, pages on hold and error page remain excluded.\nReview docs/MIGRATION.md and docs/ROUTING.md, and test your chosen host before switching DNS.')

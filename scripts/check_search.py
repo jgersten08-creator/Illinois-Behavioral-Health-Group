@@ -9,6 +9,12 @@ source=root/'dist'
 origin='https://illinoisbhg.com'
 records=json.loads((root/'provenance/pages.json').read_text())
 holds={'staff/shimon-gendelman-lcpc/index.html','thank-you/index.html'}
+office_holds={
+    f'child-and-adolescent-therapy-{office}-il/index.html'
+    for office in ('chicago','northfield','oak-brook')
+}
+assert {row['output'] for row in records if row.get('launch_hold')}==office_holds
+holds.update(office_holds)
 skip_sitemap=('blog/category/','blog/author/')
 def parse(file):
     return html.parse(str(file),html.HTMLParser(encoding='utf-8'))
@@ -136,9 +142,9 @@ def check(folder,mode):
         if not blocked and not rel.startswith(skip_sitemap):wanted.add(canonical)
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
-    assert stats['breadcrumb trails']==183 and stats['ADHD article links']==10
-    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==68
-    assert stats['service headers']==69 and stats['service navigation links']==68
+    assert stats['breadcrumb trails']==186 and stats['ADHD article links']==10
+    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==71
+    assert stats['service headers']==72 and stats['service navigation links']==71
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
     assert ('Disallow: /' in (folder/'robots.txt').read_text())==preview
     assert ('noindex' in (folder/'_headers').read_text())==preview
