@@ -1498,6 +1498,7 @@ main .plans:has(.logos[hidden]){padding-top:1.2rem}
 
 /* Center interior page titles; home and locations headings stay flush left. */
 main:not(:has(>.intro,>.full-locator)) h1{text-align:center;margin-inline:auto}
+main#content > article.reading > .story-intro h1{text-align:left;margin-inline:0}
 main#content>.titlebar:not(.topic-head)>.wrap{display:block;text-align:center}
 main#content>.titlebar:not(.topic-head) :is(h1,p){margin-inline:auto}
 main#content>.titlebar .insurance-search{width:min(100%,620px);margin:1.6rem auto 0;text-align:left}
