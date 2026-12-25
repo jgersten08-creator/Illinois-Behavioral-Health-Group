@@ -13,8 +13,9 @@ office_holds={
     f'child-and-adolescent-therapy-{office}-il/index.html'
     for office in ('chicago','northfield','oak-brook')
 }
-assert {row['output'] for row in records if row.get('launch_hold')}==office_holds
-holds.update(office_holds)
+draft_posts={'how-to-request-a-first-therapy-appointment/index.html'}
+assert {row['output'] for row in records if row.get('launch_hold')}==(office_holds | draft_posts)
+holds.update(office_holds | draft_posts)
 skip_sitemap=('blog/category/','blog/author/')
 def parse(file):
     return html.parse(str(file),html.HTMLParser(encoding='utf-8'))
@@ -65,9 +66,18 @@ def check(folder,mode):
             stats['bios']+=1
         if doc.xpath('//article[@class="reading"]'):
             assert page['mainEntity']['@type']=='BlogPosting'
-            assert page['mainEntity']['datePublished']
+            if rel in draft_posts:
+                post=page['mainEntity']
+                assert item.get('added_in_redesign') and item.get('launch_hold')
+                assert post['headline']==one(doc,'//main//h1/text()')
+                assert 'datePublished' not in post and 'author' not in post
+                assert 'draft for review' in one(doc,'//main//div[@class="byline"]/text()')
+                assert doc.xpath('//main//a[@href="/appointment-request/#new-patient-request"]')
+                stats['drafts']+=1
+            else:
+                assert page['mainEntity']['datePublished']
+                stats['articles']+=1
             assert one(doc,'//nav[@class="post-next"]/a[@class="relevant"]/@href')
-            stats['articles']+=1
         group=next(n for n in graph if n.get('@id')==origin+'/#organization')
         identifier=group['identifier']
         assert identifier['propertyID']=='NPI' and identifier['value']=='1881392678'
@@ -142,7 +152,8 @@ def check(folder,mode):
         if not blocked and not rel.startswith(skip_sitemap):wanted.add(canonical)
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
-    assert stats['breadcrumb trails']==186 and stats['ADHD article links']==10
+    assert stats['drafts']==len(draft_posts)
+    assert stats['breadcrumb trails']==186+len(draft_posts) and stats['ADHD article links']==10
     assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==71
     assert stats['service headers']==72 and stats['service navigation links']==71
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
