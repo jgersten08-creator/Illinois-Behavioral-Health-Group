@@ -136,9 +136,9 @@ def check(folder,mode):
         if not blocked and not rel.startswith(skip_sitemap):wanted.add(canonical)
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
-    assert stats['breadcrumb trails']==181 and stats['ADHD article links']==10
-    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==66
-    assert stats['service headers']==67 and stats['service navigation links']==66
+    assert stats['breadcrumb trails']==183 and stats['ADHD article links']==10
+    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==68
+    assert stats['service headers']==69 and stats['service navigation links']==68
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
     assert ('Disallow: /' in (folder/'robots.txt').read_text())==preview
     assert ('noindex' in (folder/'_headers').read_text())==preview

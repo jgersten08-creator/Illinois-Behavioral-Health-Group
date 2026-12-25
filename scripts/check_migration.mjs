@@ -10,6 +10,12 @@ const routes=createRouteMap(records);
 const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
+for (const slug of ['therapy-for-anxiety-oak-brook-il', 'learning-disability-testing']) {
+  const page = records.find(entry => entry.source_url === 'https://illinoisbhg.com/' + slug);
+  assert.equal(page?.added_in_redesign, true, slug);
+  assert.equal(page.output, slug + '/index.html');
+  assert.equal(resolveTarget('/' + slug + '/', routes).relativePath, page.output);
+}
 for(const entry of records){
   const u=new URL(entry.source_url);
   assert.equal(u.origin,'https://illinoisbhg.com');
