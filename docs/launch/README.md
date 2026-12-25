@@ -5,9 +5,9 @@ This is a review build. Keep the published review at its current address with in
 ## What changed
 
 - Each of the 254 captured pages has a distinct title and description. Pages identify the practice, locations, services, articles and staff separately. Article dates come from the published text. Only a named byline receives a personal author credit.
-- The 68 service and local pages in the manifest offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
+- The 71 service and local pages in the manifest offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
 - The original 254 addresses, including 51 filtered or paginated blog addresses, have been tested against the local route map. The static review uses JavaScript for query-based archives. This does not prove production HTTP routing. Preserve and test these URLs on the intended host with JavaScript disabled before cutover.
-- The proposed sitemap contains 204 primary URLs, including the provider referral page and two new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page and an unlisted profile. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
+- The proposed sitemap contains 204 primary URLs, including the provider referral page and two new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
 
 ### Intake and provider referrals
 
@@ -17,7 +17,7 @@ The live sitemap index listed 203 distinct URLs across its four child sitemaps. 
 
 ### Local services and patient questions
 
-The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 183 structured breadcrumb trails in the manifest. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and six insurance questions are readable without JavaScript.
+The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 186 structured breadcrumb trails in the manifest. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and six insurance questions are readable without JavaScript.
 
 The [NPI Registry](https://npiregistry.cms.hhs.gov/provider-view/1881392678) identifies Illinois Behavioral Health Group, P.C. as the organization associated with 1881392678. The insurance page identifies this as a group number. The individual clinician and office entries do not use it as a personal identifier. [Healthgrades](https://www.healthgrades.com/group-directory/il-illinois/skokie/illinois-behavioral-health-group-u3jwmq8) lists matching street addresses and suites for all four offices. Confirm the correct Skokie fax and whether separate fax lines serve different purposes. The website gives (847) 972-6215 and the registry lists (773) 347-2656. Confirm participation in Blue High Performance and the start date for Prime Healthcare HMO site 492 before launch.
 
@@ -40,7 +40,7 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 - [Anxiety therapy in Oak Brook](https://llinois-behavioral-health-group.vercel.app/therapy-for-anxiety-oak-brook-il) connects the anxiety overview and Oak Brook office with scheduling, insurance and directions.
 - [Learning disability testing](https://llinois-behavioral-health-group.vercel.app/learning-disability-testing) connects the service directory, assessments and both testing offices. It covers preparation, school questions and costs.
 
-Both are additions. No old URL redirects to them. Keep the review excluded from search. Before release, reconcile three earlier child and adolescent office pages in dist (Chicago, Northfield and Oak Brook) with the launch manifest and internal links. They predate these additions and remain outside this draft sitemap. The full-site file count check must stay in place until the discrepancy is resolved.
+Both are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the five additional landing pages.
 
 ## Decisions for the practice
 

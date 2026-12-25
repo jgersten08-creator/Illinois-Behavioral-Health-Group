@@ -16,6 +16,17 @@ for (const slug of ['therapy-for-anxiety-oak-brook-il', 'learning-disability-tes
   assert.equal(page.output, slug + '/index.html');
   assert.equal(resolveTarget('/' + slug + '/', routes).relativePath, page.output);
 }
+// Existing review pages must keep their routes without entering the launch sitemap.
+const sitemap = read('docs/launch/sitemap.xml');
+for (const office of ['chicago', 'northfield', 'oak-brook']) {
+  const slug = 'child-and-adolescent-therapy-' + office + '-il';
+  const page = records.find(entry => entry.source_url === 'https://illinoisbhg.com/' + slug);
+  assert.equal(page?.added_in_redesign, true, slug);
+  assert.equal(page.launch_hold, true, slug);
+  assert.equal(page.output, slug + '/index.html');
+  assert.equal(resolveTarget('/' + slug + '/', routes).relativePath, page.output);
+  assert.ok(!sitemap.includes(page.source_url), slug);
+}
 for(const entry of records){
   const u=new URL(entry.source_url);
   assert.equal(u.origin,'https://illinoisbhg.com');

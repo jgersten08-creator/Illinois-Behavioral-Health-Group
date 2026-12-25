@@ -1286,5 +1286,26 @@
     "output": "learning-disability-testing/index.html",
     "bytes": 18672,
     "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/child-and-adolescent-therapy-chicago-il",
+    "output": "child-and-adolescent-therapy-chicago-il/index.html",
+    "bytes": 18432,
+    "added_in_redesign": true,
+    "launch_hold": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/child-and-adolescent-therapy-northfield-il",
+    "output": "child-and-adolescent-therapy-northfield-il/index.html",
+    "bytes": 18488,
+    "added_in_redesign": true,
+    "launch_hold": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/child-and-adolescent-therapy-oak-brook-il",
+    "output": "child-and-adolescent-therapy-oak-brook-il/index.html",
+    "bytes": 18497,
+    "added_in_redesign": true,
+    "launch_hold": true
   }
 ]
