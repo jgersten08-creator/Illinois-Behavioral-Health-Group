@@ -71,7 +71,13 @@ def check(folder,mode):
                 assert item.get('added_in_redesign') and item.get('launch_hold')
                 assert post['headline']==one(doc,'//main//h1/text()')
                 assert 'datePublished' not in post and 'author' not in post
-                assert 'draft for review' in one(doc,'//main//div[@class="byline"]/text()')
+                assert post['publisher']['@id']==origin+'/#organization'
+                publisher=next(n for n in graph if n.get('@id')==post['publisher']['@id'])
+                credit='From '+publisher['name']
+                assert one(doc,'//main//div[@class="byline"]/text()')==credit
+                listing=parse(folder/'blog/index.html')
+                row=listing.xpath('//main//article[.//h2/a[@href=$href]]',href=urlsplit(u).path)
+                assert len(row)==1 and ' '.join(row[0].xpath('string(.//div[@class="post-info__meta"])').split())==credit
                 assert doc.xpath('//main//a[@href="/appointment-request/#new-patient-request"]')
                 stats['drafts']+=1
             else:
