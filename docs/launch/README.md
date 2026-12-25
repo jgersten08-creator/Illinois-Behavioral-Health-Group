@@ -17,7 +17,7 @@ The live sitemap index listed 203 distinct URLs across its four child sitemaps. 
 
 ### Local services and patient questions
 
-The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 183 structured breadcrumb trails in the manifest. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and five insurance questions are readable without JavaScript.
+The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 183 structured breadcrumb trails in the manifest. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and six insurance questions are readable without JavaScript.
 
 The [NPI Registry](https://npiregistry.cms.hhs.gov/provider-view/1881392678) identifies Illinois Behavioral Health Group, P.C. as the organization associated with 1881392678. The insurance page identifies this as a group number. The individual clinician and office entries do not use it as a personal identifier. [Healthgrades](https://www.healthgrades.com/group-directory/il-illinois/skokie/illinois-behavioral-health-group-u3jwmq8) lists matching street addresses and suites for all four offices. Confirm the correct Skokie fax and whether separate fax lines serve different purposes. The website gives (847) 972-6215 and the registry lists (773) 347-2656. Confirm participation in Blue High Performance and the start date for Prime Healthcare HMO site 492 before launch.
 
