@@ -13,7 +13,10 @@ office_holds={
     f'child-and-adolescent-therapy-{office}-il/index.html'
     for office in ('chicago','northfield','oak-brook')
 }
-draft_posts={'how-to-request-a-first-therapy-appointment/index.html'}
+draft_posts={
+    'how-to-request-a-first-therapy-appointment/index.html',
+    'how-to-schedule-couples-counseling/index.html',
+}
 assert {row['output'] for row in records if row.get('launch_hold')}==(office_holds | draft_posts)
 holds.update(office_holds | draft_posts)
 skip_sitemap=('blog/category/','blog/author/')
@@ -79,6 +82,9 @@ def check(folder,mode):
                 row=listing.xpath('//main//article[.//h2/a[@href=$href]]',href=urlsplit(u).path)
                 assert len(row)==1 and ' '.join(row[0].xpath('string(.//div[@class="post-info__meta"])').split())==credit
                 assert doc.xpath('//main//a[@href="/appointment-request/#new-patient-request"]')
+                assert post['image']==cover==origin+one(doc,'//main//figure/img/@src')
+                assert row[0].xpath('.//img/@src')==[urlsplit(cover).path]
+                assert row[0].xpath('.//a[normalize-space(.)="Read More"]/@href')==[urlsplit(u).path]
                 stats['drafts']+=1
             else:
                 assert page['mainEntity']['datePublished']
