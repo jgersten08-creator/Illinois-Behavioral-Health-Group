@@ -24,7 +24,6 @@ out=(ROOT/args.output).resolve()
 if out.is_relative_to(ROOT/'dist'):
     parser.error('Keep any launch candidate outside the review folder.')
 if out.exists():parser.error(f'Output already exists: {out}. Choose a new --output directory to preserve it.')
-shutil.copytree(ROOT/'dist',out)
 
 contact='''<section class="portable-form-notice" aria-label="Contact Illinois Behavioral Health Group">
 <h2>Request an Appointment</h2>
@@ -38,6 +37,52 @@ pages=json.loads((ROOT/'provenance/pages.json').read_text())
 # Keep review-only pages out of search in both offline launch modes.
 hold={'thank-you/index.html','staff/shimon-gendelman-lcpc/index.html'}
 hold.update(page['output'] for page in pages if page.get('launch_hold'))
+
+# A held article must be absent even for a visitor with the direct URL.
+# Other holds (such as office pages) retain their existing noindex behavior.
+review=ROOT/'dist'
+drafts=set()
+for page in pages:
+    if not page.get('launch_hold'):
+        continue
+    rel=page['output']
+    markup=(review/rel).read_text(encoding='utf-8')
+    if 'BlogPosting' in markup or '<article class="reading">' in markup:
+        slug=rel.removesuffix('/index.html')
+        if not page.get('added_in_redesign') or not re.fullmatch(r'[a-z0-9-]+',slug) or urlsplit(page['source_url']).path!='/'+slug:
+            parser.error(f'Check the held article route: {rel}')
+        if set((review/slug).iterdir())!={review/rel}:
+            parser.error(f'Check for other files under the held article: {slug}')
+        drafts.add(slug)
+
+# Only remove a complete draft card or a dedicated one-link teaser.
+# Leave the surrounding markup intact and stop on unexpected references.
+card=re.compile(r'<div class="post-wrap classic-left col-12">\s*'
+                r'<article class="[^"]*\bstatus-draft\b[^"]*"[^>]*>'
+                r'(?:(?!</?article\b).)*</article>\s*</div>',re.S)
+teaser=re.compile(r'<p>[^<>.!]*<a href="/([a-z0-9-]+)">[^<>]+</a>\.</p>')
+def without_drafts(value,output):
+    if output=='blog/index.html':
+        seen=[]
+        def remove_card(match):
+            links=re.findall(r'href="([^"]*)"',match[0])
+            if len(links)!=3 or len(set(links))!=1 or not links[0].startswith('/') or links[0][1:] not in drafts:
+                parser.error('Check the thumbnail, title and Read More links in a draft card')
+            seen.append(links[0][1:])
+            return ''
+        value=card.sub(remove_card,value)
+        if sorted(seen)!=sorted(drafts):
+            parser.error('Draft cards and held articles disagree')
+    if 'service-detail' in value:
+        value=teaser.sub(lambda m: '' if m[1] in drafts else m[0],value)
+    if 'status-draft' in value or any(slug in value for slug in drafts):
+        parser.error(f'Unresolved draft reference in {output}')
+    return value
+
+def skip_articles(directory,names):
+    return set(drafts).intersection(names) if Path(directory)==review else set()
+
+shutil.copytree(review,out,ignore=skip_articles)
 archive_links={}
 for page in pages:
     source=urlsplit(page['source_url'])
@@ -54,11 +99,11 @@ def restore_archive(match):
     return match.group(0)
 
 for file in out.rglob('*.html'):
-    value=file.read_text(encoding='utf-8')
+    output=file.relative_to(out).as_posix()
+    value=without_drafts(file.read_text(encoding='utf-8'),output)
     value=value.replace('https://illinoisbhg.com',domain)
     if args.routing=='preserve':
         value=re.sub(r'''href=(["'])(.*?)\1''',restore_archive,value,flags=re.I)
-    output=file.relative_to(out).as_posix()
     # Match archive metadata to the routing mode. Category and author filters
     # remain accessible and are omitted from the main search sitemap.
     alias='/'+output.removesuffix('index.html')
