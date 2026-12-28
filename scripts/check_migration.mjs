@@ -19,7 +19,7 @@ for (const slug of ['therapy-for-anxiety-oak-brook-il', 'learning-disability-tes
 // Existing review pages must keep their routes without entering the launch sitemap.
 const sitemap = read('docs/launch/sitemap.xml');
 // Keep each draft article out of the launch sitemap until editorial review.
-for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing']) {
+for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later']) {
   const page = records.find(entry => entry.output === slug + '/index.html');
   assert.equal(page?.added_in_redesign, true);
   assert.equal(page.launch_hold, true);

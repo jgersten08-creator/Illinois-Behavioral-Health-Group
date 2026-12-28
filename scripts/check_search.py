@@ -17,6 +17,7 @@ draft_posts={
     'how-to-request-a-first-therapy-appointment/index.html',
     'how-to-schedule-couples-counseling/index.html',
     'questions-to-ask-when-school-suggests-testing/index.html',
+    'what-to-text-a-grieving-friend-weeks-later/index.html',
 }
 assert {row['output'] for row in records if row.get('launch_hold')}==(office_holds | draft_posts)
 holds.update(office_holds | draft_posts)
