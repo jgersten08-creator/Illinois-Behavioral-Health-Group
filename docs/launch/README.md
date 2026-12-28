@@ -42,6 +42,12 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 
 Both are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the five additional landing pages.
 
+### Held articles
+
+Keep unpublished articles in the review with `added_in_redesign` and `launch_hold` set in the manifest. Use a separate top-level folder for each post, a `status-draft` card with matching thumbnail, title and Read More links, and a short standalone paragraph for each related service link. Keep other advice and appointment links outside that paragraph.
+
+Both offline launch modes omit those articles, cards and related links. Discard the output if either preparation or validation fails. Check that each held URL returns 404 on the candidate host, the published blog list and pagination still work, and the service pages retain their intake links. Review editorial and clinical clearance, attribution, publication date, photo rights, metadata and sitemap eligibility before releasing a post. Update the draft list in `scripts/check_search.py` whenever a hold changes.
+
 ## Decisions for the practice
 
 - Verify the credential in Janine Cednick's profile. The heading and the biography currently describe different stages of training. Her new search title omits the degree while this is open.

@@ -32,10 +32,25 @@ def has_class(name):
 def check(folder,mode):
     seen_titles=set();seen_desc=set();wanted=set();stats=Counter()
     preview=mode=='review'
+    omitted=set() if preview else draft_posts
+    expected_drafts=len(draft_posts)-len(omitted)
     assert sum(not item.get("added_in_redesign") for item in records)==254
-    assert len(list(folder.rglob('*.html')))==len(records)+1
+    assert len(list(folder.rglob('*.html')))==len(records)+1-len(omitted)
+    if not preview:
+        for rel in omitted:
+            assert not (folder/rel).exists(),rel
+        slugs={rel.removesuffix('/index.html') for rel in omitted}
+        for file in folder.rglob('*.html'):
+            markup=file.read_text(encoding='utf-8')
+            assert 'status-draft' not in markup and not any(s in markup for s in slugs),file
+        # Preserve the order and links of all published cards on the first page.
+        published=f'//main//article[{has_class("status-publish")}]//h2/a/@href'
+        original=parse(source/'blog/index.html').xpath(published)
+        assert original and parse(folder/'blog/index.html').xpath('//main//article//h2/a/@href')==original
     for item in records:
         rel=item['output']
+        if rel in omitted:
+            continue
         u=item['source_url']
         doc=parse(folder/rel)
         title=one(doc,'//title/text()')
@@ -165,8 +180,8 @@ def check(folder,mode):
         if not blocked and not rel.startswith(skip_sitemap):wanted.add(canonical)
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
-    assert stats['drafts']==len(draft_posts)
-    assert stats['breadcrumb trails']==186+len(draft_posts) and stats['ADHD article links']==10
+    assert stats['drafts']==expected_drafts
+    assert stats['breadcrumb trails']==186+expected_drafts and stats['ADHD article links']==10
     assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==71
     assert stats['service headers']==72 and stats['service navigation links']==71
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
