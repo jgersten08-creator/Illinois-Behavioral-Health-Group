@@ -46,6 +46,7 @@ for path, sources in {
     '/couples-counseling-northfield-il': ('/couples-counseling', '/therapy-northfield-il'),
     '/therapy-for-depression-oak-brook-il': ('/therapy-for-depression', '/therapy-oak-brook-il'),
     '/trauma-counseling-skokie-il': ('/counseling-for-trauma', '/therapy-skokie-il'),
+    '/family-therapy-chicago-il': ('/family-therapy', '/therapy-chicago-il'),
     '/postpartum-counseling-chicago-il': ('/counseling-for-new-mothers', '/therapy-chicago-il'),
     '/therapy-for-anxiety-oak-brook-il': ('/counseling-for-anxiety', '/therapy-oak-brook-il'),
     '/learning-disability-testing': ('/assessments', '/therapy-skokie-il', '/therapy-oak-brook-il'),
@@ -119,8 +120,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==75
-assert counter['service headers']==76 and counter['service navigation links']==75
+assert counter['service and location pages']==76
+assert counter['service headers']==77 and counter['service navigation links']==76
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():

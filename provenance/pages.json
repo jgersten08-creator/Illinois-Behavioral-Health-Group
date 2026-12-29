@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 90182
+    "bytes": 20473
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 90940
+    "bytes": 22016
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1358,6 +1358,12 @@
     "source_url": "https://illinoisbhg.com/postpartum-counseling-chicago-il",
     "output": "postpartum-counseling-chicago-il/index.html",
     "bytes": 18882,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/family-therapy-chicago-il",
+    "output": "family-therapy-chicago-il/index.html",
+    "bytes": 19000,
     "added_in_redesign": true
   }
 ]
