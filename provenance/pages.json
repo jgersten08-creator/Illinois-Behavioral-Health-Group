@@ -112,7 +112,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-testing-skokie-il",
     "output": "autism-testing-skokie-il/index.html",
-    "bytes": 98359
+    "bytes": 20098
   },
   {
     "source_url": "https://illinoisbhg.com/benefits-of-therapy-dogs",
@@ -407,7 +407,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
     "output": "individual-therapy-skokie-il/index.html",
-    "bytes": 86755
+    "bytes": 18920
   },
   {
     "source_url": "https://illinoisbhg.com/infidelity-recovery-steps-for-moving-on-together",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 22357
+    "bytes": 22522
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1443,6 +1443,12 @@
     "source_url": "https://illinoisbhg.com/support-for-families-affected-by-drinking-chicago-il",
     "output": "support-for-families-affected-by-drinking-chicago-il/index.html",
     "bytes": 19112,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-autism-diagnosis-skokie-il",
+    "output": "therapy-after-autism-diagnosis-skokie-il/index.html",
+    "bytes": 19238,
     "added_in_redesign": true
   }
 ]
