@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'family-therapy-chicago-il',
   'therapy-for-anxiety-oak-brook-il',
   'learning-disability-testing',
   'couples-counseling-northfield-il',
