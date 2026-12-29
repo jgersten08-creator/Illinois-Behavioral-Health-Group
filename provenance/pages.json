@@ -452,7 +452,7 @@
   {
     "source_url": "https://illinoisbhg.com/life-transitions",
     "output": "life-transitions/index.html",
-    "bytes": 19444
+    "bytes": 19638
   },
   {
     "source_url": "https://illinoisbhg.com/locations",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 24535
+    "bytes": 24681
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1339,7 +1339,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling-northfield-il",
     "output": "couples-counseling-northfield-il/index.html",
-    "bytes": 19108,
+    "bytes": 19276,
     "added_in_redesign": true
   },
   {
@@ -1473,6 +1473,12 @@
     "source_url": "https://illinoisbhg.com/spanish-english-couples-counseling-skokie-il",
     "output": "spanish-english-couples-counseling-skokie-il/index.html",
     "bytes": 19077,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/empty-nest-counseling-northfield-il",
+    "output": "empty-nest-counseling-northfield-il/index.html",
+    "bytes": 18908,
     "added_in_redesign": true
   }
 ]
