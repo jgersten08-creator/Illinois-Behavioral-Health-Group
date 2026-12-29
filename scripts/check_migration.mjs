@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'parent-coaching-chicago-il',
   'couples-counseling-oak-brook-il',
   'caregiver-counseling-northfield-il',
   'grief-counseling-skokie-il',
