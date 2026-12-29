@@ -295,6 +295,12 @@ main .careers-lead .story-intro[data-scene] h1{line-height:1.11;text-wrap:balanc
 @media(min-width:736px) and (max-width:1000px){
  main#content .content-body .split[data-scene],main#content .archive article[data-scene]{--picture:49.5cqw}
 }
+/* Give new blog photos the same frame even when a headline wraps.
+   The text can grow independently. Phones keep the full-width stacked layout. */
+@media(min-width:736px){
+ main#content .blog-feature[data-scene]{--limit:max(25.5rem,var(--heading));min-height:var(--limit)}
+ main#content .story-intro.blog-feature[data-scene]{--picture:min(50cqw,850px)}
+}
 main#content .topic-head h1{hyphens:none;text-wrap:balance;overflow-wrap:anywhere}
 main#content .service-detail .split .prose :is(h2,h3){text-wrap:balance}
 main#content .content-body .split[data-scene]>.prose p{ text-wrap:pretty }
