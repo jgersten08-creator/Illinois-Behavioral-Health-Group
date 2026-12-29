@@ -212,7 +212,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
     "output": "couples-counseling/index.html",
-    "bytes": 19560
+    "bytes": 21386
   },
   {
     "source_url": "https://illinoisbhg.com/couples-how-to-regulate-yourself-during-difficult-conversations",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 89491
+    "bytes": 25036
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1376,6 +1376,12 @@
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
     "bytes": 19028,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-oak-brook-il",
+    "output": "couples-counseling-oak-brook-il/index.html",
+    "bytes": 19215,
     "added_in_redesign": true
   }
 ]
