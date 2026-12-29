@@ -10,14 +10,26 @@ const routes=createRouteMap(records);
 const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
-for (const slug of ['therapy-for-anxiety-oak-brook-il', 'learning-disability-testing']) {
+const landingPages = [
+  'therapy-for-anxiety-oak-brook-il',
+  'learning-disability-testing',
+  'couples-counseling-northfield-il',
+  'therapy-for-depression-oak-brook-il',
+  'trauma-counseling-skokie-il',
+  'postpartum-counseling-chicago-il',
+];
+for (const slug of landingPages) {
   const page = records.find(entry => entry.source_url === 'https://illinoisbhg.com/' + slug);
   assert.equal(page?.added_in_redesign, true, slug);
   assert.equal(page.output, slug + '/index.html');
+  assert.equal(resolveTarget('/' + slug, routes).relativePath, page.output);
   assert.equal(resolveTarget('/' + slug + '/', routes).relativePath, page.output);
 }
 // Existing review pages must keep their routes without entering the launch sitemap.
 const sitemap = read('docs/launch/sitemap.xml');
+for (const slug of landingPages) {
+  assert.ok(sitemap.includes('<loc>https://illinoisbhg.com/' + slug + '</loc>'), slug);
+}
 // Keep each draft article out of the launch sitemap until editorial review.
 for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later']) {
   const page = records.find(entry => entry.output === slug + '/index.html');
