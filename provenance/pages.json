@@ -1335,5 +1335,29 @@
     "bytes": 17846,
     "added_in_redesign": true,
     "launch_hold": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-northfield-il",
+    "output": "couples-counseling-northfield-il/index.html",
+    "bytes": 19108,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-for-depression-oak-brook-il",
+    "output": "therapy-for-depression-oak-brook-il/index.html",
+    "bytes": 18953,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/trauma-counseling-skokie-il",
+    "output": "trauma-counseling-skokie-il/index.html",
+    "bytes": 18894,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/postpartum-counseling-chicago-il",
+    "output": "postpartum-counseling-chicago-il/index.html",
+    "bytes": 18882,
+    "added_in_redesign": true
   }
 ]
