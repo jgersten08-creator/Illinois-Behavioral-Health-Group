@@ -42,7 +42,7 @@
   {
     "source_url": "https://illinoisbhg.com/add-adhd-counseling",
     "output": "add-adhd-counseling/index.html",
-    "bytes": 92353
+    "bytes": 20490
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-chicago-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 22032
+    "bytes": 22171
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1388,6 +1388,12 @@
     "source_url": "https://illinoisbhg.com/parent-coaching-chicago-il",
     "output": "parent-coaching-chicago-il/index.html",
     "bytes": 18942,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adult-adhd-counseling-skokie-il",
+    "output": "adult-adhd-counseling-skokie-il/index.html",
+    "bytes": 18955,
     "added_in_redesign": true
   }
 ]
