@@ -43,6 +43,7 @@ for path in ('/assessments','/learning-disability-testing','/changing-testing-of
     assert docs[path].xpath('//main//a[@href="/appointment-request/#new-patient-request" and normalize-space(.)="Request a Testing Appointment"]'),path
 # Check both directions so each landing page is reachable from the appropriate service and office.
 for path, sources in {
+    '/spanish-english-couples-counseling-skokie-il': ('/couples-therapist-skokie-il', '/therapy-skokie-il'),
     '/asking-about-erp-for-ocd-chicago-il': ('/cognitive-behavioral-therapy', '/obsessive-compulsive-disorder', '/therapy-chicago-il'),
     '/pregnancy-loss-counseling-oak-brook-il': ('/womens-issues', '/grief-bereavement-counseling', '/therapy-oak-brook-il'),
     '/parent-coaching-northfield-il': ('/family-therapy', '/parenting-coaching', '/therapy-northfield-il'),
@@ -71,6 +72,10 @@ for path, sources in {
     for source in sources:
         assert docs[source].xpath('//main//a[@href=$dest]', dest=path), (source, path)
         assert docs[path].xpath('//main//a[@href=$dest]', dest=source), (path, source)
+guide = '/spanish-english-couples-counseling-skokie-il'
+assert docs['/informacion-en-espanol'].xpath('//main//a[@href=$target]', target=guide+'#en-espanol')
+assert docs[guide].xpath('//main//*[@lang="es"]//h2[@id="en-espanol"]')
+assert docs[guide].xpath('//main//a[@href="/informacion-en-espanol"]')
 assert docs['/refer-a-patient'].xpath('//main//a[@href="tel:+18473299210"]')
 assert docs['/contact'].xpath('//main//a[@href="/refer-a-patient"]')
 assert docs['/administrators'].xpath('//main//a[@href="/staff/ryan"]')
@@ -136,8 +141,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==92
-assert counter['service headers']==93 and counter['service navigation links']==92
+assert counter['service and location pages']==93
+assert counter['service headers']==94 and counter['service navigation links']==93
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
