@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 20473
+    "bytes": 20660
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 21343
+    "bytes": 21535
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 22367
+    "bytes": 22537
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1437,6 +1437,12 @@
     "source_url": "https://illinoisbhg.com/changing-testing-offices-oak-brook-il",
     "output": "changing-testing-offices-oak-brook-il/index.html",
     "bytes": 19210,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/support-for-families-affected-by-drinking-chicago-il",
+    "output": "support-for-families-affected-by-drinking-chicago-il/index.html",
+    "bytes": 19112,
     "added_in_redesign": true
   }
 ]
