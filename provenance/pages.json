@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 22171
+    "bytes": 22357
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 20467,
+    "bytes": 20619,
     "added_in_redesign": true
   },
   {
@@ -1412,6 +1412,12 @@
     "source_url": "https://illinoisbhg.com/grief-counseling-chicago-il",
     "output": "grief-counseling-chicago-il/index.html",
     "bytes": 19058,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/reading-help-skokie-il",
+    "output": "reading-help-skokie-il/index.html",
+    "bytes": 19167,
     "added_in_redesign": true
   }
 ]
