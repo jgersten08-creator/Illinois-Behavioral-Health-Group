@@ -162,7 +162,7 @@
   {
     "source_url": "https://illinoisbhg.com/cognitive-behavioral-therapy",
     "output": "cognitive-behavioral-therapy/index.html",
-    "bytes": 89137
+    "bytes": 18768
   },
   {
     "source_url": "https://illinoisbhg.com/common-mistakes-to-avoid-in-couples-counseling",
@@ -517,7 +517,7 @@
   {
     "source_url": "https://illinoisbhg.com/obsessive-compulsive-disorder",
     "output": "obsessive-compulsive-disorder/index.html",
-    "bytes": 88478
+    "bytes": 19085
   },
   {
     "source_url": "https://illinoisbhg.com/online-therapy",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 22537
+    "bytes": 22700
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1461,6 +1461,12 @@
     "source_url": "https://illinoisbhg.com/pregnancy-loss-counseling-oak-brook-il",
     "output": "pregnancy-loss-counseling-oak-brook-il/index.html",
     "bytes": 18947,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/asking-about-erp-for-ocd-chicago-il",
+    "output": "asking-about-erp-for-ocd-chicago-il/index.html",
+    "bytes": 19014,
     "added_in_redesign": true
   }
 ]

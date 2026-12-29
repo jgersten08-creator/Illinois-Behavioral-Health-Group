@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'asking-about-erp-for-ocd-chicago-il',
   'pregnancy-loss-counseling-oak-brook-il',
   'parent-coaching-northfield-il',
   'therapy-after-autism-diagnosis-skokie-il',
