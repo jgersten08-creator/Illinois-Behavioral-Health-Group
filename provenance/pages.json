@@ -132,7 +132,7 @@
   {
     "source_url": "https://illinoisbhg.com/blog",
     "output": "blog/index.html",
-    "bytes": 25383
+    "bytes": 28209
   },
   {
     "source_url": "https://illinoisbhg.com/building-resilience-in-difficult-times",
@@ -587,7 +587,7 @@
   {
     "source_url": "https://illinoisbhg.com/social-anxiety-disorder-counseling",
     "output": "social-anxiety-disorder-counseling/index.html",
-    "bytes": 88641
+    "bytes": 18449
   },
   {
     "source_url": "https://illinoisbhg.com/staff/abena-w-berry-psyd",
@@ -1419,5 +1419,12 @@
     "output": "reading-help-skokie-il/index.html",
     "bytes": 19167,
     "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/why-do-i-replay-conversations",
+    "output": "why-do-i-replay-conversations/index.html",
+    "bytes": 18208,
+    "added_in_redesign": true,
+    "launch_hold": true
   }
 ]

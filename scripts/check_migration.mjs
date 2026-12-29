@@ -41,7 +41,7 @@ for (const slug of landingPages) {
   assert.ok(sitemap.includes('<loc>https://illinoisbhg.com/' + slug + '</loc>'), slug);
 }
 // Keep each draft article out of the launch sitemap until editorial review.
-for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later']) {
+for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later', 'why-do-i-replay-conversations']) {
   const page = records.find(entry => entry.output === slug + '/index.html');
   assert.equal(page?.added_in_redesign, true);
   assert.equal(page.launch_hold, true);
