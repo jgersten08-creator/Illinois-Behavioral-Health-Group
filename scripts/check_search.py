@@ -101,6 +101,12 @@ def check(folder,mode):
                 assert doc.xpath('//main//a[@href="/appointment-request/#new-patient-request"]')
                 assert post['image']==cover==origin+one(doc,'//main//figure/img/@src')
                 assert row[0].xpath('.//img/@src')==[urlsplit(cover).path]
+                # Require the shared photo frame and its matching background on both views.
+                intro=doc.xpath(f'//main//div[{has_class("story-intro")}]')
+                assert len(intro)==1,rel
+                for frame in (row[0],intro[0]):
+                    assert 'blog-feature' in frame.get('class','').split() and frame.get('data-scene'),rel
+                    assert f'--landscape:url({urlsplit(cover).path})' in frame.get('style','').replace(' ',''),rel
                 assert row[0].xpath('.//a[normalize-space(.)="Read More"]/@href')==[urlsplit(u).path]
                 stats['drafts']+=1
             else:
