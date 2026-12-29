@@ -532,7 +532,7 @@
   {
     "source_url": "https://illinoisbhg.com/parenting-coaching",
     "output": "parenting-coaching/index.html",
-    "bytes": 89971
+    "bytes": 20075
   },
   {
     "source_url": "https://illinoisbhg.com/physical-health-links",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 22016
+    "bytes": 22180
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1382,6 +1382,12 @@
     "source_url": "https://illinoisbhg.com/couples-counseling-oak-brook-il",
     "output": "couples-counseling-oak-brook-il/index.html",
     "bytes": 19215,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/parent-coaching-chicago-il",
+    "output": "parent-coaching-chicago-il/index.html",
+    "bytes": 18942,
     "added_in_redesign": true
   }
 ]
