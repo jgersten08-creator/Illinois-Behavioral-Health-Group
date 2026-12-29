@@ -227,7 +227,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-therapist-skokie-il",
     "output": "couples-therapist-skokie-il/index.html",
-    "bytes": 86612
+    "bytes": 18723
   },
   {
     "source_url": "https://illinoisbhg.com/couples-therapy-skokie-il",
@@ -417,7 +417,7 @@
   {
     "source_url": "https://illinoisbhg.com/informacion-en-espanol",
     "output": "informacion-en-espanol/index.html",
-    "bytes": 91415
+    "bytes": 18098
   },
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 22522
+    "bytes": 22703
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1467,6 +1467,12 @@
     "source_url": "https://illinoisbhg.com/asking-about-erp-for-ocd-chicago-il",
     "output": "asking-about-erp-for-ocd-chicago-il/index.html",
     "bytes": 19014,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/spanish-english-couples-counseling-skokie-il",
+    "output": "spanish-english-couples-counseling-skokie-il/index.html",
+    "bytes": 19077,
     "added_in_redesign": true
   }
 ]
