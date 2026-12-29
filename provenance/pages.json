@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 88689
+    "bytes": 21432
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 90579
+    "bytes": 22032
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1364,6 +1364,12 @@
     "source_url": "https://illinoisbhg.com/family-therapy-chicago-il",
     "output": "family-therapy-chicago-il/index.html",
     "bytes": 19000,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/grief-counseling-skokie-il",
+    "output": "grief-counseling-skokie-il/index.html",
+    "bytes": 19001,
     "added_in_redesign": true
   }
 ]
