@@ -5,9 +5,9 @@ This is a review build. Keep the published review at its current address with in
 ## What changed
 
 - Each of the 254 captured pages has a distinct title and description. Pages identify the practice, locations, services, articles and staff separately. Article dates come from the published text. Only a named byline receives a personal author credit.
-- The 102 service and local pages in the manifest offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
+- The 103 service and local pages in the manifest offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
 - The original 254 addresses, including 51 filtered or paginated blog addresses, have been tested against the local route map. The static review uses JavaScript for query-based archives. This does not prove production HTTP routing. Preserve and test these URLs on the intended host with JavaScript disabled before cutover.
-- The proposed sitemap contains 235 primary URLs, including the provider referral page and thirty-three new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
+- The proposed sitemap contains 236 primary URLs, including the provider referral page and thirty-four new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
 
 ### Intake and provider referrals
 
@@ -17,7 +17,7 @@ The live sitemap index listed 203 distinct URLs across its four child sitemaps. 
 
 ### Local services and patient questions
 
-The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 217 structured breadcrumb trails in the manifest. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and six insurance questions are readable without JavaScript.
+The shared menu offers both testing offices and sends general anxiety and depression questions to the main service pages. Seven therapy pages link to local options. Visible parent links and headings support 218 structured breadcrumb trails in the manifest. Ten ADHD articles now link to the assessment choices. The 24 patient FAQs and six insurance questions are readable without JavaScript.
 
 The [NPI Registry](https://npiregistry.cms.hhs.gov/provider-view/1881392678) identifies Illinois Behavioral Health Group, P.C. as the organization associated with 1881392678. The insurance page identifies this as a group number. The individual clinician and office entries do not use it as a personal identifier. [Healthgrades](https://www.healthgrades.com/group-directory/il-illinois/skokie/illinois-behavioral-health-group-u3jwmq8) lists matching street addresses and suites for all four offices. Confirm the correct Skokie fax and whether separate fax lines serve different purposes. The website gives (847) 972-6215 and the registry lists (773) 347-2656. Confirm participation in Blue High Performance and the start date for Prime Healthcare HMO site 492 before launch.
 
@@ -68,10 +68,11 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 - [Therapy for new dads in Ravenswood](https://llinois-behavioral-health-group.vercel.app/therapy-for-new-dads-chicago-il) helps fathers request individual therapy and find peer support.
 - [Math anxiety in Skokie](https://llinois-behavioral-health-group.vercel.app/math-anxiety-skokie-il) helps parents compare classroom practice with a timed quiz before asking about therapy or a learning evaluation.
 - [Hearing access for therapy in Northfield](https://llinois-behavioral-health-group.vercel.app/hearing-access-therapy-northfield-il) covers relay calls, visual check-in and communication support in person or by video.
+- [Couples counseling for fertility decisions in Oak Brook](https://llinois-behavioral-health-group.vercel.app/couples-counseling-fertility-decisions-oak-brook-il) separates questions for a fertility clinic from a couple’s conversation about pausing treatment.
 - [Caregiver counseling in Northfield](https://llinois-behavioral-health-group.vercel.app/caregiver-counseling-northfield-il) distinguishes individual therapy from respite care and helps caregivers plan the trip.
 - [Grief counseling in Skokie](https://llinois-behavioral-health-group.vercel.app/grief-counseling-skokie-il) helps adults compare clinician profiles and plan an individual visit after a partner dies.
 
-All thirty-three are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the eleven additional landing pages.
+All thirty-four are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the eleven additional landing pages.
 
 ### Held articles
 

@@ -212,7 +212,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
     "output": "couples-counseling/index.html",
-    "bytes": 21386
+    "bytes": 21567
   },
   {
     "source_url": "https://illinoisbhg.com/couples-how-to-regulate-yourself-during-difficult-conversations",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 25821
+    "bytes": 26002
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1527,6 +1527,12 @@
     "source_url": "https://illinoisbhg.com/hearing-access-therapy-northfield-il",
     "output": "hearing-access-therapy-northfield-il/index.html",
     "bytes": 18898,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-fertility-decisions-oak-brook-il",
+    "output": "couples-counseling-fertility-decisions-oak-brook-il/index.html",
+    "bytes": 19038,
     "added_in_redesign": true
   }
 ]
