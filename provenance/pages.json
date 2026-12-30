@@ -892,7 +892,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
     "output": "therapy-for-anxiety-in-skokie-il/index.html",
-    "bytes": 92472
+    "bytes": 19769
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 22854
+    "bytes": 22988
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 20765,
+    "bytes": 20907,
     "added_in_redesign": true
   },
   {
@@ -1515,6 +1515,12 @@
     "source_url": "https://illinoisbhg.com/therapy-for-new-dads-chicago-il",
     "output": "therapy-for-new-dads-chicago-il/index.html",
     "bytes": 18830,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/math-anxiety-skokie-il",
+    "output": "math-anxiety-skokie-il/index.html",
+    "bytes": 18671,
     "added_in_redesign": true
   }
 ]
