@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 89969
+    "bytes": 18830
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 25497
+    "bytes": 25662
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 20619,
+    "bytes": 20765,
     "added_in_redesign": true
   },
   {
@@ -1479,6 +1479,12 @@
     "source_url": "https://illinoisbhg.com/empty-nest-counseling-northfield-il",
     "output": "empty-nest-counseling-northfield-il/index.html",
     "bytes": 18908,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/act-accommodations-adhd-testing-oak-brook-il",
+    "output": "act-accommodations-adhd-testing-oak-brook-il/index.html",
+    "bytes": 19335,
     "added_in_redesign": true
   }
 ]
