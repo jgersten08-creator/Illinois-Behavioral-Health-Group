@@ -102,7 +102,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-evaluation-skokie",
     "output": "autism-evaluation-skokie/index.html",
-    "bytes": 90351
+    "bytes": 20350
   },
   {
     "source_url": "https://illinoisbhg.com/autism-testing-chicago-il",
@@ -112,7 +112,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-testing-skokie-il",
     "output": "autism-testing-skokie-il/index.html",
-    "bytes": 20098
+    "bytes": 20261
   },
   {
     "source_url": "https://illinoisbhg.com/benefits-of-therapy-dogs",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 22703
+    "bytes": 22854
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1491,6 +1491,12 @@
     "source_url": "https://illinoisbhg.com/out-of-network-therapy-costs-chicago",
     "output": "out-of-network-therapy-costs-chicago/index.html",
     "bytes": 18966,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-testing-work-accommodations-skokie-il",
+    "output": "autism-testing-work-accommodations-skokie-il/index.html",
+    "bytes": 19129,
     "added_in_redesign": true
   }
 ]
