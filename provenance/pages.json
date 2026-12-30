@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 18830
+    "bytes": 19500
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 20824
+    "bytes": 20994
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -452,7 +452,7 @@
   {
     "source_url": "https://illinoisbhg.com/life-transitions",
     "output": "life-transitions/index.html",
-    "bytes": 19771
+    "bytes": 19907
   },
   {
     "source_url": "https://illinoisbhg.com/locations",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 22851
+    "bytes": 22999
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1509,6 +1509,12 @@
     "source_url": "https://illinoisbhg.com/therapy-after-job-loss-northfield-il",
     "output": "therapy-after-job-loss-northfield-il/index.html",
     "bytes": 18991,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-for-new-dads-chicago-il",
+    "output": "therapy-for-new-dads-chicago-il/index.html",
+    "bytes": 18830,
     "added_in_redesign": true
   }
 ]
