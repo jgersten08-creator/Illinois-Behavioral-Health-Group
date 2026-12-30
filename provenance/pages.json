@@ -407,7 +407,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
     "output": "individual-therapy-skokie-il/index.html",
-    "bytes": 18920
+    "bytes": 19065
   },
   {
     "source_url": "https://illinoisbhg.com/infidelity-recovery-steps-for-moving-on-together",
@@ -892,7 +892,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
     "output": "therapy-for-anxiety-in-skokie-il/index.html",
-    "bytes": 19769
+    "bytes": 19929
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 23261
+    "bytes": 23406
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1612,6 +1612,12 @@
     "source_url": "https://illinoisbhg.com/school-routines-two-homes-chicago-il",
     "output": "school-routines-two-homes-chicago-il/index.html",
     "bytes": 18662,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/college-anxiety-counseling-skokie-il",
+    "output": "college-anxiety-counseling-skokie-il/index.html",
+    "bytes": 18754,
     "added_in_redesign": true
   }
 ]
