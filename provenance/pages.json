@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 20783
+    "bytes": 20969
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 22152
+    "bytes": 22313
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25483
+    "bytes": 25634
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1594,6 +1594,12 @@
     "source_url": "https://illinoisbhg.com/adult-reading-help-skokie-il",
     "output": "adult-reading-help-skokie-il/index.html",
     "bytes": 18645,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adult-child-moving-home-northfield-il",
+    "output": "adult-child-moving-home-northfield-il/index.html",
+    "bytes": 18778,
     "added_in_redesign": true
   }
 ]
