@@ -532,7 +532,7 @@
   {
     "source_url": "https://illinoisbhg.com/parenting-coaching",
     "output": "parenting-coaching/index.html",
-    "bytes": 20197
+    "bytes": 20336
   },
   {
     "source_url": "https://illinoisbhg.com/physical-health-links",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25326
+    "bytes": 25483
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1454,7 +1454,7 @@
   {
     "source_url": "https://illinoisbhg.com/parent-coaching-northfield-il",
     "output": "parent-coaching-northfield-il/index.html",
-    "bytes": 18691,
+    "bytes": 18853,
     "added_in_redesign": true
   },
   {
@@ -1563,6 +1563,12 @@
     "source_url": "https://illinoisbhg.com/after-an-online-adhd-screening-skokie-il",
     "output": "after-an-online-adhd-screening-skokie-il/index.html",
     "bytes": 18885,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/school-avoidance-after-bullying-northfield-il",
+    "output": "school-avoidance-after-bullying-northfield-il/index.html",
+    "bytes": 19069,
     "added_in_redesign": true
   }
 ]
