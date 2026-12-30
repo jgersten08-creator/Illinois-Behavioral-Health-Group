@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 21687
+    "bytes": 21851
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 32744
+    "bytes": 32922
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25164
+    "bytes": 25326
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1539,6 +1539,12 @@
     "source_url": "https://illinoisbhg.com/therapy-after-eap-chicago",
     "output": "therapy-after-eap-chicago/index.html",
     "bytes": 18861,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-on-a-parents-insurance-northfield-il",
+    "output": "therapy-on-a-parents-insurance-northfield-il/index.html",
+    "bytes": 18975,
     "added_in_redesign": true
   }
 ]
