@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'after-preschool-screening-oak-brook-il',
   'therapy-on-a-parents-insurance-northfield-il',
   'therapy-after-eap-chicago',
   'couples-counseling-fertility-decisions-oak-brook-il',
