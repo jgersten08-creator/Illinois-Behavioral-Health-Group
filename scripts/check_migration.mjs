@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'therapy-after-job-loss-northfield-il',
   'driving-anxiety-after-a-crash-oak-brook-il',
   'autism-testing-work-accommodations-skokie-il',
   'out-of-network-therapy-costs-chicago',

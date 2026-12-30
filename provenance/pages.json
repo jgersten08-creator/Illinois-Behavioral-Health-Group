@@ -307,7 +307,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
     "output": "family-therapy-services-in-skokie-il/index.html",
-    "bytes": 86713
+    "bytes": 19800
   },
   {
     "source_url": "https://illinoisbhg.com/faqs",
@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 20253
+    "bytes": 20824
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -452,7 +452,7 @@
   {
     "source_url": "https://illinoisbhg.com/life-transitions",
     "output": "life-transitions/index.html",
-    "bytes": 19638
+    "bytes": 19771
   },
   {
     "source_url": "https://illinoisbhg.com/locations",
@@ -922,7 +922,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-self-esteem",
     "output": "therapy-for-self-esteem/index.html",
-    "bytes": 89709
+    "bytes": 18876
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-teens",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 24831
+    "bytes": 25001
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1503,6 +1503,12 @@
     "source_url": "https://illinoisbhg.com/driving-anxiety-after-a-crash-oak-brook-il",
     "output": "driving-anxiety-after-a-crash-oak-brook-il/index.html",
     "bytes": 18906,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-job-loss-northfield-il",
+    "output": "therapy-after-job-loss-northfield-il/index.html",
+    "bytes": 18991,
     "added_in_redesign": true
   }
 ]
