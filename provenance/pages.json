@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 21535
+    "bytes": 21687
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25001
+    "bytes": 25164
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1521,6 +1521,12 @@
     "source_url": "https://illinoisbhg.com/math-anxiety-skokie-il",
     "output": "math-anxiety-skokie-il/index.html",
     "bytes": 18671,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/hearing-access-therapy-northfield-il",
+    "output": "hearing-access-therapy-northfield-il/index.html",
+    "bytes": 18898,
     "added_in_redesign": true
   }
 ]
