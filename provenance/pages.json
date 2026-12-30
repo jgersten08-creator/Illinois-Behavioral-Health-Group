@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 21851
+    "bytes": 21995
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 23133
+    "bytes": 23274
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 18199,
+    "bytes": 18360,
     "added_in_redesign": true
   },
   {
@@ -1551,6 +1551,12 @@
     "source_url": "https://illinoisbhg.com/after-preschool-screening-oak-brook-il",
     "output": "after-preschool-screening-oak-brook-il/index.html",
     "bytes": 18931,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-iop-chicago",
+    "output": "therapy-after-iop-chicago/index.html",
+    "bytes": 18752,
     "added_in_redesign": true
   }
 ]
