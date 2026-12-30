@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'after-child-adhd-diagnosis-oak-brook-il',
   'counseling-after-giving-up-driving-northfield-il',
   'college-anxiety-counseling-skokie-il',
   'school-routines-two-homes-chicago-il',
