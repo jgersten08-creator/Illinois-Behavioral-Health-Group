@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 20994
+    "bytes": 21141
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 32586
+    "bytes": 32744
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 22999
+    "bytes": 23133
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1533,6 +1533,12 @@
     "source_url": "https://illinoisbhg.com/couples-counseling-fertility-decisions-oak-brook-il",
     "output": "couples-counseling-fertility-decisions-oak-brook-il/index.html",
     "bytes": 19038,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-eap-chicago",
+    "output": "therapy-after-eap-chicago/index.html",
+    "bytes": 18861,
     "added_in_redesign": true
   }
 ]
