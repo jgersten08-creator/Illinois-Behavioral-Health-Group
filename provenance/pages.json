@@ -82,7 +82,7 @@
   {
     "source_url": "https://illinoisbhg.com/assessments",
     "output": "assessments/index.html",
-    "bytes": 21973
+    "bytes": 22155
   },
   {
     "source_url": "https://illinoisbhg.com/at-home-family-physical-fitness-ideas-during-covid-19-and-beyond",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 26333
+    "bytes": 26503
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 21079,
+    "bytes": 21250,
     "added_in_redesign": true
   },
   {
@@ -1600,6 +1600,12 @@
     "source_url": "https://illinoisbhg.com/adult-child-moving-home-northfield-il",
     "output": "adult-child-moving-home-northfield-il/index.html",
     "bytes": 18778,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/explaining-testing-results-to-children-oak-brook-il",
+    "output": "explaining-testing-results-to-children-oak-brook-il/index.html",
+    "bytes": 18840,
     "added_in_redesign": true
   }
 ]

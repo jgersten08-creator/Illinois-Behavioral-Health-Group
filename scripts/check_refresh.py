@@ -39,10 +39,11 @@ for path,doc in docs.items():
 assert len(docs['/appointment-request'].xpath('//main//a[contains(@href,"/prospectivepatient/")]'))==1
 intake = docs['/appointment-request']
 assert intake.xpath('//*[@id="intake-options"]/section[1][@id="new-patient-request"]//a[contains(@href,"/prospectivepatient/")]')
-for path in ('/assessments','/autism-testing-work-accommodations-skokie-il','/act-accommodations-adhd-testing-oak-brook-il','/learning-disability-testing','/changing-testing-offices-oak-brook-il','/reading-help-skokie-il','/adhd-testing-skokie-il','/adhd-testing-oak-brook-il','/autism-testing-skokie-il','/austism-testin-oak-brook-il'):
+for path in ('/explaining-testing-results-to-children-oak-brook-il','/assessments','/autism-testing-work-accommodations-skokie-il','/act-accommodations-adhd-testing-oak-brook-il','/learning-disability-testing','/changing-testing-offices-oak-brook-il','/reading-help-skokie-il','/adhd-testing-skokie-il','/adhd-testing-oak-brook-il','/autism-testing-skokie-il','/austism-testin-oak-brook-il'):
     assert docs[path].xpath('//main//a[@href="/appointment-request/#new-patient-request" and normalize-space(.)="Request a Testing Appointment"]'),path
 # Check both directions so each landing page is reachable from the appropriate service and office.
 for path, sources in {
+    '/explaining-testing-results-to-children-oak-brook-il': ('/therapy-oak-brook-il', '/assessments', '/learning-disability-testing'),
     '/adult-child-moving-home-northfield-il': ('/therapy-northfield-il', '/family-therapy', '/individual-therapy'),
     '/adult-reading-help-skokie-il': ('/therapy-skokie-il', '/learning-disability-testing', '/psychological-testing-therapy-in-skokie-il'),
     '/child-grief-counseling-chicago-il': ('/therapy-chicago-il', '/grief-bereavement-counseling', '/play-therapy', '/child-adolescent-therapy'),
@@ -161,8 +162,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==113
-assert counter['service headers']==114 and counter['service navigation links']==113
+assert counter['service and location pages']==114
+assert counter['service headers']==115 and counter['service navigation links']==114
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
