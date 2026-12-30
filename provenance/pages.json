@@ -532,7 +532,7 @@
   {
     "source_url": "https://illinoisbhg.com/parenting-coaching",
     "output": "parenting-coaching/index.html",
-    "bytes": 20336
+    "bytes": 20502
   },
   {
     "source_url": "https://illinoisbhg.com/physical-health-links",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 23436
+    "bytes": 23604
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1387,7 +1387,7 @@
   {
     "source_url": "https://illinoisbhg.com/parent-coaching-chicago-il",
     "output": "parent-coaching-chicago-il/index.html",
-    "bytes": 18942,
+    "bytes": 19098,
     "added_in_redesign": true
   },
   {
@@ -1606,6 +1606,12 @@
     "source_url": "https://illinoisbhg.com/explaining-testing-results-to-children-oak-brook-il",
     "output": "explaining-testing-results-to-children-oak-brook-il/index.html",
     "bytes": 18840,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/school-routines-two-homes-chicago-il",
+    "output": "school-routines-two-homes-chicago-il/index.html",
+    "bytes": 18662,
     "added_in_redesign": true
   }
 ]
