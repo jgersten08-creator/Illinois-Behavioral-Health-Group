@@ -452,7 +452,7 @@
   {
     "source_url": "https://illinoisbhg.com/life-transitions",
     "output": "life-transitions/index.html",
-    "bytes": 20108
+    "bytes": 20290
   },
   {
     "source_url": "https://illinoisbhg.com/locations",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25634
+    "bytes": 25802
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1399,7 +1399,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-after-retirement-northfield-il",
     "output": "therapy-after-retirement-northfield-il/index.html",
-    "bytes": 19145,
+    "bytes": 19316,
     "added_in_redesign": true
   },
   {
@@ -1618,6 +1618,12 @@
     "source_url": "https://illinoisbhg.com/college-anxiety-counseling-skokie-il",
     "output": "college-anxiety-counseling-skokie-il/index.html",
     "bytes": 18754,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-giving-up-driving-northfield-il",
+    "output": "counseling-after-giving-up-driving-northfield-il/index.html",
+    "bytes": 18878,
     "added_in_redesign": true
   }
 ]
