@@ -42,7 +42,7 @@
   {
     "source_url": "https://illinoisbhg.com/add-adhd-counseling",
     "output": "add-adhd-counseling/index.html",
-    "bytes": 20632
+    "bytes": 20783
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-chicago-il",
@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 19500
+    "bytes": 19683
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 26503
+    "bytes": 26658
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1624,6 +1624,12 @@
     "source_url": "https://illinoisbhg.com/counseling-after-giving-up-driving-northfield-il",
     "output": "counseling-after-giving-up-driving-northfield-il/index.html",
     "bytes": 18878,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/after-child-adhd-diagnosis-oak-brook-il",
+    "output": "after-child-adhd-diagnosis-oak-brook-il/index.html",
+    "bytes": 18837,
     "added_in_redesign": true
   }
 ]
