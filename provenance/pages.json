@@ -132,7 +132,7 @@
   {
     "source_url": "https://illinoisbhg.com/blog",
     "output": "blog/index.html",
-    "bytes": 28209
+    "bytes": 29432
   },
   {
     "source_url": "https://illinoisbhg.com/building-resilience-in-difficult-times",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 21995
+    "bytes": 22152
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -452,7 +452,7 @@
   {
     "source_url": "https://illinoisbhg.com/life-transitions",
     "output": "life-transitions/index.html",
-    "bytes": 19907
+    "bytes": 20108
   },
   {
     "source_url": "https://illinoisbhg.com/locations",
@@ -522,7 +522,7 @@
   {
     "source_url": "https://illinoisbhg.com/online-therapy",
     "output": "online-therapy/index.html",
-    "bytes": 95180
+    "bytes": 17962
   },
   {
     "source_url": "https://illinoisbhg.com/parenting-a-child-with-add-adhd-a-therapists-guide-to-support-and-strategies",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 26159
+    "bytes": 26333
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1569,6 +1569,19 @@
     "source_url": "https://illinoisbhg.com/school-avoidance-after-bullying-northfield-il",
     "output": "school-avoidance-after-bullying-northfield-il/index.html",
     "bytes": 19069,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/online-therapy-without-privacy-at-home",
+    "output": "online-therapy-without-privacy-at-home/index.html",
+    "bytes": 18048,
+    "added_in_redesign": true,
+    "launch_hold": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/returning-to-work-after-cancer-oak-brook-il",
+    "output": "returning-to-work-after-cancer-oak-brook-il/index.html",
+    "bytes": 19026,
     "added_in_redesign": true
   }
 ]
