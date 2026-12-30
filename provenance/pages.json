@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 89087
+    "bytes": 19953
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 32129
+    "bytes": 32586
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -932,12 +932,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 24681
+    "bytes": 24831
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 25662
+    "bytes": 25821
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1278,7 +1278,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-oak-brook-il",
     "output": "therapy-for-anxiety-oak-brook-il/index.html",
-    "bytes": 18348,
+    "bytes": 18894,
     "added_in_redesign": true
   },
   {
@@ -1497,6 +1497,12 @@
     "source_url": "https://illinoisbhg.com/autism-testing-work-accommodations-skokie-il",
     "output": "autism-testing-work-accommodations-skokie-il/index.html",
     "bytes": 19129,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/driving-anxiety-after-a-crash-oak-brook-il",
+    "output": "driving-anxiety-after-a-crash-oak-brook-il/index.html",
+    "bytes": 18906,
     "added_in_redesign": true
   }
 ]
