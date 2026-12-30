@@ -7,7 +7,7 @@ This is a review build. Keep the published review at its current address with in
 - Each of the 254 captured pages has a distinct title and description. Pages identify the practice, locations, services, articles and staff separately. Article dates come from the published text. Only a named byline receives a personal author credit.
 - The 110 service and local pages in the manifest offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
 - The original 254 addresses, including 51 filtered or paginated blog addresses, have been tested against the local route map. The static review uses JavaScript for query-based archives. This does not prove production HTTP routing. Preserve and test these URLs on the intended host with JavaScript disabled before cutover.
-- The proposed sitemap contains 247 primary URLs, including the provider referral page and forty-five new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
+- The proposed sitemap contains 248 primary URLs, including the provider referral page and forty-six new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
 
 ### Intake and provider referrals
 
@@ -71,6 +71,7 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 - [Couples counseling for fertility decisions in Oak Brook](https://llinois-behavioral-health-group.vercel.app/couples-counseling-fertility-decisions-oak-brook-il) separates questions for a fertility clinic from a couple’s conversation about pausing treatment.
 - [Therapy after EAP sessions end in Chicago](https://llinois-behavioral-health-group.vercel.app/therapy-after-eap-chicago) helps patients check whether they can keep their therapist and how the next appointment would be billed.
 - [Therapy on a parent’s insurance in Northfield](https://llinois-behavioral-health-group.vercel.app/therapy-on-a-parents-insurance-northfield-il) helps adults ask about claim notices and private reminders before booking.
+- [School routines across two homes in Chicago](https://llinois-behavioral-health-group.vercel.app/school-routines-two-homes-chicago-il) shows a handoff before a school project is due and links to CPS Aspen. Intake confirms who can attend and what consent is needed.
 - [Explaining testing results to a child in Oak Brook](https://llinois-behavioral-health-group.vercel.app/explaining-testing-results-to-children-oak-brook-il) gives parents an example to check with the evaluator and a way to discuss one classroom change. Confirm attendance with the evaluator.
 - [When an adult child moves back home in Northfield](https://llinois-behavioral-health-group.vercel.app/adult-child-moving-home-northfield-il) compares individual and family visits and gives an example of planning shared meals.
 - [Adult reading help in Skokie](https://llinois-behavioral-health-group.vercel.app/adult-reading-help-skokie-il) separates free tutoring from an inquiry about testing. Confirm age and scope before describing any adult reading evaluation as available.
@@ -83,7 +84,7 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 - [Caregiver counseling in Northfield](https://llinois-behavioral-health-group.vercel.app/caregiver-counseling-northfield-il) distinguishes individual therapy from respite care and helps caregivers plan the trip.
 - [Grief counseling in Skokie](https://llinois-behavioral-health-group.vercel.app/grief-counseling-skokie-il) helps adults compare clinician profiles and plan an individual visit after a partner dies.
 
-All forty-five are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the eleven additional landing pages.
+All forty-six are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the eleven additional landing pages.
 
 ### Held articles
 
