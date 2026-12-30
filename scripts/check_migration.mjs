@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'couples-counseling-fertility-decisions-oak-brook-il',
   'hearing-access-therapy-northfield-il',
   'math-anxiety-skokie-il',
   'therapy-for-new-dads-chicago-il',
