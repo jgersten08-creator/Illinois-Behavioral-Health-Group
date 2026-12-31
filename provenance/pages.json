@@ -57,12 +57,12 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 19832
+    "bytes": 20782
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 20834
+    "bytes": 20945
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -567,7 +567,7 @@
   {
     "source_url": "https://illinoisbhg.com/psychological-testing-therapy-in-skokie-il",
     "output": "psychological-testing-therapy-in-skokie-il/index.html",
-    "bytes": 19609
+    "bytes": 19791
   },
   {
     "source_url": "https://illinoisbhg.com/ptsd",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 24103
+    "bytes": 24284
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1357,7 +1357,7 @@
   {
     "source_url": "https://illinoisbhg.com/postpartum-counseling-chicago-il",
     "output": "postpartum-counseling-chicago-il/index.html",
-    "bytes": 18882,
+    "bytes": 19358,
     "added_in_redesign": true
   },
   {
@@ -1734,5 +1734,11 @@
     "bytes": 17943,
     "added_in_redesign": true,
     "launch_hold": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/turning-18-during-adhd-testing-skokie-il",
+    "output": "turning-18-during-adhd-testing-skokie-il/index.html",
+    "bytes": 18751,
+    "added_in_redesign": true
   }
 ]
