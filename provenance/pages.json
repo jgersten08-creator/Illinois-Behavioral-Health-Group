@@ -197,7 +197,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-anxiety",
     "output": "counseling-for-anxiety/index.html",
-    "bytes": 88690
+    "bytes": 18953
   },
   {
     "source_url": "https://illinoisbhg.com/counseling-for-new-mothers",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 27109
+    "bytes": 27268
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1278,7 +1278,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-oak-brook-il",
     "output": "therapy-for-anxiety-oak-brook-il/index.html",
-    "bytes": 18894,
+    "bytes": 19037,
     "added_in_redesign": true
   },
   {
@@ -1708,6 +1708,12 @@
     "source_url": "https://illinoisbhg.com/mealtime-conflict-parent-coaching-northfield-il",
     "output": "mealtime-conflict-parent-coaching-northfield-il/index.html",
     "bytes": 18809,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/school-morning-stomachaches-oak-brook-il",
+    "output": "school-morning-stomachaches-oak-brook-il/index.html",
+    "bytes": 19178,
     "added_in_redesign": true
   }
 ]
