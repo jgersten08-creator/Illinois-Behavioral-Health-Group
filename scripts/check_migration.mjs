@@ -12,6 +12,7 @@ let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
   'adhd-support-apprentices-skokie-il',
+  'mealtime-conflict-parent-coaching-northfield-il',
   'grandparents-raising-grandchildren-chicago-il',
   'autism-testing-job-search-oak-brook-il',
   'illinois-bar-exam-adhd-testing-skokie-il',
