@@ -452,7 +452,7 @@
   {
     "source_url": "https://illinoisbhg.com/life-transitions",
     "output": "life-transitions/index.html",
-    "bytes": 20290
+    "bytes": 20460
   },
   {
     "source_url": "https://illinoisbhg.com/locations",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25802
+    "bytes": 25959
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 19028,
+    "bytes": 19206,
     "added_in_redesign": true
   },
   {
@@ -1642,6 +1642,12 @@
     "source_url": "https://illinoisbhg.com/pet-loss-support-skokie-il",
     "output": "pet-loss-support-skokie-il/index.html",
     "bytes": 18520,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/parent-moving-to-assisted-living-northfield-il",
+    "output": "parent-moving-to-assisted-living-northfield-il/index.html",
+    "bytes": 18798,
     "added_in_redesign": true
   }
 ]
