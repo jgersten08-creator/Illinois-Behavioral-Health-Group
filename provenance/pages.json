@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 20977
+    "bytes": 21145
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -897,7 +897,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
     "output": "therapy-for-anxiety-northfield-il/index.html",
-    "bytes": 87100
+    "bytes": 19904
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression",
@@ -932,12 +932,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 26438
+    "bytes": 26576
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 27268
+    "bytes": 27418
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1739,6 +1739,18 @@
     "source_url": "https://illinoisbhg.com/turning-18-during-adhd-testing-skokie-il",
     "output": "turning-18-during-adhd-testing-skokie-il/index.html",
     "bytes": 18751,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/fear-of-falling-northfield-il",
+    "output": "fear-of-falling-northfield-il/index.html",
+    "bytes": 18691,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-records-college-of-dupage-oak-brook-il",
+    "output": "autism-records-college-of-dupage-oak-brook-il/index.html",
+    "bytes": 18848,
     "added_in_redesign": true
   }
 ]
