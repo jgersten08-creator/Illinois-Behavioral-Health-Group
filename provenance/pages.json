@@ -397,12 +397,12 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 21141
+    "bytes": 21320
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 22313
+    "bytes": 22458
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 23604
+    "bytes": 23736
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1630,6 +1630,12 @@
     "source_url": "https://illinoisbhg.com/after-child-adhd-diagnosis-oak-brook-il",
     "output": "after-child-adhd-diagnosis-oak-brook-il/index.html",
     "bytes": 18837,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-night-shift-workers-chicago-il",
+    "output": "therapy-night-shift-workers-chicago-il/index.html",
+    "bytes": 18817,
     "added_in_redesign": true
   }
 ]
