@@ -190,9 +190,9 @@ def check(folder,mode):
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
     assert stats['drafts']==expected_drafts
-    assert stats['breadcrumb trails']==247+expected_drafts and stats['ADHD article links']==10
-    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==132
-    assert stats['service headers']==133 and stats['service navigation links']==132
+    assert stats['breadcrumb trails']==248+expected_drafts and stats['ADHD article links']==10
+    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==133
+    assert stats['service headers']==134 and stats['service navigation links']==133
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
     assert ('Disallow: /' in (folder/'robots.txt').read_text())==preview
     assert ('noindex' in (folder/'_headers').read_text())==preview

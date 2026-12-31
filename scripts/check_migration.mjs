@@ -14,6 +14,7 @@ const landingPages = [
   'adhd-support-apprentices-skokie-il',
   'mealtime-conflict-parent-coaching-northfield-il',
   'school-morning-stomachaches-oak-brook-il',
+  'autism-testing-two-languages-skokie-il',
   'grandparents-raising-grandchildren-chicago-il',
   'autism-testing-job-search-oak-brook-il',
   'illinois-bar-exam-adhd-testing-skokie-il',
