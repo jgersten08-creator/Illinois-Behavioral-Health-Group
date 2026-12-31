@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'pet-loss-support-skokie-il',
   'therapy-night-shift-workers-chicago-il',
   'after-child-adhd-diagnosis-oak-brook-il',
   'counseling-after-giving-up-driving-northfield-il',
