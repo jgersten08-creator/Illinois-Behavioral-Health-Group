@@ -15,6 +15,7 @@ const landingPages = [
   'mealtime-conflict-parent-coaching-northfield-il',
   'school-morning-stomachaches-oak-brook-il',
   'autism-testing-two-languages-skokie-il',
+  'grief-and-practical-help-northfield-il',
   'grandparents-raising-grandchildren-chicago-il',
   'autism-testing-job-search-oak-brook-il',
   'illinois-bar-exam-adhd-testing-skokie-il',
@@ -89,7 +90,7 @@ for (const slug of landingPages) {
   assert.ok(sitemap.includes('<loc>https://illinoisbhg.com/' + slug + '</loc>'), slug);
 }
 // Keep each draft article out of the launch sitemap until editorial review.
-for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later', 'why-do-i-replay-conversations', 'online-therapy-without-privacy-at-home']) {
+for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later', 'why-do-i-replay-conversations', 'online-therapy-without-privacy-at-home', 'how-to-write-a-testing-referral-question']) {
   const page = records.find(entry => entry.output === slug + '/index.html');
   assert.equal(page?.added_in_redesign, true);
   assert.equal(page.launch_hold, true);

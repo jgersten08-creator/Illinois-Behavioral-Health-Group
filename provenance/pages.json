@@ -132,7 +132,7 @@
   {
     "source_url": "https://illinoisbhg.com/blog",
     "output": "blog/index.html",
-    "bytes": 29432
+    "bytes": 30632
   },
   {
     "source_url": "https://illinoisbhg.com/building-resilience-in-difficult-times",
@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 22055
+    "bytes": 22208
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -567,7 +567,7 @@
   {
     "source_url": "https://illinoisbhg.com/psychological-testing-therapy-in-skokie-il",
     "output": "psychological-testing-therapy-in-skokie-il/index.html",
-    "bytes": 19476
+    "bytes": 19609
   },
   {
     "source_url": "https://illinoisbhg.com/ptsd",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 26296
+    "bytes": 26438
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1721,5 +1721,18 @@
     "output": "autism-testing-two-languages-skokie-il/index.html",
     "bytes": 18789,
     "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/grief-and-practical-help-northfield-il",
+    "output": "grief-and-practical-help-northfield-il/index.html",
+    "bytes": 18632,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/how-to-write-a-testing-referral-question",
+    "output": "how-to-write-a-testing-referral-question/index.html",
+    "bytes": 17943,
+    "added_in_redesign": true,
+    "launch_hold": true
   }
 ]
