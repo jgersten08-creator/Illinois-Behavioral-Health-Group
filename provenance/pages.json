@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 33113
+    "bytes": 33310
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -892,7 +892,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
     "output": "therapy-for-anxiety-in-skokie-il/index.html",
-    "bytes": 19929
+    "bytes": 20524
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 25959
+    "bytes": 26143
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1666,6 +1666,12 @@
     "source_url": "https://illinoisbhg.com/autism-evaluation-aac-oak-brook-il",
     "output": "autism-evaluation-aac-oak-brook-il/index.html",
     "bytes": 18886,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapist-insurance-directory-northfield-il",
+    "output": "therapist-insurance-directory-northfield-il/index.html",
+    "bytes": 19052,
     "added_in_redesign": true
   }
 ]
