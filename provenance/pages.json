@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 20773
+    "bytes": 20977
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 26961
+    "bytes": 27109
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1684,6 +1684,12 @@
     "source_url": "https://illinoisbhg.com/illinois-bar-exam-adhd-testing-skokie-il",
     "output": "illinois-bar-exam-adhd-testing-skokie-il/index.html",
     "bytes": 18673,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-testing-job-search-oak-brook-il",
+    "output": "autism-testing-job-search-oak-brook-il/index.html",
+    "bytes": 18617,
     "added_in_redesign": true
   }
 ]
