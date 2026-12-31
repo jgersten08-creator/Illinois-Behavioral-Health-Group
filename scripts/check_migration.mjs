@@ -23,6 +23,8 @@ const landingPages = [
   'family-visits-after-moving-northfield-il',
   'adhd-testing-plan-year-oak-brook-il',
   'keeping-your-therapist-new-insurance-chicago-il',
+  'school-pickup-child-therapy-skokie-il',
+  'couples-counseling-downsizing-northfield-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',

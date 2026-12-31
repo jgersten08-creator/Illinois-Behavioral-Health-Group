@@ -872,7 +872,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapist-for-children-skokie-il",
     "output": "therapist-for-children-skokie-il/index.html",
-    "bytes": 90397
+    "bytes": 18525
   },
   {
     "source_url": "https://illinoisbhg.com/therapy",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 26740
+    "bytes": 26923
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 24621
+    "bytes": 24777
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1339,7 +1339,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling-northfield-il",
     "output": "couples-counseling-northfield-il/index.html",
-    "bytes": 19827,
+    "bytes": 19988,
     "added_in_redesign": true
   },
   {
@@ -1787,6 +1787,18 @@
     "source_url": "https://illinoisbhg.com/keeping-your-therapist-new-insurance-chicago-il",
     "output": "keeping-your-therapist-new-insurance-chicago-il/index.html",
     "bytes": 18675,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/school-pickup-child-therapy-skokie-il",
+    "output": "school-pickup-child-therapy-skokie-il/index.html",
+    "bytes": 18491,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-downsizing-northfield-il",
+    "output": "couples-counseling-downsizing-northfield-il/index.html",
+    "bytes": 18611,
     "added_in_redesign": true
   }
 ]
