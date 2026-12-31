@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 21918
+    "bytes": 22055
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -407,7 +407,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
     "output": "individual-therapy-skokie-il/index.html",
-    "bytes": 19065
+    "bytes": 19199
   },
   {
     "source_url": "https://illinoisbhg.com/infidelity-recovery-steps-for-moving-on-together",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 23406
+    "bytes": 23541
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1636,6 +1636,12 @@
     "source_url": "https://illinoisbhg.com/therapy-night-shift-workers-chicago-il",
     "output": "therapy-night-shift-workers-chicago-il/index.html",
     "bytes": 18817,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/pet-loss-support-skokie-il",
+    "output": "pet-loss-support-skokie-il/index.html",
+    "bytes": 18520,
     "added_in_redesign": true
   }
 ]
