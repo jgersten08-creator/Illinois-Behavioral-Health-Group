@@ -62,7 +62,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 20945
+    "bytes": 21137
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 21276
+    "bytes": 21463
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 26576
+    "bytes": 26740
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 24450
+    "bytes": 24621
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1278,7 +1278,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-oak-brook-il",
     "output": "therapy-for-anxiety-oak-brook-il/index.html",
-    "bytes": 19037,
+    "bytes": 19626,
     "added_in_redesign": true
   },
   {
@@ -1763,6 +1763,18 @@
     "source_url": "https://illinoisbhg.com/therapy-after-breakup-chicago-il",
     "output": "therapy-after-breakup-chicago-il/index.html",
     "bytes": 18472,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adhd-questionnaires-pediatrician-skokie-il",
+    "output": "adhd-questionnaires-pediatrician-skokie-il/index.html",
+    "bytes": 18758,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/family-visits-after-moving-northfield-il",
+    "output": "family-visits-after-moving-northfield-il/index.html",
+    "bytes": 18421,
     "added_in_redesign": true
   }
 ]

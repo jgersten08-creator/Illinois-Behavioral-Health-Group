@@ -19,6 +19,8 @@ const landingPages = [
   'turning-18-during-adhd-testing-skokie-il',
   'parent-coaching-repeated-questions-skokie-il',
   'therapy-after-breakup-chicago-il',
+  'adhd-questionnaires-pediatrician-skokie-il',
+  'family-visits-after-moving-northfield-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
