@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'adhd-testing-two-insurance-plans-oak-brook-il',
   'parent-moving-to-assisted-living-northfield-il',
   'pet-loss-support-skokie-il',
   'therapy-night-shift-workers-chicago-il',
