@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 21320
+    "bytes": 21738
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 23541
+    "bytes": 23667
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 21250,
+    "bytes": 21383,
     "added_in_redesign": true
   },
   {
@@ -1593,7 +1593,7 @@
   {
     "source_url": "https://illinoisbhg.com/adult-reading-help-skokie-il",
     "output": "adult-reading-help-skokie-il/index.html",
-    "bytes": 18645,
+    "bytes": 18807,
     "added_in_redesign": true
   },
   {
@@ -1654,6 +1654,12 @@
     "source_url": "https://illinoisbhg.com/adhd-testing-two-insurance-plans-oak-brook-il",
     "output": "adhd-testing-two-insurance-plans-oak-brook-il/index.html",
     "bytes": 18835,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/ged-accommodations-skokie-il",
+    "output": "ged-accommodations-skokie-il/index.html",
+    "bytes": 18836,
     "added_in_redesign": true
   }
 ]
