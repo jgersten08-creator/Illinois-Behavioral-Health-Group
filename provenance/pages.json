@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 20782
+    "bytes": 20944
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 33310
+    "bytes": 33472
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 24197
+    "bytes": 24365
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 27418
+    "bytes": 27580
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1775,6 +1775,18 @@
     "source_url": "https://illinoisbhg.com/family-visits-after-moving-northfield-il",
     "output": "family-visits-after-moving-northfield-il/index.html",
     "bytes": 18421,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adhd-testing-plan-year-oak-brook-il",
+    "output": "adhd-testing-plan-year-oak-brook-il/index.html",
+    "bytes": 18442,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/keeping-your-therapist-new-insurance-chicago-il",
+    "output": "keeping-your-therapist-new-insurance-chicago-il/index.html",
+    "bytes": 18675,
     "added_in_redesign": true
   }
 ]

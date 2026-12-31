@@ -21,6 +21,8 @@ const landingPages = [
   'therapy-after-breakup-chicago-il',
   'adhd-questionnaires-pediatrician-skokie-il',
   'family-visits-after-moving-northfield-il',
+  'adhd-testing-plan-year-oak-brook-il',
+  'keeping-your-therapist-new-insurance-chicago-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
