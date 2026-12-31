@@ -62,7 +62,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 21137
+    "bytes": 21317
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 24777
+    "bytes": 24917
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1805,6 +1805,12 @@
     "source_url": "https://illinoisbhg.com/grief-after-a-friend-dies-chicago-il",
     "output": "grief-after-a-friend-dies-chicago-il/index.html",
     "bytes": 18522,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/oakton-placement-adhd-skokie-il",
+    "output": "oakton-placement-adhd-skokie-il/index.html",
+    "bytes": 19144,
     "added_in_redesign": true
   }
 ]
