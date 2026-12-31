@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 20969
+    "bytes": 21099
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 23906
+    "bytes": 24045
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1363,7 +1363,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy-chicago-il",
     "output": "family-therapy-chicago-il/index.html",
-    "bytes": 19000,
+    "bytes": 19165,
     "added_in_redesign": true
   },
   {
@@ -1690,6 +1690,12 @@
     "source_url": "https://illinoisbhg.com/autism-testing-job-search-oak-brook-il",
     "output": "autism-testing-job-search-oak-brook-il/index.html",
     "bytes": 18617,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/grandparents-raising-grandchildren-chicago-il",
+    "output": "grandparents-raising-grandchildren-chicago-il/index.html",
+    "bytes": 18780,
     "added_in_redesign": true
   }
 ]
