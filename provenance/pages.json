@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 19683
+    "bytes": 19832
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 32922
+    "bytes": 33113
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 26658
+    "bytes": 26812
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1648,6 +1648,12 @@
     "source_url": "https://illinoisbhg.com/parent-moving-to-assisted-living-northfield-il",
     "output": "parent-moving-to-assisted-living-northfield-il/index.html",
     "bytes": 18798,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adhd-testing-two-insurance-plans-oak-brook-il",
+    "output": "adhd-testing-two-insurance-plans-oak-brook-il/index.html",
+    "bytes": 18835,
     "added_in_redesign": true
   }
 ]
