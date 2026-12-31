@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 21099
+    "bytes": 21276
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -532,7 +532,7 @@
   {
     "source_url": "https://illinoisbhg.com/parenting-coaching",
     "output": "parenting-coaching/index.html",
-    "bytes": 20502
+    "bytes": 20676
   },
   {
     "source_url": "https://illinoisbhg.com/physical-health-links",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 26143
+    "bytes": 26296
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1702,6 +1702,12 @@
     "source_url": "https://illinoisbhg.com/adhd-support-apprentices-skokie-il",
     "output": "adhd-support-apprentices-skokie-il/index.html",
     "bytes": 19005,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/mealtime-conflict-parent-coaching-northfield-il",
+    "output": "mealtime-conflict-parent-coaching-northfield-il/index.html",
+    "bytes": 18809,
     "added_in_redesign": true
   }
 ]
