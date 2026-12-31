@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 20604
+    "bytes": 20773
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 26812
+    "bytes": 26961
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1339,7 +1339,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling-northfield-il",
     "output": "couples-counseling-northfield-il/index.html",
-    "bytes": 19276,
+    "bytes": 19827,
     "added_in_redesign": true
   },
   {
@@ -1660,6 +1660,12 @@
     "source_url": "https://illinoisbhg.com/ged-accommodations-skokie-il",
     "output": "ged-accommodations-skokie-il/index.html",
     "bytes": 18836,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-evaluation-aac-oak-brook-il",
+    "output": "autism-evaluation-aac-oak-brook-il/index.html",
+    "bytes": 18886,
     "added_in_redesign": true
   }
 ]
