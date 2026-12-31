@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 21906
+    "bytes": 22072
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -532,7 +532,7 @@
   {
     "source_url": "https://illinoisbhg.com/parenting-coaching",
     "output": "parenting-coaching/index.html",
-    "bytes": 20676
+    "bytes": 20867
   },
   {
     "source_url": "https://illinoisbhg.com/physical-health-links",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 24045
+    "bytes": 24197
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 24284
+    "bytes": 24450
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1751,6 +1751,18 @@
     "source_url": "https://illinoisbhg.com/autism-records-college-of-dupage-oak-brook-il",
     "output": "autism-records-college-of-dupage-oak-brook-il/index.html",
     "bytes": 18848,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/parent-coaching-repeated-questions-skokie-il",
+    "output": "parent-coaching-repeated-questions-skokie-il/index.html",
+    "bytes": 18604,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-breakup-chicago-il",
+    "output": "therapy-after-breakup-chicago-il/index.html",
+    "bytes": 18472,
     "added_in_redesign": true
   }
 ]

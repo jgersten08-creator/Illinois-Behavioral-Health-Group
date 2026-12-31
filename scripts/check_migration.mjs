@@ -17,6 +17,8 @@ const landingPages = [
   'autism-testing-two-languages-skokie-il',
   'grief-and-practical-help-northfield-il',
   'turning-18-during-adhd-testing-skokie-il',
+  'parent-coaching-repeated-questions-skokie-il',
+  'therapy-after-breakup-chicago-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
