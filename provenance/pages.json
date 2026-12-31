@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 20944
+    "bytes": 21617
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 22208
+    "bytes": 22393
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 24365
+    "bytes": 24527
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 19920,
+    "bytes": 20506,
     "added_in_redesign": true
   },
   {
@@ -1799,6 +1799,12 @@
     "source_url": "https://illinoisbhg.com/couples-counseling-downsizing-northfield-il",
     "output": "couples-counseling-downsizing-northfield-il/index.html",
     "bytes": 18611,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/grief-after-a-friend-dies-chicago-il",
+    "output": "grief-after-a-friend-dies-chicago-il/index.html",
+    "bytes": 18522,
     "added_in_redesign": true
   }
 ]
