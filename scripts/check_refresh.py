@@ -43,6 +43,7 @@ for path in ('/explaining-testing-results-to-children-oak-brook-il','/assessment
     assert docs[path].xpath('//main//a[@href="/appointment-request/#new-patient-request" and normalize-space(.)="Request a Testing Appointment"]'),path
 # Check both directions so each landing page is reachable from the appropriate service and office.
 for path, sources in {
+    '/autism-evaluation-aac-oak-brook-il': ('/therapy-oak-brook-il', '/austism-testin-oak-brook-il'),
     '/ged-accommodations-skokie-il': ('/therapy-skokie-il', '/learning-disability-testing', '/adult-reading-help-skokie-il'),
     '/adhd-testing-two-insurance-plans-oak-brook-il': ('/therapy-oak-brook-il', '/adhd-testing-oak-brook-il', '/insurances-accepted'),
     '/parent-moving-to-assisted-living-northfield-il': ('/therapy-northfield-il', '/life-transitions', '/caregiver-counseling-northfield-il'),
@@ -171,8 +172,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==123
-assert counter['service headers']==124 and counter['service navigation links']==123
+assert counter['service and location pages']==124
+assert counter['service headers']==125 and counter['service navigation links']==124
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
