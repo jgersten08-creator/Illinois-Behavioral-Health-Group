@@ -20,6 +20,7 @@ draft_posts={
     'what-to-text-a-grieving-friend-weeks-later/index.html',
     'why-do-i-replay-conversations/index.html',
     'online-therapy-without-privacy-at-home/index.html',
+    'how-to-write-a-testing-referral-question/index.html',
 }
 assert {row['output'] for row in records if row.get('launch_hold')}==(office_holds | draft_posts)
 holds.update(office_holds | draft_posts)
@@ -190,9 +191,9 @@ def check(folder,mode):
         assert not doc.xpath('//form|//script[starts-with(@src,"http")]')
         stats['pages']+=1
     assert stats['drafts']==expected_drafts
-    assert stats['breadcrumb trails']==248+expected_drafts and stats['ADHD article links']==10
-    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==133
-    assert stats['service headers']==134 and stats['service navigation links']==133
+    assert stats['breadcrumb trails']==249+expected_drafts and stats['ADHD article links']==10
+    assert stats['articles']==68 and stats['bios']==48 and stats['service pages with footer intake']==134
+    assert stats['service headers']==135 and stats['service navigation links']==134
     assert parse(folder/'404.html').xpath('//meta[@name="robots" and contains(@content,"noindex")]')
     assert ('Disallow: /' in (folder/'robots.txt').read_text())==preview
     assert ('noindex' in (folder/'_headers').read_text())==preview
