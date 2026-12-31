@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 21738
+    "bytes": 21906
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 23736
+    "bytes": 23906
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 18360,
+    "bytes": 19117,
     "added_in_redesign": true
   },
   {
@@ -1672,6 +1672,12 @@
     "source_url": "https://illinoisbhg.com/therapist-insurance-directory-northfield-il",
     "output": "therapist-insurance-directory-northfield-il/index.html",
     "bytes": 19052,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-friendship-ends-chicago-il",
+    "output": "therapy-after-friendship-ends-chicago-il/index.html",
+    "bytes": 18716,
     "added_in_redesign": true
   }
 ]
