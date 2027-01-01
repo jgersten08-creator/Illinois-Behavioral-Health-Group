@@ -132,7 +132,7 @@
   {
     "source_url": "https://illinoisbhg.com/blog",
     "output": "blog/index.html",
-    "bytes": 30632
+    "bytes": 31905
   },
   {
     "source_url": "https://illinoisbhg.com/building-resilience-in-difficult-times",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 22963
+    "bytes": 23110
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -932,17 +932,17 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 28592
+    "bytes": 28747
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 29367
+    "bytes": 29520
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 25933
+    "bytes": 26102
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 22412,
+    "bytes": 22559,
     "added_in_redesign": true
   },
   {
@@ -1731,7 +1731,7 @@
   {
     "source_url": "https://illinoisbhg.com/how-to-write-a-testing-referral-question",
     "output": "how-to-write-a-testing-referral-question/index.html",
-    "bytes": 17943,
+    "bytes": 18075,
     "added_in_redesign": true,
     "launch_hold": true
   },
@@ -1962,5 +1962,24 @@
     "output": "puns-autism-evaluation-oak-brook-il/index.html",
     "bytes": 18601,
     "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/work-and-parent-care-northfield-il",
+    "output": "work-and-parent-care-northfield-il/index.html",
+    "bytes": 18543,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/homeschool-learning-evaluation-skokie-il",
+    "output": "homeschool-learning-evaluation-skokie-il/index.html",
+    "bytes": 18578,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/what-to-bring-to-a-first-in-person-therapy-visit",
+    "output": "what-to-bring-to-a-first-in-person-therapy-visit/index.html",
+    "bytes": 18072,
+    "added_in_redesign": true,
+    "launch_hold": true
   }
 ]

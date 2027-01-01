@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'work-and-parent-care-northfield-il',
+  'homeschool-learning-evaluation-skokie-il',
   'counseling-after-home-fire-chicago-il',
   'puns-autism-evaluation-oak-brook-il',
   'parent-counseling-child-medical-visits-northfield-il',
@@ -128,7 +130,7 @@ for (const slug of landingPages) {
   assert.ok(sitemap.includes('<loc>https://illinoisbhg.com/' + slug + '</loc>'), slug);
 }
 // Keep each draft article out of the launch sitemap until editorial review.
-for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later', 'why-do-i-replay-conversations', 'online-therapy-without-privacy-at-home', 'how-to-write-a-testing-referral-question']) {
+for (const slug of ['how-to-request-a-first-therapy-appointment', 'how-to-schedule-couples-counseling', 'questions-to-ask-when-school-suggests-testing', 'what-to-text-a-grieving-friend-weeks-later', 'why-do-i-replay-conversations', 'online-therapy-without-privacy-at-home', 'how-to-write-a-testing-referral-question', 'what-to-bring-to-a-first-in-person-therapy-visit']) {
   const page = records.find(entry => entry.output === slug + '/index.html');
   assert.equal(page?.added_in_redesign, true);
   assert.equal(page.launch_hold, true);
