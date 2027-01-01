@@ -212,7 +212,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
     "output": "couples-counseling/index.html",
-    "bytes": 21567
+    "bytes": 21747
   },
   {
     "source_url": "https://illinoisbhg.com/couples-how-to-regulate-yourself-during-difficult-conversations",
@@ -882,12 +882,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 24527
+    "bytes": 24708
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
     "output": "therapy-for-anxiety-chicago-il/index.html",
-    "bytes": 19365
+    "bytes": 19511
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 27749
+    "bytes": 27881
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 21383,
+    "bytes": 22082,
     "added_in_redesign": true
   },
   {
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 20506,
+    "bytes": 21131,
     "added_in_redesign": true
   },
   {
@@ -1823,6 +1823,18 @@
     "source_url": "https://illinoisbhg.com/returning-to-school-after-absence-northfield-il",
     "output": "returning-to-school-after-absence-northfield-il/index.html",
     "bytes": 18735,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/music-audition-anxiety-chicago-il",
+    "output": "music-audition-anxiety-chicago-il/index.html",
+    "bytes": 18571,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-job-loss-oak-brook-il",
+    "output": "couples-counseling-job-loss-oak-brook-il/index.html",
+    "bytes": 18353,
     "added_in_redesign": true
   }
 ]
