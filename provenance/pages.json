@@ -97,7 +97,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism",
     "output": "autism/index.html",
-    "bytes": 21451
+    "bytes": 21981
   },
   {
     "source_url": "https://illinoisbhg.com/autism-evaluation-skokie",
@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 19953
+    "bytes": 20555
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 21973
+    "bytes": 22164
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 22458
+    "bytes": 22616
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -932,12 +932,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 27250
+    "bytes": 27399
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 28040
+    "bytes": 28236
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1877,6 +1877,18 @@
     "source_url": "https://illinoisbhg.com/school-and-pediatrician-testing-questions-skokie-il",
     "output": "school-and-pediatrician-testing-questions-skokie-il/index.html",
     "bytes": 18767,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-during-dialysis-northfield-il",
+    "output": "counseling-during-dialysis-northfield-il/index.html",
+    "bytes": 18538,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/sibling-support-autism-evaluation-oak-brook-il",
+    "output": "sibling-support-autism-evaluation-oak-brook-il/index.html",
+    "bytes": 18633,
     "added_in_redesign": true
   }
 ]
