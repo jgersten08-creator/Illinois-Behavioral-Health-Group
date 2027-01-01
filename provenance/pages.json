@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 21315
+    "bytes": 21840
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -202,7 +202,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-new-mothers",
     "output": "counseling-for-new-mothers/index.html",
-    "bytes": 88834
+    "bytes": 20165
   },
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
@@ -897,7 +897,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
     "output": "therapy-for-anxiety-northfield-il/index.html",
-    "bytes": 20102
+    "bytes": 20269
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression",
@@ -932,12 +932,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 27090
+    "bytes": 27250
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 27881
+    "bytes": 28040
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1725,7 +1725,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-and-practical-help-northfield-il",
     "output": "grief-and-practical-help-northfield-il/index.html",
-    "bytes": 18632,
+    "bytes": 19282,
     "added_in_redesign": true
   },
   {
@@ -1810,7 +1810,7 @@
   {
     "source_url": "https://illinoisbhg.com/oakton-placement-adhd-skokie-il",
     "output": "oakton-placement-adhd-skokie-il/index.html",
-    "bytes": 19144,
+    "bytes": 19732,
     "added_in_redesign": true
   },
   {
@@ -1841,6 +1841,18 @@
     "source_url": "https://illinoisbhg.com/nclex-adhd-accommodations-skokie-il",
     "output": "nclex-adhd-accommodations-skokie-il/index.html",
     "bytes": 18872,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/anxiety-after-a-scam-northfield-il",
+    "output": "anxiety-after-a-scam-northfield-il/index.html",
+    "bytes": 18556,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-nicu-oak-brook-il",
+    "output": "counseling-after-nicu-oak-brook-il/index.html",
+    "bytes": 18492,
     "added_in_redesign": true
   }
 ]
