@@ -39,7 +39,7 @@ for path,doc in docs.items():
 assert len(docs['/appointment-request'].xpath('//main//a[contains(@href,"/prospectivepatient/")]'))==1
 intake = docs['/appointment-request']
 assert intake.xpath('//*[@id="intake-options"]/section[1][@id="new-patient-request"]//a[contains(@href,"/prospectivepatient/")]')
-for path in ('/early-intervention-transition-autism-skokie-il','/adhd-testing-authorization-denied-oak-brook-il','/explaining-testing-results-to-children-oak-brook-il','/assessments','/autism-testing-work-accommodations-skokie-il','/act-accommodations-adhd-testing-oak-brook-il','/learning-disability-testing','/changing-testing-offices-oak-brook-il','/reading-help-skokie-il','/adhd-testing-skokie-il','/adhd-testing-oak-brook-il','/autism-testing-skokie-il','/austism-testin-oak-brook-il'):
+for path in ('/writing-difficulties-skokie-il','/autism-evaluation-recreation-oak-brook-il','/early-intervention-transition-autism-skokie-il','/adhd-testing-authorization-denied-oak-brook-il','/explaining-testing-results-to-children-oak-brook-il','/assessments','/autism-testing-work-accommodations-skokie-il','/act-accommodations-adhd-testing-oak-brook-il','/learning-disability-testing','/changing-testing-offices-oak-brook-il','/reading-help-skokie-il','/adhd-testing-skokie-il','/adhd-testing-oak-brook-il','/autism-testing-skokie-il','/austism-testin-oak-brook-il'):
     assert docs[path].xpath('//main//a[@href="/appointment-request/#new-patient-request" and normalize-space(.)="Request a Testing Appointment"]'),path
 # Check both directions so each landing page is reachable from the appropriate service and office.
 for path, sources in {
@@ -78,6 +78,8 @@ for path, sources in {
     '/adhd-testing-authorization-denied-oak-brook-il': ('/therapy-oak-brook-il', '/adhd-testing-oak-brook-il'),
     '/parent-support-after-coming-out-chicago-il': ('/therapy-chicago-il', '/parenting-coaching'),
     '/overnight-camp-anxiety-northfield-il': ('/therapy-northfield-il', '/therapy-for-anxiety-northfield-il'),
+    '/writing-difficulties-skokie-il': ('/therapy-skokie-il', '/learning-disability-testing'),
+    '/autism-evaluation-recreation-oak-brook-il': ('/therapy-oak-brook-il', '/austism-testin-oak-brook-il'),
     '/fear-of-falling-northfield-il': ('/therapy-northfield-il', '/therapy-for-anxiety-northfield-il'),
     '/autism-records-college-of-dupage-oak-brook-il': ('/therapy-oak-brook-il', '/austism-testin-oak-brook-il'),
     '/grandparents-raising-grandchildren-chicago-il': ('/therapy-chicago-il', '/family-therapy-chicago-il', '/family-therapy'),
@@ -214,8 +216,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==166
-assert counter['service headers']==167 and counter['service navigation links']==166
+assert counter['service and location pages']==168
+assert counter['service headers']==169 and counter['service navigation links']==168
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
