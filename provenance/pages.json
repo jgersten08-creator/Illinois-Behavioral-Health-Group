@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 22867
+    "bytes": 23039
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -112,7 +112,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-testing-skokie-il",
     "output": "autism-testing-skokie-il/index.html",
-    "bytes": 20434
+    "bytes": 20626
   },
   {
     "source_url": "https://illinoisbhg.com/benefits-of-therapy-dogs",
@@ -222,7 +222,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-therapist-chicago-il",
     "output": "couples-therapist-chicago-il/index.html",
-    "bytes": 87426
+    "bytes": 21384
   },
   {
     "source_url": "https://illinoisbhg.com/couples-therapist-skokie-il",
@@ -932,17 +932,17 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 27553
+    "bytes": 28245
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 28236
+    "bytes": 28404
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 25432
+    "bytes": 25608
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1901,6 +1901,18 @@
     "source_url": "https://illinoisbhg.com/counseling-for-spouses-during-hospice-northfield-il",
     "output": "counseling-for-spouses-during-hospice-northfield-il/index.html",
     "bytes": 18622,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/early-intervention-transition-autism-skokie-il",
+    "output": "early-intervention-transition-autism-skokie-il/index.html",
+    "bytes": 19005,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adhd-testing-authorization-denied-oak-brook-il",
+    "output": "adhd-testing-authorization-denied-oak-brook-il/index.html",
+    "bytes": 18900,
     "added_in_redesign": true
   }
 ]

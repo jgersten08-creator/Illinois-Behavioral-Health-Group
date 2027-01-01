@@ -42,6 +42,8 @@ const landingPages = [
   'sibling-support-autism-evaluation-oak-brook-il',
   'helping-a-child-after-pet-loss-chicago-il',
   'counseling-for-spouses-during-hospice-northfield-il',
+  'early-intervention-transition-autism-skokie-il',
+  'adhd-testing-authorization-denied-oak-brook-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
