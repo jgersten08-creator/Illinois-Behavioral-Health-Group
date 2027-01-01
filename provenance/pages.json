@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 21145
+    "bytes": 21315
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 21463
+    "bytes": 21973
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -887,7 +887,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
     "output": "therapy-for-anxiety-chicago-il/index.html",
-    "bytes": 91027
+    "bytes": 19365
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 27580
+    "bytes": 27749
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1811,6 +1811,12 @@
     "source_url": "https://illinoisbhg.com/oakton-placement-adhd-skokie-il",
     "output": "oakton-placement-adhd-skokie-il/index.html",
     "bytes": 19144,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/request-autism-testing-without-calling-oak-brook-il",
+    "output": "request-autism-testing-without-calling-oak-brook-il/index.html",
+    "bytes": 18834,
     "added_in_redesign": true
   }
 ]
