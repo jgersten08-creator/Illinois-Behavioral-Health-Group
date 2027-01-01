@@ -44,6 +44,8 @@ const landingPages = [
   'counseling-for-spouses-during-hospice-northfield-il',
   'early-intervention-transition-autism-skokie-il',
   'adhd-testing-authorization-denied-oak-brook-il',
+  'parent-support-after-coming-out-chicago-il',
+  'overnight-camp-anxiety-northfield-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
