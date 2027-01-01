@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 22200
+    "bytes": 22867
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -82,7 +82,7 @@
   {
     "source_url": "https://illinoisbhg.com/assessments",
     "output": "assessments/index.html",
-    "bytes": 22155
+    "bytes": 22354
   },
   {
     "source_url": "https://illinoisbhg.com/at-home-family-physical-fitness-ideas-during-covid-19-and-beyond",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 33472
+    "bytes": 33639
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 24876
+    "bytes": 25042
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 25240
+    "bytes": 25432
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 19934,
+    "bytes": 20117,
     "added_in_redesign": true
   },
   {
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 21776,
+    "bytes": 22448,
     "added_in_redesign": true
   },
   {
@@ -1865,6 +1865,18 @@
     "source_url": "https://illinoisbhg.com/anxiety-speaking-english-skokie-il",
     "output": "anxiety-speaking-english-skokie-il/index.html",
     "bytes": 18524,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/out-of-state-insurance-therapy-chicago-il",
+    "output": "out-of-state-insurance-therapy-chicago-il/index.html",
+    "bytes": 18687,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/school-and-pediatrician-testing-questions-skokie-il",
+    "output": "school-and-pediatrician-testing-questions-skokie-il/index.html",
+    "bytes": 18767,
     "added_in_redesign": true
   }
 ]

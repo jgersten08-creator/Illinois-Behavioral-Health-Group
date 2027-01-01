@@ -36,6 +36,8 @@ const landingPages = [
   'counseling-after-nicu-oak-brook-il',
   'anxiety-after-eviction-notice-chicago-il',
   'anxiety-speaking-english-skokie-il',
+  'out-of-state-insurance-therapy-chicago-il',
+  'school-and-pediatrician-testing-questions-skokie-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
