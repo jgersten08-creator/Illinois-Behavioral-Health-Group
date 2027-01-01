@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 22572
+    "bytes": 22742
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 20555
+    "bytes": 20715
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 26295
+    "bytes": 26462
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 29208
+    "bytes": 29367
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1949,6 +1949,18 @@
     "source_url": "https://illinoisbhg.com/school-records-from-abroad-skokie-il",
     "output": "school-records-from-abroad-skokie-il/index.html",
     "bytes": 18737,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-home-fire-chicago-il",
+    "output": "counseling-after-home-fire-chicago-il/index.html",
+    "bytes": 18388,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/puns-autism-evaluation-oak-brook-il",
+    "output": "puns-autism-evaluation-oak-brook-il/index.html",
+    "bytes": 18601,
     "added_in_redesign": true
   }
 ]
