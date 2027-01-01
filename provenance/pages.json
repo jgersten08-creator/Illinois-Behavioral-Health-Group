@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 23342
+    "bytes": 24022
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 21086
+    "bytes": 21274
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 26973
+    "bytes": 27155
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 30024
+    "bytes": 30162
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1278,7 +1278,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-oak-brook-il",
     "output": "therapy-for-anxiety-oak-brook-il/index.html",
-    "bytes": 19626,
+    "bytes": 19788,
     "added_in_redesign": true
   },
   {
@@ -2052,6 +2052,18 @@
     "source_url": "https://illinoisbhg.com/counseling-after-parkinsons-diagnosis-northfield-il",
     "output": "counseling-after-parkinsons-diagnosis-northfield-il/index.html",
     "bytes": 18823,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-after-leaving-a-high-control-group-chicago-il",
+    "output": "therapy-after-leaving-a-high-control-group-chicago-il/index.html",
+    "bytes": 18771,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/fear-of-flying-therapy-oak-brook-il",
+    "output": "fear-of-flying-therapy-oak-brook-il/index.html",
+    "bytes": 18301,
     "added_in_redesign": true
   }
 ]
