@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 23039
+    "bytes": 23342
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 22904
+    "bytes": 23063
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 20897
+    "bytes": 21086
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 26615
+    "bytes": 26806
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 29689
+    "bytes": 29860
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -2004,6 +2004,18 @@
     "source_url": "https://illinoisbhg.com/apprenticeship-test-adhd-skokie-il",
     "output": "apprenticeship-test-adhd-skokie-il/index.html",
     "bytes": 18511,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/crime-victim-compensation-counseling-chicago-il",
+    "output": "crime-victim-compensation-counseling-chicago-il/index.html",
+    "bytes": 18702,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-paratransit-oak-brook-il",
+    "output": "autism-paratransit-oak-brook-il/index.html",
+    "bytes": 18546,
     "added_in_redesign": true
   }
 ]
