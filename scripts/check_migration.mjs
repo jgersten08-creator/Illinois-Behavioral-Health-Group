@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'after-memory-screening-skokie-il',
+  'counseling-after-parkinsons-diagnosis-northfield-il',
   'perimenopause-work-counseling-chicago-il',
   'couples-counseling-retirement-oak-brook-il',
   'grief-before-pet-loss-northfield-il',

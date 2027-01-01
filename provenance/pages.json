@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 23270
+    "bytes": 23466
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -567,7 +567,7 @@
   {
     "source_url": "https://illinoisbhg.com/psychological-testing-therapy-in-skokie-il",
     "output": "psychological-testing-therapy-in-skokie-il/index.html",
-    "bytes": 19791
+    "bytes": 19952
   },
   {
     "source_url": "https://illinoisbhg.com/ptsd",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 29056
+    "bytes": 29239
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 26421
+    "bytes": 26593
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -2040,6 +2040,18 @@
     "source_url": "https://illinoisbhg.com/couples-counseling-retirement-oak-brook-il",
     "output": "couples-counseling-retirement-oak-brook-il/index.html",
     "bytes": 18436,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/after-memory-screening-skokie-il",
+    "output": "after-memory-screening-skokie-il/index.html",
+    "bytes": 18474,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-parkinsons-diagnosis-northfield-il",
+    "output": "counseling-after-parkinsons-diagnosis-northfield-il/index.html",
+    "bytes": 18823,
     "added_in_redesign": true
   }
 ]
