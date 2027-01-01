@@ -34,6 +34,8 @@ const landingPages = [
   'nclex-adhd-accommodations-skokie-il',
   'anxiety-after-a-scam-northfield-il',
   'counseling-after-nicu-oak-brook-il',
+  'anxiety-after-eviction-notice-chicago-il',
+  'anxiety-speaking-english-skokie-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
