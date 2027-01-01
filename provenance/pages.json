@@ -532,7 +532,7 @@
   {
     "source_url": "https://illinoisbhg.com/parenting-coaching",
     "output": "parenting-coaching/index.html",
-    "bytes": 20867
+    "bytes": 21037
   },
   {
     "source_url": "https://illinoisbhg.com/physical-health-links",
@@ -882,12 +882,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 25186
+    "bytes": 25344
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
     "output": "therapy-for-anxiety-chicago-il/index.html",
-    "bytes": 19694
+    "bytes": 20284
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
@@ -897,7 +897,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
     "output": "therapy-for-anxiety-northfield-il/index.html",
-    "bytes": 20269
+    "bytes": 20442
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression",
@@ -932,12 +932,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 28245
+    "bytes": 28404
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 28404
+    "bytes": 29041
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1810,7 +1810,7 @@
   {
     "source_url": "https://illinoisbhg.com/oakton-placement-adhd-skokie-il",
     "output": "oakton-placement-adhd-skokie-il/index.html",
-    "bytes": 19732,
+    "bytes": 20388,
     "added_in_redesign": true
   },
   {
@@ -1913,6 +1913,18 @@
     "source_url": "https://illinoisbhg.com/adhd-testing-authorization-denied-oak-brook-il",
     "output": "adhd-testing-authorization-denied-oak-brook-il/index.html",
     "bytes": 18900,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/parent-support-after-coming-out-chicago-il",
+    "output": "parent-support-after-coming-out-chicago-il/index.html",
+    "bytes": 18605,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/overnight-camp-anxiety-northfield-il",
+    "output": "overnight-camp-anxiety-northfield-il/index.html",
+    "bytes": 18710,
     "added_in_redesign": true
   }
 ]
