@@ -62,7 +62,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 22186
+    "bytes": 22373
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 22533
+    "bytes": 22701
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 28910
+    "bytes": 29056
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 26252
+    "bytes": 26421
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -2016,6 +2016,18 @@
     "source_url": "https://illinoisbhg.com/autism-paratransit-oak-brook-il",
     "output": "autism-paratransit-oak-brook-il/index.html",
     "bytes": 18546,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/grief-before-pet-loss-northfield-il",
+    "output": "grief-before-pet-loss-northfield-il/index.html",
+    "bytes": 18473,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/changing-insurance-during-adhd-testing-skokie-il",
+    "output": "changing-insurance-during-adhd-testing-skokie-il/index.html",
+    "bytes": 18568,
     "added_in_redesign": true
   }
 ]
