@@ -302,7 +302,7 @@
   {
     "source_url": "https://illinoisbhg.com/family-therapy",
     "output": "family-therapy/index.html",
-    "bytes": 22164
+    "bytes": 22801
   },
   {
     "source_url": "https://illinoisbhg.com/family-therapy-services-in-skokie-il",
@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 22393
+    "bytes": 22533
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 22616
+    "bytes": 22779
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 25042
+    "bytes": 25186
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 27399
+    "bytes": 27553
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 20117,
+    "bytes": 20846,
     "added_in_redesign": true
   },
   {
@@ -1889,6 +1889,18 @@
     "source_url": "https://illinoisbhg.com/sibling-support-autism-evaluation-oak-brook-il",
     "output": "sibling-support-autism-evaluation-oak-brook-il/index.html",
     "bytes": 18633,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/helping-a-child-after-pet-loss-chicago-il",
+    "output": "helping-a-child-after-pet-loss-chicago-il/index.html",
+    "bytes": 18485,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-for-spouses-during-hospice-northfield-il",
+    "output": "counseling-for-spouses-during-hospice-northfield-il/index.html",
+    "bytes": 18622,
     "added_in_redesign": true
   }
 ]

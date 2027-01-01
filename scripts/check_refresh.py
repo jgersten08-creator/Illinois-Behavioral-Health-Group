@@ -72,6 +72,8 @@ for path, sources in {
     '/school-and-pediatrician-testing-questions-skokie-il': ('/therapy-skokie-il', '/assessments'),
     '/counseling-during-dialysis-northfield-il': ('/therapy-northfield-il', '/individual-therapy'),
     '/sibling-support-autism-evaluation-oak-brook-il': ('/therapy-oak-brook-il', '/family-therapy'),
+    '/helping-a-child-after-pet-loss-chicago-il': ('/therapy-chicago-il', '/grief-bereavement-counseling'),
+    '/counseling-for-spouses-during-hospice-northfield-il': ('/therapy-northfield-il', '/individual-therapy'),
     '/fear-of-falling-northfield-il': ('/therapy-northfield-il', '/therapy-for-anxiety-northfield-il'),
     '/autism-records-college-of-dupage-oak-brook-il': ('/therapy-oak-brook-il', '/austism-testin-oak-brook-il'),
     '/grandparents-raising-grandchildren-chicago-il': ('/therapy-chicago-il', '/family-therapy-chicago-il', '/family-therapy'),
@@ -208,8 +210,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==160
-assert counter['service headers']==161 and counter['service navigation links']==160
+assert counter['service and location pages']==162
+assert counter['service headers']==163 and counter['service navigation links']==162
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
