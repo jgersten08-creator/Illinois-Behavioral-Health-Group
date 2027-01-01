@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 21840
+    "bytes": 22572
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 25344
+    "bytes": 25947
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -897,7 +897,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
     "output": "therapy-for-anxiety-northfield-il/index.html",
-    "bytes": 20442
+    "bytes": 21088
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression",
@@ -937,12 +937,12 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 29041
+    "bytes": 29208
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 25608
+    "bytes": 25776
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 22082,
+    "bytes": 22246,
     "added_in_redesign": true
   },
   {
@@ -1925,6 +1925,18 @@
     "source_url": "https://illinoisbhg.com/overnight-camp-anxiety-northfield-il",
     "output": "overnight-camp-anxiety-northfield-il/index.html",
     "bytes": 18710,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/writing-difficulties-skokie-il",
+    "output": "writing-difficulties-skokie-il/index.html",
+    "bytes": 18527,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-evaluation-recreation-oak-brook-il",
+    "output": "autism-evaluation-recreation-oak-brook-il/index.html",
+    "bytes": 18746,
     "added_in_redesign": true
   }
 ]

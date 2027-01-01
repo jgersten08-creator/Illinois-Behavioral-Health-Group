@@ -46,6 +46,8 @@ const landingPages = [
   'adhd-testing-authorization-denied-oak-brook-il',
   'parent-support-after-coming-out-chicago-il',
   'overnight-camp-anxiety-northfield-il',
+  'writing-difficulties-skokie-il',
+  'autism-evaluation-recreation-oak-brook-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',
