@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 22779
+    "bytes": 22963
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 25947
+    "bytes": 26295
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 28404
+    "bytes": 28592
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 25776
+    "bytes": 25933
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1284,7 +1284,7 @@
   {
     "source_url": "https://illinoisbhg.com/learning-disability-testing",
     "output": "learning-disability-testing/index.html",
-    "bytes": 22246,
+    "bytes": 22412,
     "added_in_redesign": true
   },
   {
@@ -1937,6 +1937,18 @@
     "source_url": "https://illinoisbhg.com/autism-evaluation-recreation-oak-brook-il",
     "output": "autism-evaluation-recreation-oak-brook-il/index.html",
     "bytes": 18746,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/parent-counseling-child-medical-visits-northfield-il",
+    "output": "parent-counseling-child-medical-visits-northfield-il/index.html",
+    "bytes": 18860,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/school-records-from-abroad-skokie-il",
+    "output": "school-records-from-abroad-skokie-il/index.html",
+    "bytes": 18737,
     "added_in_redesign": true
   }
 ]

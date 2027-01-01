@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'parent-counseling-child-medical-visits-northfield-il',
+  'school-records-from-abroad-skokie-il',
   'adhd-support-apprentices-skokie-il',
   'mealtime-conflict-parent-coaching-northfield-il',
   'school-morning-stomachaches-oak-brook-il',
