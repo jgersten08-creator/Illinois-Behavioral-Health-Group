@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'counseling-after-neighborhood-shooting-chicago-il',
+  'autism-high-school-transition-oak-brook-il',
   'work-and-parent-care-northfield-il',
   'homeschool-learning-evaluation-skokie-il',
   'counseling-after-home-fire-chicago-il',

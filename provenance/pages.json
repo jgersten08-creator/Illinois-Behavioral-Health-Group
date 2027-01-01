@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 22742
+    "bytes": 22904
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 20715
+    "bytes": 20897
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 26462
+    "bytes": 26615
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 29520
+    "bytes": 29689
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1981,5 +1981,17 @@
     "bytes": 18072,
     "added_in_redesign": true,
     "launch_hold": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-neighborhood-shooting-chicago-il",
+    "output": "counseling-after-neighborhood-shooting-chicago-il/index.html",
+    "bytes": 18491,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-high-school-transition-oak-brook-il",
+    "output": "autism-high-school-transition-oak-brook-il/index.html",
+    "bytes": 18538,
+    "added_in_redesign": true
   }
 ]
