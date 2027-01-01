@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'crime-victim-compensation-counseling-chicago-il',
+  'autism-paratransit-oak-brook-il',
   'parent-declines-help-northfield-il',
   'apprenticeship-test-adhd-skokie-il',
   'counseling-after-neighborhood-shooting-chicago-il',
