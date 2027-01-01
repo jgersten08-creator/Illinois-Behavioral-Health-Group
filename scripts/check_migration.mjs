@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'grief-before-pet-loss-northfield-il',
+  'changing-insurance-during-adhd-testing-skokie-il',
   'crime-victim-compensation-counseling-chicago-il',
   'autism-paratransit-oak-brook-il',
   'parent-declines-help-northfield-il',
