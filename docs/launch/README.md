@@ -7,7 +7,7 @@ This is a review build. Keep the published review at its current address with in
 - Each of the 254 captured pages has a distinct title and description. Pages identify the practice, locations, services, articles and staff separately. Article dates come from the published text. Only a named byline receives a personal author credit.
 - The service and local pages in the manifest offer an intake path in the main content. The Locations directory links to four local therapy pages. Directions still open Google Maps. All 68 articles link to a relevant resource or service.
 - The original 254 addresses, including 51 filtered or paginated blog addresses, have been tested against the local route map. The static review uses JavaScript for query-based archives. This does not prove production HTTP routing. Preserve and test these URLs on the intended host with JavaScript disabled before cutover.
-- The proposed sitemap contains 309 primary URLs, including the provider referral page and 107 new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
+- The proposed sitemap contains 311 primary URLs, including the provider referral page and 109 new landing pages, and 16 pages of the main blog archive. It leaves out 35 topic and author filters, a form confirmation page, an unlisted profile and three office pages on hold. All remain in the source. Reconcile this list against Search Console, older redirects and any external referral links before launch.
 
 ### Intake and provider referrals
 
@@ -104,6 +104,8 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 - [School records from abroad in Skokie](https://llinois-behavioral-health-group.vercel.app/school-records-from-abroad-skokie-il) helps families check language and translation requirements before an evaluation.
 - [Counseling after a Chicago home fire](https://llinois-behavioral-health-group.vercel.app/counseling-after-home-fire-chicago-il) separates disaster relief from arranging a private therapy visit.
 - [PUNS and autism testing in Oak Brook](https://llinois-behavioral-health-group.vercel.app/puns-autism-evaluation-oak-brook-il) explains which questions to take to a DuPage service coordinator before testing.
+- [When a parent declines outside help in Northfield](https://llinois-behavioral-health-group.vercel.app/parent-declines-help-northfield-il) separates setting a limit on driving from asking about local transportation.
+- [Apprenticeship entrance tests and ADHD in Skokie](https://llinois-behavioral-health-group.vercel.app/apprenticeship-test-adhd-skokie-il) helps applicants ask about documentation before the test date arrives.
 - [Individual counseling after a shooting in Chicago](https://llinois-behavioral-health-group.vercel.app/counseling-after-neighborhood-shooting-chicago-il) distinguishes neighborhood support for witnesses from a scheduled visit in Ravenswood.
 - [High school transition planning in Oak Brook](https://llinois-behavioral-health-group.vercel.app/autism-high-school-transition-oak-brook-il) helps a student use an existing autism report to ask for practice with a specific skill.
 - [Work and caregiving in Northfield](https://llinois-behavioral-health-group.vercel.app/work-and-parent-care-northfield-il) helps an adult weigh a schedule change while caring for a parent.
@@ -145,7 +147,7 @@ Check the final domain's access for Googlebot and OAI-SearchBot, including any h
 - [Caregiver counseling in Northfield](https://llinois-behavioral-health-group.vercel.app/caregiver-counseling-northfield-il) distinguishes individual therapy from respite care and helps caregivers plan the trip.
 - [Grief counseling in Skokie](https://llinois-behavioral-health-group.vercel.app/grief-counseling-skokie-il) helps adults compare clinician profiles and plan an individual visit after a partner dies.
 
-All 107 are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the new landing pages.
+All 109 are additions. No old URL redirects to them. Keep the review excluded from search. The manifest also records three existing child and adolescent therapy pages for Chicago, Northfield and Oak Brook. Their launch_hold flags preserve noindex and exclude them from the sitemap in both offline launch modes. Keep these pages on hold pending a practice decision about local content and links. The 254 original URLs and the referral page remain separate from the new landing pages.
 
 ### Held articles
 

@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'parent-declines-help-northfield-il',
+  'apprenticeship-test-adhd-skokie-il',
   'counseling-after-neighborhood-shooting-chicago-il',
   'autism-high-school-transition-oak-brook-il',
   'work-and-parent-care-northfield-il',
