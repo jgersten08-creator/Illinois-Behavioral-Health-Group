@@ -212,7 +212,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
     "output": "couples-counseling/index.html",
-    "bytes": 21747
+    "bytes": 21912
   },
   {
     "source_url": "https://illinoisbhg.com/couples-how-to-regulate-yourself-during-difficult-conversations",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 26806
+    "bytes": 26973
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 29860
+    "bytes": 30024
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1007,7 +1007,7 @@
   {
     "source_url": "https://illinoisbhg.com/womens-issues",
     "output": "womens-issues/index.html",
-    "bytes": 18374
+    "bytes": 18531
   },
   {
     "source_url": "https://illinoisbhg.com/working-from-home",
@@ -2028,6 +2028,18 @@
     "source_url": "https://illinoisbhg.com/changing-insurance-during-adhd-testing-skokie-il",
     "output": "changing-insurance-during-adhd-testing-skokie-il/index.html",
     "bytes": 18568,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/perimenopause-work-counseling-chicago-il",
+    "output": "perimenopause-work-counseling-chicago-il/index.html",
+    "bytes": 18426,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-retirement-oak-brook-il",
+    "output": "couples-counseling-retirement-oak-brook-il/index.html",
+    "bytes": 18436,
     "added_in_redesign": true
   }
 ]

@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'perimenopause-work-counseling-chicago-il',
+  'couples-counseling-retirement-oak-brook-il',
   'grief-before-pet-loss-northfield-il',
   'changing-insurance-during-adhd-testing-skokie-il',
   'crime-victim-compensation-counseling-chicago-il',
