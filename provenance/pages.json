@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 21617
+    "bytes": 22200
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -882,17 +882,17 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 24708
+    "bytes": 24876
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
     "output": "therapy-for-anxiety-chicago-il/index.html",
-    "bytes": 19511
+    "bytes": 19694
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
     "output": "therapy-for-anxiety-in-skokie-il/index.html",
-    "bytes": 20524
+    "bytes": 20692
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 25059
+    "bytes": 25240
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1623,7 +1623,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-after-giving-up-driving-northfield-il",
     "output": "counseling-after-giving-up-driving-northfield-il/index.html",
-    "bytes": 18878,
+    "bytes": 19488,
     "added_in_redesign": true
   },
   {
@@ -1853,6 +1853,18 @@
     "source_url": "https://illinoisbhg.com/counseling-after-nicu-oak-brook-il",
     "output": "counseling-after-nicu-oak-brook-il/index.html",
     "bytes": 18492,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/anxiety-after-eviction-notice-chicago-il",
+    "output": "anxiety-after-eviction-notice-chicago-il/index.html",
+    "bytes": 18532,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/anxiety-speaking-english-skokie-il",
+    "output": "anxiety-speaking-english-skokie-il/index.html",
+    "bytes": 18524,
     "added_in_redesign": true
   }
 ]
