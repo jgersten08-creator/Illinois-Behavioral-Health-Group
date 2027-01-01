@@ -28,6 +28,7 @@ const landingPages = [
   'grief-after-a-friend-dies-chicago-il',
   'oakton-placement-adhd-skokie-il',
   'request-autism-testing-without-calling-oak-brook-il',
+  'returning-to-school-after-absence-northfield-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',

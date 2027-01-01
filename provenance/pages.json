@@ -62,7 +62,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 21317
+    "bytes": 21886
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -897,7 +897,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
     "output": "therapy-for-anxiety-northfield-il/index.html",
-    "bytes": 19904
+    "bytes": 20102
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 26923
+    "bytes": 27090
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1635,7 +1635,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-night-shift-workers-chicago-il",
     "output": "therapy-night-shift-workers-chicago-il/index.html",
-    "bytes": 18817,
+    "bytes": 19362,
     "added_in_redesign": true
   },
   {
@@ -1665,7 +1665,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-evaluation-aac-oak-brook-il",
     "output": "autism-evaluation-aac-oak-brook-il/index.html",
-    "bytes": 18886,
+    "bytes": 19433,
     "added_in_redesign": true
   },
   {
@@ -1817,6 +1817,12 @@
     "source_url": "https://illinoisbhg.com/request-autism-testing-without-calling-oak-brook-il",
     "output": "request-autism-testing-without-calling-oak-brook-il/index.html",
     "bytes": 18834,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/returning-to-school-after-absence-northfield-il",
+    "output": "returning-to-school-after-absence-northfield-il/index.html",
+    "bytes": 18735,
     "added_in_redesign": true
   }
 ]
