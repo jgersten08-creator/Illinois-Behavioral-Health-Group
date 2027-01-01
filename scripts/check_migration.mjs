@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'therapy-after-leaving-a-high-control-group-chicago-il',
+  'fear-of-flying-therapy-oak-brook-il',
   'after-memory-screening-skokie-il',
   'counseling-after-parkinsons-diagnosis-northfield-il',
   'perimenopause-work-counseling-chicago-il',
