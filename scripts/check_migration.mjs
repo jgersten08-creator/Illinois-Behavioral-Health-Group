@@ -31,6 +31,7 @@ const landingPages = [
   'returning-to-school-after-absence-northfield-il',
   'music-audition-anxiety-chicago-il',
   'couples-counseling-job-loss-oak-brook-il',
+  'nclex-adhd-accommodations-skokie-il',
   'fear-of-falling-northfield-il',
   'autism-records-college-of-dupage-oak-brook-il',
   'grandparents-raising-grandchildren-chicago-il',

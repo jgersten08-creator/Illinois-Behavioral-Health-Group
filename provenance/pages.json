@@ -62,7 +62,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 21886
+    "bytes": 22035
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 24917
+    "bytes": 25059
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 21131,
+    "bytes": 21776,
     "added_in_redesign": true
   },
   {
@@ -1605,7 +1605,7 @@
   {
     "source_url": "https://illinoisbhg.com/explaining-testing-results-to-children-oak-brook-il",
     "output": "explaining-testing-results-to-children-oak-brook-il/index.html",
-    "bytes": 18840,
+    "bytes": 19475,
     "added_in_redesign": true
   },
   {
@@ -1828,13 +1828,19 @@
   {
     "source_url": "https://illinoisbhg.com/music-audition-anxiety-chicago-il",
     "output": "music-audition-anxiety-chicago-il/index.html",
-    "bytes": 18571,
+    "bytes": 19119,
     "added_in_redesign": true
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling-job-loss-oak-brook-il",
     "output": "couples-counseling-job-loss-oak-brook-il/index.html",
     "bytes": 18353,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/nclex-adhd-accommodations-skokie-il",
+    "output": "nclex-adhd-accommodations-skokie-il/index.html",
+    "bytes": 18872,
     "added_in_redesign": true
   }
 ]
