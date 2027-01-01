@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 23466
+    "bytes": 23644
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -892,7 +892,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-in-skokie-il",
     "output": "therapy-for-anxiety-in-skokie-il/index.html",
-    "bytes": 20692
+    "bytes": 20868
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 29239
+    "bytes": 29407
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 26593
+    "bytes": 26748
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1719,7 +1719,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-testing-two-languages-skokie-il",
     "output": "autism-testing-two-languages-skokie-il/index.html",
-    "bytes": 18789,
+    "bytes": 19449,
     "added_in_redesign": true
   },
   {
@@ -2064,6 +2064,18 @@
     "source_url": "https://illinoisbhg.com/fear-of-flying-therapy-oak-brook-il",
     "output": "fear-of-flying-therapy-oak-brook-il/index.html",
     "bytes": 18301,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/child-fear-of-blood-draws-skokie-il",
+    "output": "child-fear-of-blood-draws-skokie-il/index.html",
+    "bytes": 18534,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/transplant-waiting-list-counseling-northfield-il",
+    "output": "transplant-waiting-list-counseling-northfield-il/index.html",
+    "bytes": 18722,
     "added_in_redesign": true
   }
 ]

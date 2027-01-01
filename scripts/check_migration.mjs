@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'child-fear-of-blood-draws-skokie-il',
+  'transplant-waiting-list-counseling-northfield-il',
   'therapy-after-leaving-a-high-control-group-chicago-il',
   'fear-of-flying-therapy-oak-brook-il',
   'after-memory-screening-skokie-il',
