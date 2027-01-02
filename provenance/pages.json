@@ -102,7 +102,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-evaluation-skokie",
     "output": "autism-evaluation-skokie/index.html",
-    "bytes": 20500
+    "bytes": 21419
   },
   {
     "source_url": "https://illinoisbhg.com/autism-testing-chicago-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 30013
+    "bytes": 30200
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1454,7 +1454,7 @@
   {
     "source_url": "https://illinoisbhg.com/parent-coaching-northfield-il",
     "output": "parent-coaching-northfield-il/index.html",
-    "bytes": 18853,
+    "bytes": 19054,
     "added_in_redesign": true
   },
   {
@@ -2148,6 +2148,12 @@
     "source_url": "https://illinoisbhg.com/therapy-while-waiting-for-cobra-chicago-il",
     "output": "therapy-while-waiting-for-cobra-chicago-il/index.html",
     "bytes": 18775,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/parent-coaching-school-drill-anxiety-northfield-il",
+    "output": "parent-coaching-school-drill-anxiety-northfield-il/index.html",
+    "bytes": 18883,
     "added_in_redesign": true
   }
 ]
