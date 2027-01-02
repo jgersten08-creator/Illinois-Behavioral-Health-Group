@@ -112,7 +112,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-testing-skokie-il",
     "output": "autism-testing-skokie-il/index.html",
-    "bytes": 20626
+    "bytes": 20831
   },
   {
     "source_url": "https://illinoisbhg.com/benefits-of-therapy-dogs",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 29407
+    "bytes": 29590
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 26748
+    "bytes": 26924
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 22448,
+    "bytes": 22616,
     "added_in_redesign": true
   },
   {
@@ -2088,6 +2088,18 @@
     "source_url": "https://illinoisbhg.com/adhd-counseling-bill-reminders-oak-brook-il",
     "output": "adhd-counseling-bill-reminders-oak-brook-il/index.html",
     "bytes": 18502,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adult-autism-testing-after-sibling-diagnosis-skokie-il",
+    "output": "adult-autism-testing-after-sibling-diagnosis-skokie-il/index.html",
+    "bytes": 18751,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-spouse-moves-to-memory-care-northfield-il",
+    "output": "counseling-after-spouse-moves-to-memory-care-northfield-il/index.html",
+    "bytes": 18775,
     "added_in_redesign": true
   }
 ]

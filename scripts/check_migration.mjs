@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'adult-autism-testing-after-sibling-diagnosis-skokie-il',
+  'counseling-after-spouse-moves-to-memory-care-northfield-il',
   'couples-counseling-before-baby-chicago-il',
   'adhd-counseling-bill-reminders-oak-brook-il',
   'child-fear-of-blood-draws-skokie-il',
