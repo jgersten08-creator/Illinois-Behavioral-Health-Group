@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 24176
+    "bytes": 24906
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -397,7 +397,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapist-chicago-il",
     "output": "individual-therapist-chicago-il/index.html",
-    "bytes": 22072
+    "bytes": 22280
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 27816
+    "bytes": 28009
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -2166,6 +2166,12 @@
     "source_url": "https://illinoisbhg.com/adult-sibling-care-planning-northfield-il",
     "output": "adult-sibling-care-planning-northfield-il/index.html",
     "bytes": 18705,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/caregiver-counseling-spouse-memory-loss-chicago-il",
+    "output": "caregiver-counseling-spouse-memory-loss-chicago-il/index.html",
+    "bytes": 18912,
     "added_in_redesign": true
   }
 ]
