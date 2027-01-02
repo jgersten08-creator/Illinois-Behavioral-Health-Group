@@ -42,7 +42,7 @@
   {
     "source_url": "https://illinoisbhg.com/add-adhd-counseling",
     "output": "add-adhd-counseling/index.html",
-    "bytes": 20907
+    "bytes": 21100
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-chicago-il",
@@ -212,7 +212,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
     "output": "couples-counseling/index.html",
-    "bytes": 21912
+    "bytes": 22105
   },
   {
     "source_url": "https://illinoisbhg.com/couples-how-to-regulate-yourself-during-difficult-conversations",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 27155
+    "bytes": 27299
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 30162
+    "bytes": 30322
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 20846,
+    "bytes": 21475,
     "added_in_redesign": true
   },
   {
@@ -1786,7 +1786,7 @@
   {
     "source_url": "https://illinoisbhg.com/keeping-your-therapist-new-insurance-chicago-il",
     "output": "keeping-your-therapist-new-insurance-chicago-il/index.html",
-    "bytes": 18675,
+    "bytes": 19217,
     "added_in_redesign": true
   },
   {
@@ -2076,6 +2076,18 @@
     "source_url": "https://illinoisbhg.com/transplant-waiting-list-counseling-northfield-il",
     "output": "transplant-waiting-list-counseling-northfield-il/index.html",
     "bytes": 18722,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-before-baby-chicago-il",
+    "output": "couples-counseling-before-baby-chicago-il/index.html",
+    "bytes": 18563,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adhd-counseling-bill-reminders-oak-brook-il",
+    "output": "adhd-counseling-bill-reminders-oak-brook-il/index.html",
+    "bytes": 18502,
     "added_in_redesign": true
   }
 ]
