@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'adult-sibling-care-planning-northfield-il',
   'youth-sports-anxiety-oak-brook-il',
   'parent-coaching-school-drill-anxiety-northfield-il',
   'therapy-while-waiting-for-cobra-chicago-il',

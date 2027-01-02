@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 30200
+    "bytes": 30389
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 22807,
+    "bytes": 23000,
     "added_in_redesign": true
   },
   {
@@ -1617,7 +1617,7 @@
   {
     "source_url": "https://illinoisbhg.com/college-anxiety-counseling-skokie-il",
     "output": "college-anxiety-counseling-skokie-il/index.html",
-    "bytes": 18754,
+    "bytes": 19486,
     "added_in_redesign": true
   },
   {
@@ -1798,7 +1798,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling-downsizing-northfield-il",
     "output": "couples-counseling-downsizing-northfield-il/index.html",
-    "bytes": 18611,
+    "bytes": 19261,
     "added_in_redesign": true
   },
   {
@@ -2160,6 +2160,12 @@
     "source_url": "https://illinoisbhg.com/youth-sports-anxiety-oak-brook-il",
     "output": "youth-sports-anxiety-oak-brook-il/index.html",
     "bytes": 18775,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adult-sibling-care-planning-northfield-il",
+    "output": "adult-sibling-care-planning-northfield-il/index.html",
+    "bytes": 18705,
     "added_in_redesign": true
   }
 ]
