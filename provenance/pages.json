@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 29819
+    "bytes": 30013
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -1375,7 +1375,7 @@
   {
     "source_url": "https://illinoisbhg.com/caregiver-counseling-northfield-il",
     "output": "caregiver-counseling-northfield-il/index.html",
-    "bytes": 22616,
+    "bytes": 22807,
     "added_in_redesign": true
   },
   {
@@ -1876,7 +1876,7 @@
   {
     "source_url": "https://illinoisbhg.com/school-and-pediatrician-testing-questions-skokie-il",
     "output": "school-and-pediatrician-testing-questions-skokie-il/index.html",
-    "bytes": 18767,
+    "bytes": 19548,
     "added_in_redesign": true
   },
   {
@@ -2136,6 +2136,12 @@
     "source_url": "https://illinoisbhg.com/couples-counseling-chronic-pain-oak-brook-il",
     "output": "couples-counseling-chronic-pain-oak-brook-il/index.html",
     "bytes": 18682,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/caregiver-counseling-before-rehab-discharge-northfield-il",
+    "output": "caregiver-counseling-before-rehab-discharge-northfield-il/index.html",
+    "bytes": 18910,
     "added_in_redesign": true
   }
 ]

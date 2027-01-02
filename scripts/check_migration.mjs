@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'caregiver-counseling-before-rehab-discharge-northfield-il',
   'grief-counseling-after-coworker-dies-chicago-il',
   'couples-counseling-chronic-pain-oak-brook-il',
   'adhd-testing-college-break-skokie-il',
