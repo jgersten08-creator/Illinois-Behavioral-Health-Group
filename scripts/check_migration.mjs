@@ -11,6 +11,7 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'pediatric-autism-referral-oak-brook-il',
   'anxiety-before-surgery-northfield-il',
   'caregiver-counseling-spouse-memory-loss-chicago-il',
   'adult-sibling-care-planning-northfield-il',

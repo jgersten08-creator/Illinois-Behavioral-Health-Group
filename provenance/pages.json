@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 23233
+    "bytes": 23391
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 30844
+    "bytes": 31001
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 22554,
+    "bytes": 22732,
     "added_in_redesign": true
   },
   {
@@ -1786,7 +1786,7 @@
   {
     "source_url": "https://illinoisbhg.com/keeping-your-therapist-new-insurance-chicago-il",
     "output": "keeping-your-therapist-new-insurance-chicago-il/index.html",
-    "bytes": 19217,
+    "bytes": 20067,
     "added_in_redesign": true
   },
   {
@@ -2178,6 +2178,12 @@
     "source_url": "https://illinoisbhg.com/anxiety-before-surgery-northfield-il",
     "output": "anxiety-before-surgery-northfield-il/index.html",
     "bytes": 18640,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/pediatric-autism-referral-oak-brook-il",
+    "output": "pediatric-autism-referral-oak-brook-il/index.html",
+    "bytes": 18825,
     "added_in_redesign": true
   }
 ]
