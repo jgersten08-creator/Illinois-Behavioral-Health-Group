@@ -11,6 +11,8 @@ const fallback=read('dist/assets/portable.js');
 let archives=0;
 assert.equal(routes.size,records.length);
 const landingPages = [
+  'counseling-after-cta-harassment-chicago-il',
+  'autism-testing-before-kindergarten-oak-brook-il',
   'adult-autism-testing-after-sibling-diagnosis-skokie-il',
   'counseling-after-spouse-moves-to-memory-care-northfield-il',
   'couples-counseling-before-baby-chicago-il',

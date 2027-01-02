@@ -92,7 +92,7 @@
   {
     "source_url": "https://illinoisbhg.com/austism-testin-oak-brook-il",
     "output": "austism-testin-oak-brook-il/index.html",
-    "bytes": 23063
+    "bytes": 23233
   },
   {
     "source_url": "https://illinoisbhg.com/autism",
@@ -207,7 +207,7 @@
   {
     "source_url": "https://illinoisbhg.com/counseling-for-trauma",
     "output": "counseling-for-trauma/index.html",
-    "bytes": 21274
+    "bytes": 21454
   },
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 27299
+    "bytes": 27468
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 30322
+    "bytes": 30487
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -2100,6 +2100,18 @@
     "source_url": "https://illinoisbhg.com/counseling-after-spouse-moves-to-memory-care-northfield-il",
     "output": "counseling-after-spouse-moves-to-memory-care-northfield-il/index.html",
     "bytes": 18775,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-after-cta-harassment-chicago-il",
+    "output": "counseling-after-cta-harassment-chicago-il/index.html",
+    "bytes": 18547,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/autism-testing-before-kindergarten-oak-brook-il",
+    "output": "autism-testing-before-kindergarten-oak-brook-il/index.html",
+    "bytes": 18780,
     "added_in_redesign": true
   }
 ]
