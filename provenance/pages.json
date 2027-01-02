@@ -212,7 +212,7 @@
   {
     "source_url": "https://illinoisbhg.com/couples-counseling",
     "output": "couples-counseling/index.html",
-    "bytes": 22105
+    "bytes": 22283
   },
   {
     "source_url": "https://illinoisbhg.com/couples-how-to-regulate-yourself-during-difficult-conversations",
@@ -327,7 +327,7 @@
   {
     "source_url": "https://illinoisbhg.com/grief-bereavement-counseling",
     "output": "grief-bereavement-counseling/index.html",
-    "bytes": 22701
+    "bytes": 22877
   },
   {
     "source_url": "https://illinoisbhg.com/group-therapy",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 27468
+    "bytes": 27652
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 30487
+    "bytes": 30681
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -2124,6 +2124,18 @@
     "source_url": "https://illinoisbhg.com/counseling-adjusting-to-hearing-loss-northfield-il",
     "output": "counseling-adjusting-to-hearing-loss-northfield-il/index.html",
     "bytes": 18758,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/grief-counseling-after-coworker-dies-chicago-il",
+    "output": "grief-counseling-after-coworker-dies-chicago-il/index.html",
+    "bytes": 18665,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/couples-counseling-chronic-pain-oak-brook-il",
+    "output": "couples-counseling-chronic-pain-oak-brook-il/index.html",
+    "bytes": 18682,
     "added_in_redesign": true
   }
 ]
