@@ -57,7 +57,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-oak-brook-il",
     "output": "adhd-testing-oak-brook-il/index.html",
-    "bytes": 24022
+    "bytes": 24176
   },
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
@@ -422,7 +422,7 @@
   {
     "source_url": "https://illinoisbhg.com/insurances-accepted",
     "output": "insurances-accepted/index.html",
-    "bytes": 33639
+    "bytes": 33813
   },
   {
     "source_url": "https://illinoisbhg.com/internship-admissions-support-and-initial-placement-data",
@@ -882,7 +882,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-chicago-il",
     "output": "therapy-chicago-il/index.html",
-    "bytes": 27652
+    "bytes": 27816
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-chicago-il",
@@ -1272,7 +1272,7 @@
   {
     "source_url": "https://illinoisbhg.com/refer-a-patient",
     "output": "refer-a-patient/index.html",
-    "bytes": 21475,
+    "bytes": 22554,
     "added_in_redesign": true
   },
   {
@@ -2142,6 +2142,12 @@
     "source_url": "https://illinoisbhg.com/caregiver-counseling-before-rehab-discharge-northfield-il",
     "output": "caregiver-counseling-before-rehab-discharge-northfield-il/index.html",
     "bytes": 18910,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/therapy-while-waiting-for-cobra-chicago-il",
+    "output": "therapy-while-waiting-for-cobra-chicago-il/index.html",
+    "bytes": 18775,
     "added_in_redesign": true
   }
 ]
