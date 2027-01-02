@@ -111,6 +111,7 @@ for path, sources in {
     '/therapy-while-waiting-for-cobra-chicago-il': ('/therapy-chicago-il', '/insurances-accepted'),
     '/parent-coaching-school-drill-anxiety-northfield-il': ('/therapy-northfield-il', '/parent-coaching-northfield-il'),
     '/youth-sports-anxiety-oak-brook-il': ('/therapy-oak-brook-il', '/therapy-for-anxiety-oak-brook-il'),
+    '/adult-sibling-care-planning-northfield-il': ('/therapy-northfield-il', '/caregiver-counseling-northfield-il'),
     '/puns-autism-evaluation-oak-brook-il': ('/therapy-oak-brook-il', '/austism-testin-oak-brook-il'),
     '/work-and-parent-care-northfield-il': ('/therapy-northfield-il', '/individual-therapy'),
     '/homeschool-learning-evaluation-skokie-il': ('/therapy-skokie-il', '/learning-disability-testing'),
@@ -252,8 +253,8 @@ for path,doc in docs.items():
         footer_booking=doc.xpath('//footer//a[@href="/appointment-request/"]')
         assert len(footer_booking)==1 and ' '.join(footer_booking[0].text_content().split())=='Request an Appointment',path
         counter['service headers']+=1
-assert counter['service and location pages']==204
-assert counter['service headers']==205 and counter['service navigation links']==204
+assert counter['service and location pages']==205
+assert counter['service headers']==206 and counter['service navigation links']==205
 assert len(docs['/'].xpath('//main//a[normalize-space(.)="Meet Our Team"]'))==1
 assert 'meet our clinicians' not in docs['/'].xpath('//main')[0].text_content().lower()
 for path, doc in docs.items():
