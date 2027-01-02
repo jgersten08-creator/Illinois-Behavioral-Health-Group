@@ -907,7 +907,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression-chicago-il",
     "output": "therapy-for-depression-chicago-il/index.html",
-    "bytes": 90768
+    "bytes": 22205
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression-northfield-il",
@@ -937,7 +937,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
     "output": "therapy-oak-brook-il/index.html",
-    "bytes": 30681
+    "bytes": 30844
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
@@ -1278,7 +1278,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-oak-brook-il",
     "output": "therapy-for-anxiety-oak-brook-il/index.html",
-    "bytes": 19788,
+    "bytes": 19921,
     "added_in_redesign": true
   },
   {
@@ -2154,6 +2154,12 @@
     "source_url": "https://illinoisbhg.com/parent-coaching-school-drill-anxiety-northfield-il",
     "output": "parent-coaching-school-drill-anxiety-northfield-il/index.html",
     "bytes": 18883,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/youth-sports-anxiety-oak-brook-il",
+    "output": "youth-sports-anxiety-oak-brook-il/index.html",
+    "bytes": 18775,
     "added_in_redesign": true
   }
 ]
