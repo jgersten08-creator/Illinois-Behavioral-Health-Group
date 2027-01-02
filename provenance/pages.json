@@ -112,7 +112,7 @@
   {
     "source_url": "https://illinoisbhg.com/autism-testing-skokie-il",
     "output": "autism-testing-skokie-il/index.html",
-    "bytes": 20831
+    "bytes": 21688
   },
   {
     "source_url": "https://illinoisbhg.com/benefits-of-therapy-dogs",
@@ -897,7 +897,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-for-anxiety-northfield-il",
     "output": "therapy-for-anxiety-northfield-il/index.html",
-    "bytes": 21088
+    "bytes": 21264
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-for-depression",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 30389
+    "bytes": 30531
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -2172,6 +2172,12 @@
     "source_url": "https://illinoisbhg.com/caregiver-counseling-spouse-memory-loss-chicago-il",
     "output": "caregiver-counseling-spouse-memory-loss-chicago-il/index.html",
     "bytes": 18912,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/anxiety-before-surgery-northfield-il",
+    "output": "anxiety-before-surgery-northfield-il/index.html",
+    "bytes": 18640,
     "added_in_redesign": true
   }
 ]
