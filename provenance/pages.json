@@ -62,7 +62,7 @@
   {
     "source_url": "https://illinoisbhg.com/adhd-testing-skokie-il",
     "output": "adhd-testing-skokie-il/index.html",
-    "bytes": 22373
+    "bytes": 22538
   },
   {
     "source_url": "https://illinoisbhg.com/administrators",
@@ -402,7 +402,7 @@
   {
     "source_url": "https://illinoisbhg.com/individual-therapy",
     "output": "individual-therapy/index.html",
-    "bytes": 23644
+    "bytes": 23834
   },
   {
     "source_url": "https://illinoisbhg.com/individual-therapy-skokie-il",
@@ -932,7 +932,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-northfield-il",
     "output": "therapy-northfield-il/index.html",
-    "bytes": 29590
+    "bytes": 29819
   },
   {
     "source_url": "https://illinoisbhg.com/therapy-oak-brook-il",
@@ -942,7 +942,7 @@
   {
     "source_url": "https://illinoisbhg.com/therapy-skokie-il",
     "output": "therapy-skokie-il/index.html",
-    "bytes": 26924
+    "bytes": 27066
   },
   {
     "source_url": "https://illinoisbhg.com/thriving-at-school-and-work-unlocking-potential-with-counseling-for-add-adhd",
@@ -2112,6 +2112,18 @@
     "source_url": "https://illinoisbhg.com/autism-testing-before-kindergarten-oak-brook-il",
     "output": "autism-testing-before-kindergarten-oak-brook-il/index.html",
     "bytes": 18780,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/adhd-testing-college-break-skokie-il",
+    "output": "adhd-testing-college-break-skokie-il/index.html",
+    "bytes": 18533,
+    "added_in_redesign": true
+  },
+  {
+    "source_url": "https://illinoisbhg.com/counseling-adjusting-to-hearing-loss-northfield-il",
+    "output": "counseling-adjusting-to-hearing-loss-northfield-il/index.html",
+    "bytes": 18758,
     "added_in_redesign": true
   }
 ]
